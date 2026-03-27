@@ -42,3 +42,15 @@ export const RelationshipEnum = z.enum([
 export type Category = z.infer<typeof CategoryEnum>;
 export type Tradition = z.infer<typeof TraditionEnum>;
 export type Relationship = z.infer<typeof RelationshipEnum>;
+
+export const NodeSchema = z.object({
+  id: z.string().min(1),
+  label: z.string().min(1),
+  category: CategoryEnum,
+  tradition: TraditionEnum,
+  description: z.string().optional(),
+  archetypeId: z.string().optional(),
+  metadata: z.record(z.any()).optional(),
+});
+
+export type Node = z.infer<typeof NodeSchema>;

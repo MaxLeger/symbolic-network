@@ -46,3 +46,58 @@ describe('RelationshipEnum', () => {
     expect(() => RelationshipEnum.parse('corresponds_to')).toThrow();
   });
 });
+
+import { NodeSchema } from '../src/schema.js';
+
+describe('NodeSchema', () => {
+  it('parses a minimal valid node', () => {
+    const node = NodeSchema.parse({
+      id: 'jupiter-roman',
+      label: 'Jupiter',
+      category: 'Planet',
+      tradition: 'Roman',
+    });
+    expect(node.id).toBe('jupiter-roman');
+    expect(node.label).toBe('Jupiter');
+    expect(node.description).toBeUndefined();
+    expect(node.archetypeId).toBeUndefined();
+    expect(node.metadata).toBeUndefined();
+  });
+
+  it('parses a full node with all optional fields', () => {
+    const node = NodeSchema.parse({
+      id: 'chesed-qabalah',
+      label: 'Chesed',
+      category: 'Sephirah',
+      tradition: 'Qabalah',
+      description: 'Fourth Sephirah — mercy and loving-kindness',
+      archetypeId: 'archetype-4-chesed',
+      metadata: { gematria: 72, color_hex: '#0000FF', number: 4 },
+    });
+    expect(node.archetypeId).toBe('archetype-4-chesed');
+    expect(node.metadata?.gematria).toBe(72);
+    expect(node.metadata?.color_hex).toBe('#0000FF');
+  });
+
+  it('rejects a node with an empty id', () => {
+    expect(() => NodeSchema.parse({
+      id: '', label: 'Jupiter', category: 'Planet', tradition: 'Roman',
+    })).toThrow();
+  });
+
+  it('rejects a node missing required fields', () => {
+    expect(() => NodeSchema.parse({ id: 'foo', label: 'Foo' })).toThrow();
+  });
+
+  it('rejects a node with an invalid category', () => {
+    expect(() => NodeSchema.parse({
+      id: 'foo', label: 'Foo', category: 'Crystal', tradition: 'Norse',
+    })).toThrow();
+  });
+
+  it('rejects a node with an invalid tradition', () => {
+    expect(() => NodeSchema.parse({
+      id: 'foo', label: 'Foo', category: 'Deity', tradition: 'Sumerian',
+    })).toThrow();
+  });
+});
