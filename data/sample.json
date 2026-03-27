@@ -1,0 +1,83 @@
+{
+  "nodes": [
+    {
+      "id": "chesed-qabalah",
+      "label": "Chesed",
+      "category": "Sephirah",
+      "tradition": "Qabalah",
+      "description": "Fourth Sephirah — mercy, loving-kindness, abundance",
+      "archetype_id": "archetype-4-chesed",
+      "metadata": { "number": 4, "gematria": 72 }
+    },
+    {
+      "id": "jupiter-roman",
+      "label": "Jupiter",
+      "category": "Planet",
+      "tradition": "Roman",
+      "description": "King of the gods, planet of expansion and abundance",
+      "archetype_id": "archetype-4-chesed",
+      "metadata": { "day": "Thursday" }
+    },
+    {
+      "id": "thor-norse",
+      "label": "Thor",
+      "category": "Deity",
+      "tradition": "Norse",
+      "description": "God of thunder, strength, and protection",
+      "archetype_id": "archetype-4-chesed"
+    },
+    {
+      "id": "metal-tin",
+      "label": "Tin",
+      "category": "Metal",
+      "tradition": "Hermetic",
+      "description": "Metal attributed to Jupiter and Chesed",
+      "archetype_id": "archetype-4-chesed"
+    },
+    {
+      "id": "wheel-of-fortune-tarot",
+      "label": "Wheel of Fortune",
+      "category": "Tarot",
+      "tradition": "Hermetic",
+      "description": "Trump X, attributed to Jupiter",
+      "archetype_id": "archetype-4-chesed"
+    }
+  ],
+  "edges": [
+    {
+      "source": "jupiter-roman",
+      "target": "metal-tin",
+      "relationship_type": "RULES",
+      "weight": 1.0,
+      "inverse_label": "IS_RULED_BY",
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. XXXVIII"
+    },
+    {
+      "source": "jupiter-roman",
+      "target": "wheel-of-fortune-tarot",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1.0,
+      "bidirectional": true,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. V"
+    },
+    {
+      "source": "thor-norse",
+      "target": "jupiter-roman",
+      "relationship_type": "SHARES_ARCHETYPE_WITH",
+      "weight": 0.9,
+      "bidirectional": true,
+      "notes": "Both thunder/sky deities attributed to the number 4 / Chesed archetype"
+    },
+    {
+      "source": "chesed-qabalah",
+      "target": "jupiter-roman",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1.0,
+      "bidirectional": true,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. I–II"
+    }
+  ]
+}

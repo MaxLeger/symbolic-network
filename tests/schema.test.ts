@@ -1,5 +1,7 @@
 // tests/schema.test.ts
 import { describe, it, expect } from 'vitest';
+import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
 import { CategoryEnum, TraditionEnum, RelationshipEnum, NodeSchema, EdgeSchema, GraphSchema } from '../src/schema.js';
 
 describe('CategoryEnum', () => {
@@ -220,5 +222,19 @@ describe('GraphSchema', () => {
       nodes: [],
       edges: [{ source: 'a', target: 'b', relationship_type: 'RULES', weight: 5 }],
     })).toThrow();
+  });
+});
+
+describe('sample.json', () => {
+  it('validates against GraphSchema', () => {
+    const raw = JSON.parse(
+      readFileSync(resolve(process.cwd(), 'data/sample.json'), 'utf-8')
+    );
+    const graph = GraphSchema.parse(raw);
+    expect(graph.nodes).toHaveLength(5);
+    expect(graph.edges).toHaveLength(4);
+    // All nodes share the Chesed archetype
+    const archetypes = graph.nodes.map(n => n.archetype_id);
+    expect(archetypes.every(a => a === 'archetype-4-chesed')).toBe(true);
   });
 });
