@@ -102,8 +102,43 @@ try {
     gm.save();
     process.stdout.write(`Added edge: ${String(source)} --[${String(type)}]--> ${String(target)}\n`);
 
+  } else if (command === 'view') {
+    const id = rest[0];
+    if (!id || id.startsWith('--')) {
+      die('view requires a node id: npm run cli -- view <id>');
+    }
+
+    const node = gm.getNode(id);
+    if (!node) {
+      die(`Node "${id}" not found`);
+    }
+
+    const neighbors = gm.getNeighbors(id);
+
+    process.stdout.write(`┌─ ${node.label} (${node.id})\n`);
+    process.stdout.write(`│  Category: ${node.category}  |  Tradition: ${node.tradition}\n`);
+    if (node.description) process.stdout.write(`│  "${node.description}"\n`);
+    if (node.archetype_id) process.stdout.write(`│  Archetype: ${node.archetype_id}\n`);
+
+    if (neighbors.length === 0) {
+      process.stdout.write('└─ (no connections)\n');
+    } else {
+      process.stdout.write('│\n');
+      neighbors.forEach(({ node: neighbor, edge }, i) => {
+        const isLast = i === neighbors.length - 1;
+        const prefix = isLast ? '└─' : '├─';
+        const weight = `[${edge.weight.toFixed(1)}]`;
+        const trad = edge.tradition ? ` (${edge.tradition})` : '';
+        const inv = edge.inverse_label ? ` ↔ ${edge.inverse_label}` : '';
+        const direction = edge.source === id
+          ? `${edge.relationship_type} → ${neighbor.label}`
+          : `← ${edge.relationship_type} ${neighbor.label}`;
+        process.stdout.write(`${prefix} ${direction} ${weight}${trad}${inv}\n`);
+      });
+    }
+
   } else {
-    die(`unknown command "${command}". Available: add-node, add-edge`);
+    die(`unknown command "${command}". Available: add-node, add-edge, view`);
   }
 
 } catch (err) {
