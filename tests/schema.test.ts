@@ -1,6 +1,6 @@
 // tests/schema.test.ts
 import { describe, it, expect } from 'vitest';
-import { CategoryEnum, TraditionEnum, RelationshipEnum, NodeSchema } from '../src/schema.js';
+import { CategoryEnum, TraditionEnum, RelationshipEnum, NodeSchema, EdgeSchema } from '../src/schema.js';
 
 describe('CategoryEnum', () => {
   it('accepts all valid categories', () => {
@@ -103,6 +103,63 @@ describe('NodeSchema', () => {
     expect(() => NodeSchema.parse({
       id: 'foo', label: 'Foo', category: 'Planet', tradition: 'Roman',
       archetypeId: '',
+    })).toThrow();
+  });
+});
+
+describe('EdgeSchema', () => {
+  it('parses a minimal valid edge', () => {
+    const edge = EdgeSchema.parse({
+      source: 'mars-roman',
+      target: 'tower-tarot',
+      relationship_type: 'RULES',
+      weight: 1.0,
+    });
+    expect(edge.source).toBe('mars-roman');
+    expect(edge.bidirectional).toBe(false); // default
+    expect(edge.inverse_label).toBeUndefined();
+    expect(edge.tradition).toBeUndefined();
+    expect(edge.notes).toBeUndefined();
+  });
+
+  it('parses a full edge with all optional fields', () => {
+    const edge = EdgeSchema.parse({
+      source: 'thor-norse',
+      target: 'jupiter-roman',
+      relationship_type: 'SHARES_ARCHETYPE_WITH',
+      weight: 0.9,
+      inverse_label: 'SHARES_ARCHETYPE_WITH',
+      bidirectional: true,
+      tradition: 'Hermetic',
+      notes: 'Both correspond to Chesed / Number 4',
+    });
+    expect(edge.bidirectional).toBe(true);
+    expect(edge.inverse_label).toBe('SHARES_ARCHETYPE_WITH');
+    expect(edge.weight).toBe(0.9);
+  });
+
+  it('rejects weight below 0', () => {
+    expect(() => EdgeSchema.parse({
+      source: 'a', target: 'b', relationship_type: 'RULES', weight: -0.1,
+    })).toThrow();
+  });
+
+  it('rejects weight above 1', () => {
+    expect(() => EdgeSchema.parse({
+      source: 'a', target: 'b', relationship_type: 'RULES', weight: 1.5,
+    })).toThrow();
+  });
+
+  it('rejects an edge with an invalid relationship_type', () => {
+    expect(() => EdgeSchema.parse({
+      source: 'a', target: 'b', relationship_type: 'IS_RULED_BY', weight: 1.0,
+    })).toThrow();
+  });
+
+  it('rejects an edge with an invalid tradition', () => {
+    expect(() => EdgeSchema.parse({
+      source: 'a', target: 'b', relationship_type: 'RULES', weight: 1.0,
+      tradition: 'Aztec',
     })).toThrow();
   });
 });

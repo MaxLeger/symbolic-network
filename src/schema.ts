@@ -54,3 +54,16 @@ export const NodeSchema = z.object({
 });
 
 export type Node = z.infer<typeof NodeSchema>;
+
+export const EdgeSchema = z.object({
+  source: z.string().min(1),
+  target: z.string().min(1),
+  relationship_type: RelationshipEnum,
+  weight: z.number().min(0).max(1),
+  inverse_label: z.string().optional(),
+  bidirectional: z.boolean().default(false),
+  tradition: TraditionEnum.optional(),
+  notes: z.string().optional(),
+});
+
+export type Edge = z.infer<typeof EdgeSchema>;
