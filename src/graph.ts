@@ -33,4 +33,15 @@ export class GraphManager {
   getGraph(): Graph {
     return this.graph;
   }
+
+  getNode(id: string): Node | undefined {
+    return this.graph.nodes.find(n => n.id === id);
+  }
+
+  addNode(node: Node): void {
+    if (this.getNode(node.id)) {
+      throw new Error(`Node "${node.id}" already exists`);
+    }
+    this.graph.nodes.push(node);
+  }
 }

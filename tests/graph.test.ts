@@ -64,3 +64,36 @@ describe('load / save', () => {
     expect(gm2.getGraph()).toEqual({ nodes: [], edges: [] });
   });
 });
+
+describe('addNode / getNode', () => {
+  it('getNode returns undefined for unknown id', () => {
+    const gm = new GraphManager(filePath);
+    gm.load();
+    expect(gm.getNode('not-there')).toBeUndefined();
+  });
+
+  it('addNode + getNode round-trip', () => {
+    const gm = new GraphManager(filePath);
+    gm.load();
+    gm.addNode(jupiter);
+    expect(gm.getNode('jupiter-roman')).toEqual(jupiter);
+  });
+
+  it('addNode + save + fresh load preserves node', () => {
+    const gm = new GraphManager(filePath);
+    gm.load();
+    gm.addNode(jupiter);
+    gm.save();
+
+    const gm2 = new GraphManager(filePath);
+    gm2.load();
+    expect(gm2.getNode('jupiter-roman')).toEqual(jupiter);
+  });
+
+  it('addNode throws if id already exists', () => {
+    const gm = new GraphManager(filePath);
+    gm.load();
+    gm.addNode(jupiter);
+    expect(() => gm.addNode(jupiter)).toThrow('Node "jupiter-roman" already exists');
+  });
+});
