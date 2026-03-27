@@ -2,6 +2,7 @@
 import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { CategoryEnum, TraditionEnum, RelationshipEnum, NodeSchema, EdgeSchema, GraphSchema } from '../src/schema.js';
 
 describe('CategoryEnum', () => {
@@ -228,7 +229,7 @@ describe('GraphSchema', () => {
 describe('sample.json', () => {
   it('validates against GraphSchema', () => {
     const raw = JSON.parse(
-      readFileSync(resolve(process.cwd(), 'data/sample.json'), 'utf-8')
+      readFileSync(resolve(fileURLToPath(new URL('.', import.meta.url)), '../data/sample.json'), 'utf-8')
     );
     const graph = GraphSchema.parse(raw);
     expect(graph.nodes).toHaveLength(5);
@@ -236,5 +237,12 @@ describe('sample.json', () => {
     // All nodes share the Chesed archetype
     const archetypes = graph.nodes.map(n => n.archetype_id);
     expect(archetypes.every(a => a === 'archetype-4-chesed')).toBe(true);
+    // At least one bidirectional edge exists
+    const hasBidirectional = graph.edges.some(e => e.bidirectional === true);
+    expect(hasBidirectional).toBe(true);
+    // The RULES edge has an inverse_label
+    const rulesEdge = graph.edges.find(e => e.relationship_type === 'RULES');
+    expect(rulesEdge?.inverse_label).toBe('IS_RULED_BY');
+    expect(rulesEdge?.weight).toBe(1.0);
   });
 });

@@ -44,7 +44,7 @@ Each node represents a symbolic entity — a planet, deity, Tarot card, color, e
 | `category` | `CategoryEnum` | yes | The symbolic type of this node (see enum below) |
 | `tradition` | `TraditionEnum` | yes | The tradition this node belongs to (see enum below) |
 | `description` | `string` | no | Free-text description or annotation |
-| `archetypeId` | `string` | no | Links nodes that share the same symbolic space, e.g. `"archetype-4-chesed"`. Thor, Jupiter, and Chesed all carry this same value. |
+| `archetype_id` | `string` | no | Links nodes that share the same symbolic space, e.g. `"archetype-4-chesed"`. Thor, Jupiter, and Chesed all carry this same value. |
 | `metadata` | `Record<string, any>` | no | Open bag for extra data: Gematria values, hex color codes, image URLs, etc. |
 
 ### Category Enum
@@ -107,7 +107,7 @@ Graph {
 
 The "node space" / cross-tradition correspondence is handled by two complementary mechanisms:
 
-1. **`archetypeId` on nodes** — a shared string key that groups nodes across traditions into the same archetypal space. Query: *"give me all nodes where `archetypeId === 'archetype-4-chesed'`"* returns Thor, Jupiter, Chesed, Tin (the metal), and the color blue.
+1. **`archetype_id` on nodes** — a shared string key that groups nodes across traditions into the same archetypal space. Query: *"give me all nodes where `archetype_id === 'archetype-4-chesed'`"* returns Thor, Jupiter, Chesed, Tin (the metal), and the color blue.
 
 2. **`SHARES_ARCHETYPE_WITH` edges** — explicit directional edges between cross-tradition equivalents, with `bidirectional: true` and a `weight` reflecting how strong the equivalence is considered.
 

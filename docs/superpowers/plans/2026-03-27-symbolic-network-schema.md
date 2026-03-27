@@ -282,7 +282,7 @@ describe('NodeSchema', () => {
     expect(node.id).toBe('jupiter-roman');
     expect(node.label).toBe('Jupiter');
     expect(node.description).toBeUndefined();
-    expect(node.archetypeId).toBeUndefined();
+    expect(node.archetype_id).toBeUndefined();
     expect(node.metadata).toBeUndefined();
   });
 
@@ -293,10 +293,10 @@ describe('NodeSchema', () => {
       category: 'Sephirah',
       tradition: 'Qabalah',
       description: 'Fourth Sephirah — mercy and loving-kindness',
-      archetypeId: 'archetype-4-chesed',
+      archetype_id: 'archetype-4-chesed',
       metadata: { gematria: 72, color_hex: '#0000FF', number: 4 },
     });
-    expect(node.archetypeId).toBe('archetype-4-chesed');
+    expect(node.archetype_id).toBe('archetype-4-chesed');
     expect(node.metadata?.gematria).toBe(72);
     expect(node.metadata?.color_hex).toBe('#0000FF');
   });
@@ -342,7 +342,7 @@ export const NodeSchema = z.object({
   category: CategoryEnum,
   tradition: TraditionEnum,
   description: z.string().optional(),
-  archetypeId: z.string().optional(),
+  archetype_id: z.string().optional(),
   metadata: z.record(z.any()).optional(),
 });
 
@@ -364,7 +364,7 @@ Expected:
 
 ```bash
 git add src/schema.ts tests/schema.test.ts
-git commit -m "feat: add NodeSchema with archetypeId and open metadata bag"
+git commit -m "feat: add NodeSchema with archetype_id and open metadata bag"
 ```
 
 ---
@@ -588,7 +588,7 @@ git commit -m "feat: add GraphSchema and complete type exports"
 **Files:**
 - Create: `data/sample.json`
 
-The sample file uses the **Chesed archetype cluster** — five symbols from different traditions that all share the same archetypal space (the number 4 / Chesed / Jupiter principle). This exercises `archetypeId`, `SHARES_ARCHETYPE_WITH`, `RULES`, `CORRESPONDS_TO`, `bidirectional`, `inverse_label`, `notes`, and `metadata`.
+The sample file uses the **Chesed archetype cluster** — five symbols from different traditions that all share the same archetypal space (the number 4 / Chesed / Jupiter principle). This exercises `archetype_id`, `SHARES_ARCHETYPE_WITH`, `RULES`, `CORRESPONDS_TO`, `bidirectional`, `inverse_label`, `notes`, and `metadata`.
 
 - [ ] **Step 1: Create `data/sample.json`**
 
@@ -601,7 +601,7 @@ The sample file uses the **Chesed archetype cluster** — five symbols from diff
       "category": "Sephirah",
       "tradition": "Qabalah",
       "description": "Fourth Sephirah — mercy, loving-kindness, abundance",
-      "archetypeId": "archetype-4-chesed",
+      "archetype_id": "archetype-4-chesed",
       "metadata": { "number": 4, "gematria": 72 }
     },
     {
@@ -610,7 +610,7 @@ The sample file uses the **Chesed archetype cluster** — five symbols from diff
       "category": "Planet",
       "tradition": "Roman",
       "description": "King of the gods, planet of expansion and abundance",
-      "archetypeId": "archetype-4-chesed",
+      "archetype_id": "archetype-4-chesed",
       "metadata": { "day": "Thursday" }
     },
     {
@@ -619,7 +619,7 @@ The sample file uses the **Chesed archetype cluster** — five symbols from diff
       "category": "Deity",
       "tradition": "Norse",
       "description": "God of thunder, strength, and protection",
-      "archetypeId": "archetype-4-chesed"
+      "archetype_id": "archetype-4-chesed"
     },
     {
       "id": "metal-tin",
@@ -627,7 +627,7 @@ The sample file uses the **Chesed archetype cluster** — five symbols from diff
       "category": "Metal",
       "tradition": "Hermetic",
       "description": "Metal attributed to Jupiter and Chesed",
-      "archetypeId": "archetype-4-chesed"
+      "archetype_id": "archetype-4-chesed"
     },
     {
       "id": "wheel-of-fortune-tarot",
@@ -635,7 +635,7 @@ The sample file uses the **Chesed archetype cluster** — five symbols from diff
       "category": "Tarot",
       "tradition": "Hermetic",
       "description": "Trump X, attributed to Jupiter",
-      "archetypeId": "archetype-4-chesed"
+      "archetype_id": "archetype-4-chesed"
     }
   ],
   "edges": [
@@ -695,7 +695,7 @@ describe('sample.json', () => {
     expect(graph.nodes).toHaveLength(5);
     expect(graph.edges).toHaveLength(4);
     // All nodes share the Chesed archetype
-    const archetypes = graph.nodes.map(n => n.archetypeId);
+    const archetypes = graph.nodes.map(n => n.archetype_id);
     expect(archetypes.every(a => a === 'archetype-4-chesed')).toBe(true);
   });
 });
