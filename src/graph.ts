@@ -1,6 +1,6 @@
 // src/graph.ts
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
-import { GraphSchema } from './schema.js';
+import { GraphSchema, NodeSchema } from './schema.js';
 import type { Graph, Node, Edge } from './schema.js';
 
 export class GraphManager {
@@ -39,9 +39,10 @@ export class GraphManager {
   }
 
   addNode(node: Node): void {
-    if (this.getNode(node.id)) {
-      throw new Error(`Node "${node.id}" already exists`);
+    const validated = NodeSchema.parse(node);
+    if (this.getNode(validated.id)) {
+      throw new Error(`Node "${validated.id}" already exists`);
     }
-    this.graph.nodes.push(node);
+    this.graph.nodes.push(validated);
   }
 }
