@@ -1,0 +1,40 @@
+// src/schema.ts
+import { z } from 'zod';
+
+export const CategoryEnum = z.enum([
+  'Sephirah',
+  'Path',
+  'Planet',
+  'Element',
+  'Tarot',
+  'Deity',
+  'Color',
+  'Metal',
+  'Incense',
+  'HebrewLetter',
+  'Number',
+]);
+
+export const TraditionEnum = z.enum([
+  'Hermetic',
+  'Thelemic',
+  'Qabalah',
+  'Norse',
+  'Roman',
+  'Greek',
+  'Egyptian',
+  'Universal',
+]);
+
+export const RelationshipEnum = z.enum([
+  'CORRESPONDS_TO',
+  'RULES',
+  'EXALTS_IN',
+  'VIBRATES_TO',
+  'SYMBOLIZES',
+  'PATH_OF',
+  'IS_ASPECT_OF',
+  'OPPOSES',
+  'EMANATES_FROM',
+  'SHARES_ARCHETYPE_WITH',
+]);
