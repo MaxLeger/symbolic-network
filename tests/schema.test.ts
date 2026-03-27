@@ -1,6 +1,6 @@
 // tests/schema.test.ts
 import { describe, it, expect } from 'vitest';
-import { CategoryEnum, TraditionEnum, RelationshipEnum, NodeSchema, EdgeSchema } from '../src/schema.js';
+import { CategoryEnum, TraditionEnum, RelationshipEnum, NodeSchema, EdgeSchema, GraphSchema } from '../src/schema.js';
 
 describe('CategoryEnum', () => {
   it('accepts all valid categories', () => {
@@ -174,6 +174,51 @@ describe('EdgeSchema', () => {
   it('rejects an edge with an empty target', () => {
     expect(() => EdgeSchema.parse({
       source: 'a', target: '', relationship_type: 'RULES', weight: 1.0,
+    })).toThrow();
+  });
+});
+
+describe('GraphSchema', () => {
+  it('parses a valid graph', () => {
+    const graph = GraphSchema.parse({
+      nodes: [
+        { id: 'jupiter-roman', label: 'Jupiter', category: 'Planet', tradition: 'Roman' },
+        { id: 'metal-tin', label: 'Tin', category: 'Metal', tradition: 'Hermetic' },
+      ],
+      edges: [
+        {
+          source: 'jupiter-roman',
+          target: 'metal-tin',
+          relationship_type: 'RULES',
+          weight: 1.0,
+          inverse_label: 'IS_RULED_BY',
+          tradition: 'Hermetic',
+          notes: 'Crowley, 777, col. XXXVIII',
+        },
+      ],
+    });
+    expect(graph.nodes).toHaveLength(2);
+    expect(graph.edges).toHaveLength(1);
+    expect(graph.edges[0].bidirectional).toBe(false);
+  });
+
+  it('parses an empty graph', () => {
+    const graph = GraphSchema.parse({ nodes: [], edges: [] });
+    expect(graph.nodes).toHaveLength(0);
+    expect(graph.edges).toHaveLength(0);
+  });
+
+  it('rejects a graph with an invalid node', () => {
+    expect(() => GraphSchema.parse({
+      nodes: [{ id: 'bad', label: 'Bad', category: 'Crystal', tradition: 'Roman' }],
+      edges: [],
+    })).toThrow();
+  });
+
+  it('rejects a graph with an invalid edge', () => {
+    expect(() => GraphSchema.parse({
+      nodes: [],
+      edges: [{ source: 'a', target: 'b', relationship_type: 'RULES', weight: 5 }],
     })).toThrow();
   });
 });

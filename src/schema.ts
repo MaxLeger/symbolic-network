@@ -67,3 +67,10 @@ export const EdgeSchema = z.object({
 });
 
 export type Edge = z.infer<typeof EdgeSchema>;
+
+export const GraphSchema = z.object({
+  nodes: z.array(NodeSchema),
+  edges: z.array(EdgeSchema),
+});
+
+export type Graph = z.infer<typeof GraphSchema>;
