@@ -1,5 +1,5 @@
 import { GraphManager } from './graph.js';
-import { NodeSchema, EdgeSchema, CategoryEnum, TraditionEnum, RelationshipEnum } from './schema.js';
+import { NodeSchema, EdgeSchema, CategoryEnum, TraditionEnum } from './schema.js';
 
 const GRAPH_PATH = 'data/graph.json';
 
@@ -39,8 +39,8 @@ try {
   if (command === 'add-node') {
     const { id, label, category, tradition, description, archetype_id, metadata } = flags;
 
-    if (!id || !label || !category || !tradition) {
-      die('--id, --label, --category, --tradition are required');
+    if (!id || id === true || !label || label === true || !category || category === true || !tradition || tradition === true) {
+      die('--id, --label, --category, --tradition are required and must have values');
     }
 
     if (!CategoryEnum.options.includes(category as never)) {
@@ -67,7 +67,7 @@ try {
     process.stdout.write(`Added node: ${node.label} (${node.id})\n`);
 
   } else {
-    die(`unknown command "${command}". Available: add-node, add-edge, view`);
+    die(`unknown command "${command}". Available: add-node`);
   }
 
 } catch (err) {
