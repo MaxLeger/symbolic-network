@@ -38,3 +38,7 @@ export const RelationshipEnum = z.enum([
   'EMANATES_FROM',
   'SHARES_ARCHETYPE_WITH',
 ]);
+
+export type Category = z.infer<typeof CategoryEnum>;
+export type Tradition = z.infer<typeof TraditionEnum>;
+export type Relationship = z.infer<typeof RelationshipEnum>;
