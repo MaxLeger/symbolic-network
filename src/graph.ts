@@ -16,12 +16,21 @@ export class GraphManager {
       this.graph = { nodes: [], edges: [] };
       return;
     }
-    const raw = JSON.parse(readFileSync(this.filePath, 'utf-8'));
-    this.graph = GraphSchema.parse(raw);
+    const rawText = readFileSync(this.filePath, 'utf-8');
+    try {
+      const raw = JSON.parse(rawText);
+      this.graph = GraphSchema.parse(raw);
+    } catch (err) {
+      throw new Error(`Failed to parse graph file at "${this.filePath}": ${(err as Error).message}`);
+    }
   }
 
   save(): void {
     const validated = GraphSchema.parse(this.graph);
     writeFileSync(this.filePath, JSON.stringify(validated, null, 2), 'utf-8');
+  }
+
+  getGraph(): Graph {
+    return this.graph;
   }
 }

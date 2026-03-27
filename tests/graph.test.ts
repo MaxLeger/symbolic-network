@@ -60,6 +60,7 @@ describe('load / save', () => {
     gm.save();
 
     const gm2 = new GraphManager(filePath);
-    expect(() => gm2.load()).not.toThrow();
+    gm2.load();
+    expect(gm2.getGraph()).toEqual({ nodes: [], edges: [] });
   });
 });
