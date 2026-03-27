@@ -97,3 +97,54 @@ describe('addNode / getNode', () => {
     expect(() => gm.addNode(jupiter)).toThrow('Node "jupiter-roman" already exists');
   });
 });
+
+describe('addEdge / getNeighbors', () => {
+  it('addEdge + getNeighbors round-trip', () => {
+    const gm = new GraphManager(filePath);
+    gm.load();
+    gm.addNode(jupiter);
+    gm.addNode(tin);
+    gm.addEdge(rulesEdge);
+
+    const neighbors = gm.getNeighbors('jupiter-roman');
+    expect(neighbors).toHaveLength(1);
+    expect(neighbors[0].node.id).toBe('metal-tin');
+    expect(neighbors[0].edge.relationship_type).toBe('RULES');
+  });
+
+  it('addEdge throws if source node does not exist', () => {
+    const gm = new GraphManager(filePath);
+    gm.load();
+    gm.addNode(tin); // only target exists
+    expect(() => gm.addEdge(rulesEdge)).toThrow('Node "jupiter-roman" not found');
+  });
+
+  it('addEdge throws if target node does not exist', () => {
+    const gm = new GraphManager(filePath);
+    gm.load();
+    gm.addNode(jupiter); // only source exists
+    expect(() => gm.addEdge(rulesEdge)).toThrow('Node "metal-tin" not found');
+  });
+
+  it('non-bidirectional edge only appears for source', () => {
+    const gm = new GraphManager(filePath);
+    gm.load();
+    gm.addNode(jupiter);
+    gm.addNode(tin);
+    gm.addEdge(rulesEdge); // bidirectional: false
+
+    expect(gm.getNeighbors('jupiter-roman')).toHaveLength(1);
+    expect(gm.getNeighbors('metal-tin')).toHaveLength(0);
+  });
+
+  it('bidirectional edge appears for both endpoints', () => {
+    const gm = new GraphManager(filePath);
+    gm.load();
+    gm.addNode(jupiter);
+    gm.addNode(tin);
+    gm.addEdge(bidirectionalEdge); // bidirectional: true
+
+    expect(gm.getNeighbors('jupiter-roman')).toHaveLength(1);
+    expect(gm.getNeighbors('metal-tin')).toHaveLength(1);
+  });
+});

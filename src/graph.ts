@@ -1,6 +1,6 @@
 // src/graph.ts
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
-import { GraphSchema, NodeSchema } from './schema.js';
+import { GraphSchema, NodeSchema, EdgeSchema } from './schema.js';
 import type { Graph, Node, Edge } from './schema.js';
 
 export class GraphManager {
@@ -44,5 +44,30 @@ export class GraphManager {
       throw new Error(`Node "${validated.id}" already exists`);
     }
     this.graph.nodes.push(validated);
+  }
+
+  addEdge(edge: Edge): void {
+    const validated = EdgeSchema.parse(edge);
+    if (!this.getNode(validated.source)) {
+      throw new Error(`Node "${validated.source}" not found`);
+    }
+    if (!this.getNode(validated.target)) {
+      throw new Error(`Node "${validated.target}" not found`);
+    }
+    this.graph.edges.push(validated);
+  }
+
+  getNeighbors(id: string): { node: Node; edge: Edge }[] {
+    const result: { node: Node; edge: Edge }[] = [];
+    for (const edge of this.graph.edges) {
+      if (edge.source === id) {
+        const node = this.getNode(edge.target);
+        if (node) result.push({ node, edge });
+      } else if (edge.bidirectional && edge.target === id) {
+        const node = this.getNode(edge.source);
+        if (node) result.push({ node, edge });
+      }
+    }
+    return result;
   }
 }
