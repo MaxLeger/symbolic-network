@@ -1,6 +1,6 @@
 // tests/schema.test.ts
 import { describe, it, expect } from 'vitest';
-import { CategoryEnum, TraditionEnum, RelationshipEnum } from '../src/schema.js';
+import { CategoryEnum, TraditionEnum, RelationshipEnum, NodeSchema } from '../src/schema.js';
 
 describe('CategoryEnum', () => {
   it('accepts all valid categories', () => {
@@ -46,8 +46,6 @@ describe('RelationshipEnum', () => {
     expect(() => RelationshipEnum.parse('corresponds_to')).toThrow();
   });
 });
-
-import { NodeSchema } from '../src/schema.js';
 
 describe('NodeSchema', () => {
   it('parses a minimal valid node', () => {
@@ -98,6 +96,13 @@ describe('NodeSchema', () => {
   it('rejects a node with an invalid tradition', () => {
     expect(() => NodeSchema.parse({
       id: 'foo', label: 'Foo', category: 'Deity', tradition: 'Sumerian',
+    })).toThrow();
+  });
+
+  it('rejects a node with an empty archetypeId', () => {
+    expect(() => NodeSchema.parse({
+      id: 'foo', label: 'Foo', category: 'Planet', tradition: 'Roman',
+      archetypeId: '',
     })).toThrow();
   });
 });
