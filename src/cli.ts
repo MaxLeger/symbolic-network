@@ -1,5 +1,5 @@
 import { GraphManager } from './graph.js';
-import { NodeSchema, EdgeSchema, CategoryEnum, TraditionEnum } from './schema.js';
+import { NodeSchema, EdgeSchema, CategoryEnum, TraditionEnum, RelationshipEnum } from './schema.js';
 
 const GRAPH_PATH = 'data/graph.json';
 
@@ -66,8 +66,44 @@ try {
     gm.save();
     process.stdout.write(`Added node: ${node.label} (${node.id})\n`);
 
+  } else if (command === 'add-edge') {
+    const { source, target, type, weight, inverse, bidirectional, tradition, notes } = flags;
+
+    if (!source || source === true || !target || target === true || !type || type === true || weight === undefined) {
+      die('--source, --target, --type, --weight are required and must have values');
+    }
+
+    if (!RelationshipEnum.options.includes(type as never)) {
+      die(`invalid value "${type}" for --type. Must be one of: ${RelationshipEnum.options.join(', ')}`);
+    }
+
+    const weightNum = parseFloat(weight as string);
+    if (isNaN(weightNum) || weightNum < 0 || weightNum > 1) {
+      die('--weight must be a number between 0 and 1');
+    }
+
+    if (tradition && tradition !== true && !TraditionEnum.options.includes(tradition as never)) {
+      die(`invalid value "${tradition}" for --tradition. Must be one of: ${TraditionEnum.options.join(', ')}`);
+    }
+
+    const edgeData: Record<string, unknown> = {
+      source,
+      target,
+      relationship_type: type,
+      weight: weightNum,
+    };
+    if (inverse && inverse !== true) edgeData.inverse_label = inverse;
+    if (bidirectional === true) edgeData.bidirectional = true;
+    if (tradition && tradition !== true) edgeData.tradition = tradition;
+    if (notes && notes !== true) edgeData.notes = notes;
+
+    const edge = EdgeSchema.parse(edgeData);
+    gm.addEdge(edge);
+    gm.save();
+    process.stdout.write(`Added edge: ${String(source)} --[${String(type)}]--> ${String(target)}\n`);
+
   } else {
-    die(`unknown command "${command}". Available: add-node`);
+    die(`unknown command "${command}". Available: add-node, add-edge`);
   }
 
 } catch (err) {
