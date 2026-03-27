@@ -58,7 +58,7 @@ describe('NodeSchema', () => {
     expect(node.id).toBe('jupiter-roman');
     expect(node.label).toBe('Jupiter');
     expect(node.description).toBeUndefined();
-    expect(node.archetypeId).toBeUndefined();
+    expect(node.archetype_id).toBeUndefined();
     expect(node.metadata).toBeUndefined();
   });
 
@@ -69,10 +69,10 @@ describe('NodeSchema', () => {
       category: 'Sephirah',
       tradition: 'Qabalah',
       description: 'Fourth Sephirah — mercy and loving-kindness',
-      archetypeId: 'archetype-4-chesed',
+      archetype_id: 'archetype-4-chesed',
       metadata: { gematria: 72, color_hex: '#0000FF', number: 4 },
     });
-    expect(node.archetypeId).toBe('archetype-4-chesed');
+    expect(node.archetype_id).toBe('archetype-4-chesed');
     expect(node.metadata?.gematria).toBe(72);
     expect(node.metadata?.color_hex).toBe('#0000FF');
   });
@@ -102,7 +102,7 @@ describe('NodeSchema', () => {
   it('rejects a node with an empty archetypeId', () => {
     expect(() => NodeSchema.parse({
       id: 'foo', label: 'Foo', category: 'Planet', tradition: 'Roman',
-      archetypeId: '',
+      archetype_id: '',
     })).toThrow();
   });
 });
@@ -128,14 +128,16 @@ describe('EdgeSchema', () => {
       target: 'jupiter-roman',
       relationship_type: 'SHARES_ARCHETYPE_WITH',
       weight: 0.9,
-      inverse_label: 'SHARES_ARCHETYPE_WITH',
+      inverse_label: 'IS_SHARING_ARCHETYPE_WITH',
       bidirectional: true,
       tradition: 'Hermetic',
       notes: 'Both correspond to Chesed / Number 4',
     });
     expect(edge.bidirectional).toBe(true);
-    expect(edge.inverse_label).toBe('SHARES_ARCHETYPE_WITH');
+    expect(edge.inverse_label).toBe('IS_SHARING_ARCHETYPE_WITH');
     expect(edge.weight).toBe(0.9);
+    expect(edge.tradition).toBe('Hermetic');
+    expect(edge.notes).toBe('Both correspond to Chesed / Number 4');
   });
 
   it('rejects weight below 0', () => {
@@ -160,6 +162,18 @@ describe('EdgeSchema', () => {
     expect(() => EdgeSchema.parse({
       source: 'a', target: 'b', relationship_type: 'RULES', weight: 1.0,
       tradition: 'Aztec',
+    })).toThrow();
+  });
+
+  it('rejects an edge with an empty source', () => {
+    expect(() => EdgeSchema.parse({
+      source: '', target: 'b', relationship_type: 'RULES', weight: 1.0,
+    })).toThrow();
+  });
+
+  it('rejects an edge with an empty target', () => {
+    expect(() => EdgeSchema.parse({
+      source: 'a', target: '', relationship_type: 'RULES', weight: 1.0,
     })).toThrow();
   });
 });

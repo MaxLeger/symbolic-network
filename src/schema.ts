@@ -49,7 +49,7 @@ export const NodeSchema = z.object({
   category: CategoryEnum,
   tradition: TraditionEnum,
   description: z.string().optional(),
-  archetypeId: z.string().min(1).optional(),
+  archetype_id: z.string().min(1).optional(),
   metadata: z.record(z.any()).optional(),
 });
 
