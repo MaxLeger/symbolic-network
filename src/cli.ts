@@ -69,7 +69,7 @@ try {
   } else if (command === 'add-edge') {
     const { source, target, type, weight, inverse, bidirectional, tradition, notes } = flags;
 
-    if (!source || source === true || !target || target === true || !type || type === true || weight === undefined) {
+    if (!source || source === true || !target || target === true || !type || type === true || weight === undefined || weight === true) {
       die('--source, --target, --type, --weight are required and must have values');
     }
 
