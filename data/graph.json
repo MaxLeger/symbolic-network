@@ -1,4 +1,34 @@
 {
-  "nodes": [],
-  "edges": []
+  "nodes": [
+    {
+      "id": "chesed-qabalah",
+      "label": "Chesed",
+      "category": "Sephirah",
+      "tradition": "Qabalah",
+      "archetype_id": "archetype-4-chesed",
+      "metadata": {
+        "number": 4,
+        "gematria": 72
+      }
+    },
+    {
+      "id": "metal-tin",
+      "label": "Tin",
+      "category": "Metal",
+      "tradition": "Hermetic",
+      "archetype_id": "archetype-4-chesed"
+    }
+  ],
+  "edges": [
+    {
+      "source": "chesed-qabalah",
+      "target": "metal-tin",
+      "relationship_type": "RULES",
+      "weight": 1,
+      "inverse_label": "IS_RULED_BY",
+      "bidirectional": false,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. XXXVIII"
+    }
+  ]
 }
