@@ -1,34 +1,415 @@
 {
   "nodes": [
     {
+      "id": "kether-qabalah",
+      "label": "Kether",
+      "category": "Sephirah",
+      "tradition": "Qabalah",
+      "description": "The Crown — the first emanation, pure being, the point of unity above all distinction",
+      "archetype_id": "archetype-1-kether",
+      "metadata": { "number": 1, "gematria": 620 }
+    },
+    {
+      "id": "chokmah-qabalah",
+      "label": "Chokmah",
+      "category": "Sephirah",
+      "tradition": "Qabalah",
+      "description": "Wisdom — the second emanation, raw undifferentiated force, the primal Father",
+      "archetype_id": "archetype-2-chokmah",
+      "metadata": { "number": 2, "gematria": 73 }
+    },
+    {
+      "id": "binah-qabalah",
+      "label": "Binah",
+      "category": "Sephirah",
+      "tradition": "Qabalah",
+      "description": "Understanding — the third emanation, the Great Mother, form and limitation",
+      "archetype_id": "archetype-3-binah",
+      "metadata": { "number": 3, "gematria": 67 }
+    },
+    {
       "id": "chesed-qabalah",
       "label": "Chesed",
       "category": "Sephirah",
       "tradition": "Qabalah",
+      "description": "Mercy — the fourth Sephirah, loving-kindness, abundance, the benevolent king",
       "archetype_id": "archetype-4-chesed",
-      "metadata": {
-        "number": 4,
-        "gematria": 72
-      }
+      "metadata": { "number": 4, "gematria": 72 }
+    },
+    {
+      "id": "geburah-qabalah",
+      "label": "Geburah",
+      "category": "Sephirah",
+      "tradition": "Qabalah",
+      "description": "Strength — the fifth Sephirah, severity, justice, the power that destroys to purify",
+      "archetype_id": "archetype-5-geburah",
+      "metadata": { "number": 5, "gematria": 216 }
+    },
+    {
+      "id": "tiphareth-qabalah",
+      "label": "Tiphareth",
+      "category": "Sephirah",
+      "tradition": "Qabalah",
+      "description": "Beauty — the sixth Sephirah, harmony, the sacrificed and reborn god, the Solar centre",
+      "archetype_id": "archetype-6-tiphareth",
+      "metadata": { "number": 6, "gematria": 1081 }
+    },
+    {
+      "id": "netzach-qabalah",
+      "label": "Netzach",
+      "category": "Sephirah",
+      "tradition": "Qabalah",
+      "description": "Victory — the seventh Sephirah, instinct, emotion, nature, the world of desire",
+      "archetype_id": "archetype-7-netzach",
+      "metadata": { "number": 7, "gematria": 148 }
+    },
+    {
+      "id": "hod-qabalah",
+      "label": "Hod",
+      "category": "Sephirah",
+      "tradition": "Qabalah",
+      "description": "Splendour — the eighth Sephirah, intellect, language, magic, the world of form",
+      "archetype_id": "archetype-8-hod",
+      "metadata": { "number": 8, "gematria": 15 }
+    },
+    {
+      "id": "yesod-qabalah",
+      "label": "Yesod",
+      "category": "Sephirah",
+      "tradition": "Qabalah",
+      "description": "Foundation — the ninth Sephirah, the astral plane, the unconscious, the lunar mirror",
+      "archetype_id": "archetype-9-yesod",
+      "metadata": { "number": 9, "gematria": 80 }
+    },
+    {
+      "id": "malkuth-qabalah",
+      "label": "Malkuth",
+      "category": "Sephirah",
+      "tradition": "Qabalah",
+      "description": "The Kingdom — the tenth Sephirah, the material world, the Earth, the Bride",
+      "archetype_id": "archetype-10-malkuth",
+      "metadata": { "number": 10, "gematria": 496 }
+    },
+    {
+      "id": "planet-saturn",
+      "label": "Saturn",
+      "category": "Planet",
+      "tradition": "Hermetic",
+      "description": "The outermost classical planet — limitation, time, death, the Great Taskmaster",
+      "archetype_id": "archetype-3-binah"
+    },
+    {
+      "id": "planet-jupiter",
+      "label": "Jupiter",
+      "category": "Planet",
+      "tradition": "Hermetic",
+      "description": "The greater benefic — expansion, abundance, kingship, mercy",
+      "archetype_id": "archetype-4-chesed"
+    },
+    {
+      "id": "planet-mars",
+      "label": "Mars",
+      "category": "Planet",
+      "tradition": "Hermetic",
+      "description": "The greater malefic — force, war, destruction, the energy of Geburah",
+      "archetype_id": "archetype-5-geburah"
+    },
+    {
+      "id": "planet-sun",
+      "label": "Sun",
+      "category": "Planet",
+      "tradition": "Hermetic",
+      "description": "The Solar luminary — beauty, life, the sacrificed god, the heart of the system",
+      "archetype_id": "archetype-6-tiphareth"
+    },
+    {
+      "id": "planet-venus",
+      "label": "Venus",
+      "category": "Planet",
+      "tradition": "Hermetic",
+      "description": "The lesser benefic — love, desire, nature, the green world of Netzach",
+      "archetype_id": "archetype-7-netzach"
+    },
+    {
+      "id": "planet-mercury",
+      "label": "Mercury",
+      "category": "Planet",
+      "tradition": "Hermetic",
+      "description": "The messenger — intellect, communication, magic, the hermaphroditic principle",
+      "archetype_id": "archetype-8-hod"
+    },
+    {
+      "id": "planet-moon",
+      "label": "Moon",
+      "category": "Planet",
+      "tradition": "Hermetic",
+      "description": "The lunar luminary — the astral light, reflection, tides, the subconscious",
+      "archetype_id": "archetype-9-yesod"
+    },
+    {
+      "id": "metal-lead",
+      "label": "Lead",
+      "category": "Metal",
+      "tradition": "Hermetic",
+      "description": "The metal of Saturn — heaviness, age, transmutation's starting point",
+      "archetype_id": "archetype-3-binah"
     },
     {
       "id": "metal-tin",
       "label": "Tin",
       "category": "Metal",
       "tradition": "Hermetic",
+      "description": "The metal of Jupiter — expansion, generosity",
       "archetype_id": "archetype-4-chesed"
+    },
+    {
+      "id": "metal-iron",
+      "label": "Iron",
+      "category": "Metal",
+      "tradition": "Hermetic",
+      "description": "The metal of Mars — force, weapons, the will to destroy and create",
+      "archetype_id": "archetype-5-geburah"
+    },
+    {
+      "id": "metal-gold",
+      "label": "Gold",
+      "category": "Metal",
+      "tradition": "Hermetic",
+      "description": "The metal of the Sun — perfection, incorruptibility, the goal of alchemy",
+      "archetype_id": "archetype-6-tiphareth"
+    },
+    {
+      "id": "metal-copper",
+      "label": "Copper",
+      "category": "Metal",
+      "tradition": "Hermetic",
+      "description": "The metal of Venus — beauty, love, the arts",
+      "archetype_id": "archetype-7-netzach"
+    },
+    {
+      "id": "metal-quicksilver",
+      "label": "Quicksilver",
+      "category": "Metal",
+      "tradition": "Hermetic",
+      "description": "The metal of Mercury — volatility, fluidity, the mercurial principle",
+      "archetype_id": "archetype-8-hod"
+    },
+    {
+      "id": "metal-silver",
+      "label": "Silver",
+      "category": "Metal",
+      "tradition": "Hermetic",
+      "description": "The metal of the Moon — reflection, the astral, intuition",
+      "archetype_id": "archetype-9-yesod"
+    },
+    {
+      "id": "element-fire",
+      "label": "Fire",
+      "category": "Element",
+      "tradition": "Universal",
+      "description": "The active, ascending element — will, transformation, spirit, Shin"
+    },
+    {
+      "id": "element-water",
+      "label": "Water",
+      "category": "Element",
+      "tradition": "Universal",
+      "description": "The passive, descending element — emotion, dissolution, the unconscious, Mem"
+    },
+    {
+      "id": "element-air",
+      "label": "Air",
+      "category": "Element",
+      "tradition": "Universal",
+      "description": "The mediating element — intellect, breath, the Holy Spirit, Aleph"
+    },
+    {
+      "id": "element-earth",
+      "label": "Earth",
+      "category": "Element",
+      "tradition": "Universal",
+      "description": "The material element — stability, manifestation, the physical world, Tau"
     }
   ],
   "edges": [
     {
+      "source": "binah-qabalah",
+      "target": "planet-saturn",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1.0,
+      "bidirectional": true,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. XXXIX"
+    },
+    {
       "source": "chesed-qabalah",
-      "target": "metal-tin",
+      "target": "planet-jupiter",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1.0,
+      "bidirectional": true,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. XXXIX"
+    },
+    {
+      "source": "geburah-qabalah",
+      "target": "planet-mars",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1.0,
+      "bidirectional": true,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. XXXIX"
+    },
+    {
+      "source": "tiphareth-qabalah",
+      "target": "planet-sun",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1.0,
+      "bidirectional": true,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. XXXIX"
+    },
+    {
+      "source": "netzach-qabalah",
+      "target": "planet-venus",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1.0,
+      "bidirectional": true,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. XXXIX"
+    },
+    {
+      "source": "hod-qabalah",
+      "target": "planet-mercury",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1.0,
+      "bidirectional": true,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. XXXIX"
+    },
+    {
+      "source": "yesod-qabalah",
+      "target": "planet-moon",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1.0,
+      "bidirectional": true,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. XXXIX"
+    },
+    {
+      "source": "planet-saturn",
+      "target": "metal-lead",
       "relationship_type": "RULES",
-      "weight": 1,
+      "weight": 1.0,
       "inverse_label": "IS_RULED_BY",
       "bidirectional": false,
       "tradition": "Hermetic",
       "notes": "Crowley, 777, col. XXXVIII"
+    },
+    {
+      "source": "planet-jupiter",
+      "target": "metal-tin",
+      "relationship_type": "RULES",
+      "weight": 1.0,
+      "inverse_label": "IS_RULED_BY",
+      "bidirectional": false,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. XXXVIII"
+    },
+    {
+      "source": "planet-mars",
+      "target": "metal-iron",
+      "relationship_type": "RULES",
+      "weight": 1.0,
+      "inverse_label": "IS_RULED_BY",
+      "bidirectional": false,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. XXXVIII"
+    },
+    {
+      "source": "planet-sun",
+      "target": "metal-gold",
+      "relationship_type": "RULES",
+      "weight": 1.0,
+      "inverse_label": "IS_RULED_BY",
+      "bidirectional": false,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. XXXVIII"
+    },
+    {
+      "source": "planet-venus",
+      "target": "metal-copper",
+      "relationship_type": "RULES",
+      "weight": 1.0,
+      "inverse_label": "IS_RULED_BY",
+      "bidirectional": false,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. XXXVIII"
+    },
+    {
+      "source": "planet-mercury",
+      "target": "metal-quicksilver",
+      "relationship_type": "RULES",
+      "weight": 1.0,
+      "inverse_label": "IS_RULED_BY",
+      "bidirectional": false,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. XXXVIII"
+    },
+    {
+      "source": "planet-moon",
+      "target": "metal-silver",
+      "relationship_type": "RULES",
+      "weight": 1.0,
+      "inverse_label": "IS_RULED_BY",
+      "bidirectional": false,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. XXXVIII"
+    },
+    {
+      "source": "chesed-qabalah",
+      "target": "metal-tin",
+      "relationship_type": "RULES",
+      "weight": 1.0,
+      "inverse_label": "IS_RULED_BY",
+      "bidirectional": false,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. XXXVIII"
+    },
+    {
+      "source": "malkuth-qabalah",
+      "target": "element-earth",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1.0,
+      "bidirectional": true,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. V"
+    },
+    {
+      "source": "geburah-qabalah",
+      "target": "element-fire",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 0.8,
+      "bidirectional": true,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. V — Fire attributed to Geburah via Mars"
+    },
+    {
+      "source": "binah-qabalah",
+      "target": "element-water",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 0.8,
+      "bidirectional": true,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. V — Water attributed to Binah, the Great Sea"
+    },
+    {
+      "source": "tiphareth-qabalah",
+      "target": "element-air",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 0.8,
+      "bidirectional": true,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777 — Air/Spirit associated with Tiphareth"
     }
   ]
 }
