@@ -43,15 +43,17 @@ The views are written against SwiftUI primitives available on both platforms, so
 symbolic-network/
 ├── data/graph.json              — existing, single source of truth
 ├── src/                         — existing TypeScript authoring tools
-└── apps/SevenSevenSeven/        — NEW
-    ├── SevenSevenSeven.xcodeproj
-    ├── SevenSevenSeven/
+└── apps/SevenSevenSeven/        — NEW (Swift Package)
+    ├── Package.swift
+    ├── make-app.sh                    — wraps the binary into a .app bundle
+    ├── Sources/SevenSevenSeven/
     │   ├── SevenSevenSevenApp.swift
     │   ├── Models/
     │   │   ├── GraphModels.swift      — Codable mirror of the Zod schema
     │   │   └── JSONValue.swift        — Codable sum type for open metadata
     │   ├── Store/
-    │   │   ├── GraphStore.swift       — disk load + traversal + reload
+    │   │   ├── GraphLocator.swift     — finds graph.json on disk
+    │   │   ├── GraphStore.swift       — load + traversal + reload
     │   │   ├── GraphFileMonitor.swift — watches graph.json for writes
     │   │   └── TreeLayout.swift       — canonical Sephiroth coordinates
     │   └── Views/
@@ -59,11 +61,19 @@ symbolic-network/
     │       ├── TreeView.swift
     │       ├── NodeDetailView.swift
     │       └── SearchField.swift
-    └── SevenSevenSevenTests/
+    └── Tests/SevenSevenSevenTests/
         ├── DecodeContractTests.swift
         ├── GraphStoreTests.swift
+        ├── GraphLocatorTests.swift
         └── TreeTopologyTests.swift
 ```
+
+**Swift Package rather than an Xcode project.** There is no supported command-line way to generate an `.xcodeproj`, so a package is what allows `swift build` and `swift test` to run headlessly — which the test-first loop depends on. The package still opens in Xcode if wanted.
+
+Two consequences that must be handled explicitly:
+
+- A bare SPM executable launches as an accessory process with no Dock presence or menu bar focus. `SevenSevenSevenApp.init` calls `NSApplication.shared.setActivationPolicy(.regular)` to correct this.
+- `make-app.sh` assembles `SevenSevenSeven.app` around the built binary with a minimal `Info.plist`, so the app is double-clickable rather than launched through `swift run`.
 
 ---
 
@@ -71,9 +81,11 @@ symbolic-network/
 
 `GraphStore` loads `data/graph.json` from disk at launch. The path is resolved in this order:
 
-1. A bookmark stored in `UserDefaults`, if the user has previously chosen a file.
-2. `../../data/graph.json` resolved relative to the app bundle, which is correct when running from the Xcode build products directory inside the repo.
+1. A path stored in `UserDefaults`, if the user has previously chosen a file.
+2. An upward walk from the executable's own directory, testing `data/graph.json` at each ancestor and stopping at the filesystem root or after eight levels.
 3. Otherwise the app shows a "locate graph.json" screen with an `NSOpenPanel`, and stores the choice for next launch.
+
+The upward walk rather than a fixed relative path: the binary sits at `.build/debug/` during development but inside `SevenSevenSeven.app/Contents/MacOS/` once bundled, and those are different depths below the repo. Walking up until `data/graph.json` appears is correct for both, and `GraphLocator` is a pure function over a starting URL so it is directly testable.
 
 **App Sandbox is disabled.** This is a personal tool built from source and run locally, never distributed through the App Store, and disabling the sandbox is what allows it to read the repo file directly. The alternative — sandboxed with a security-scoped bookmark — adds real complexity for no benefit at this scale. This decision is what makes step 2 above viable.
 
