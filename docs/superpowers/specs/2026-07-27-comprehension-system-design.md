@@ -313,11 +313,35 @@ The Architecture tour is simply `thread.architecture` — the spine. Replay-by-s
 
 ### Tree action vocabulary
 
-Declarative, so beats stay data:
+Declarative, so beats stay data.
 
-`highlight(ids)` · `dim(ids)` · `isolate(ids)` · `traverse(from, to)` · `badge(node, glyph)` · `annotate(node, text)` · `reset`
+**Attention:** `highlight(ids)` · `dim(ids)` · `isolate(ids)` · `traverse(from, to)` · `reset`
 
-`traverse` is the one that matters most: it is what makes the Chesed/tin lie impossible to tell, because the highlight visibly *leaves* row 4.
+**Notation:** `badge(node, glyph)` · `annotate(node, text)` · `group(ids, label)` · `lane(key_scale_row, label)`
+
+**Relation:** `tie(a, b, label)` · `derive(from, to, label)` · `interpret(from, to, label)` · `forbid(a, b, label)`
+
+`traverse` makes the Chesed/tin lie hard to tell, because the highlight visibly *leaves* row 4. The relation verbs make it impossible to draw.
+
+### The visual grammar is bound to the link taxonomy
+
+Each link kind has exactly one rendering, and **the renderer reads the kind off the link — the author never picks the arrow.**
+
+| Link kind | Rendering | Why |
+|---|---|---|
+| `direct_derivation` | Solid line, **arrowhead** | Directional: one thing produces another |
+| `shared_key_scale_placement` | Bracketed tie, **no arrowhead** | Not directional. Two things sit in a row; neither causes the other |
+| `interpretive_explanation` | Dashed line, arrowhead, distinct hue | Directional but editorial — this app's reading, not the source's |
+
+**This is the single most important rule in the visual layer.** A shared row is not a cause, so it must not be drawable as one. An author who mistypes a link gets the wrong picture immediately and visibly, rather than shipping a fluent falsehood. The grammar has no way to express "Chesed causes tin," which is exactly why the Chesed/tin error could not survive being drawn.
+
+`forbid(a, b, label)` renders the crossed-out arrow explicitly — used to teach the absence of a link, and as the visual form of a falsification puzzle (§18.2). A puzzle can now be posed by drawing a chain with an arrowhead where a tie belongs and asking which stroke is wrong.
+
+### Group boxes and lanes
+
+`group(ids, label)` draws a labelled boundary around a set — the seven Doubles, the three Mothers, a pillar. `lane(key_scale_row, label)` draws the horizontal band of a Key Scale row.
+
+Lanes matter more than they look. Rendering row 4 and row 21 as separate bands makes "these are different rows" a fact of the picture rather than a claim in the prose, and it is what lets a reader *see* that Jupiter appears twice.
 
 ---
 
