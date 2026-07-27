@@ -1,7 +1,7 @@
 // src/graph.ts
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { GraphSchema, NodeSchema, EdgeSchema } from './schema.js';
-import type { Graph, Node, Edge } from './schema.js';
+import type { Graph, Node, Edge, Relationship } from './schema.js';
 
 export class GraphManager {
   private filePath: string;
@@ -70,6 +70,20 @@ export class GraphManager {
       );
     }
     this.graph.edges.push(validated);
+  }
+
+  // Rewrites the citation on one edge, identified by the same triple addEdge
+  // treats as unique. Notes are the only mutable field: an edge's endpoints and
+  // relationship are claims about the system, but its citation is a claim about
+  // a book, and those get corrected when the book is actually consulted.
+  updateEdgeNotes(source: string, target: string, relationshipType: Relationship, notes: string): void {
+    const edge = this.graph.edges.find(
+      e => e.source === source && e.target === target && e.relationship_type === relationshipType
+    );
+    if (!edge) {
+      throw new Error(`No edge "${source} --[${relationshipType}]--> ${target}" to update`);
+    }
+    edge.notes = notes;
   }
 
   // Returns every node adjacent to `id`, following edges in both directions.

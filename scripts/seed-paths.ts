@@ -161,7 +161,7 @@ for (const p of PATHS) {
       inverse_label: 'HAS_PATH',
       bidirectional: false,
       tradition: 'Qabalah',
-      notes: `Crowley, 777, col. I — path ${p.num} joins ${sephirahNames[0]} to ${sephirahNames[1]}`,
+      notes: `Crowley, 777, col. I (Key Scale) numbers this path ${p.num}; its termini are read from the Tree of Life diagram, not from col. I`,
     });
   }
 
@@ -172,7 +172,7 @@ for (const p of PATHS) {
     weight: 1.0,
     bidirectional: true,
     tradition: 'Qabalah',
-    notes: 'Crowley, 777, col. IV',
+    notes: 'Crowley, 777, col. II (Hebrew names of Numbers and Letters)',
   });
 
   addEdge({
@@ -182,7 +182,7 @@ for (const p of PATHS) {
     weight: 1.0,
     bidirectional: true,
     tradition: 'Hermetic',
-    notes: 'Crowley, 777, col. V',
+    notes: 'Crowley, 777, col. XIV (General Attributions of the Tarot)',
   });
 }
 
@@ -204,7 +204,7 @@ addEdge({
   bidirectional: true,
   tradition: 'Thelemic',
   notes:
-    'Liber AL vel Legis II:57 "Tzaddi is not the Star"; see The Book of Thoth. Crowley reassigns the Star to Heh, against 777 col. V',
+    'Liber AL vel Legis I:57 "but Tzaddi is not the Star"; Crowley\'s New Comment thereon reassigns the Star to Heh, against 777 col. XIV. Spelt out in full in The Book of Thoth',
 });
 
 addEdge({
@@ -215,7 +215,7 @@ addEdge({
   bidirectional: true,
   tradition: 'Thelemic',
   notes:
-    'Liber AL vel Legis II:57 "Tzaddi is not the Star"; see The Book of Thoth. Crowley reassigns the Emperor to Tzaddi, against 777 col. V',
+    'Liber AL vel Legis I:57 "but Tzaddi is not the Star"; Crowley\'s New Comment thereon reassigns the Emperor to Tzaddi, against 777 col. XIV. Spelt out in full in The Book of Thoth',
 });
 
 gm.save();

@@ -136,6 +136,32 @@ describe('addEdge / getNeighbors', () => {
     expect(gm.getGraph().edges).toHaveLength(2);
   });
 
+  it('updateEdgeNotes rewrites the citation on a matching edge', () => {
+    const gm = new GraphManager(filePath);
+    gm.load();
+    gm.addNode(jupiter);
+    gm.addNode(tin);
+    gm.addEdge(EdgeSchema.parse({ ...rulesEdge, notes: 'Crowley, 777, col. XXXVIII' }));
+
+    gm.updateEdgeNotes('jupiter-roman', 'metal-tin', 'RULES', 'Crowley, 777, col. LXXXI');
+
+    const [edge] = gm.getGraph().edges;
+    expect(edge.notes).toBe('Crowley, 777, col. LXXXI');
+    expect(edge.weight).toBe(1.0); // nothing else disturbed
+  });
+
+  it('updateEdgeNotes throws when no edge matches the triple', () => {
+    const gm = new GraphManager(filePath);
+    gm.load();
+    gm.addNode(jupiter);
+    gm.addNode(tin);
+    gm.addEdge(rulesEdge);
+
+    expect(() =>
+      gm.updateEdgeNotes('jupiter-roman', 'metal-tin', 'CORRESPONDS_TO', 'x')
+    ).toThrow('No edge "jupiter-roman --[CORRESPONDS_TO]--> metal-tin"');
+  });
+
   it('addEdge throws if source node does not exist', () => {
     const gm = new GraphManager(filePath);
     gm.load();

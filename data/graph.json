@@ -1259,7 +1259,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Hermetic",
-      "notes": "Crowley, 777, col. XXXIX"
+      "notes": "Crowley, 777, col. VI (The Heavens of Assiah)"
     },
     {
       "source": "chesed-qabalah",
@@ -1268,7 +1268,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Hermetic",
-      "notes": "Crowley, 777, col. XXXIX"
+      "notes": "Crowley, 777, col. VI (The Heavens of Assiah)"
     },
     {
       "source": "geburah-qabalah",
@@ -1277,7 +1277,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Hermetic",
-      "notes": "Crowley, 777, col. XXXIX"
+      "notes": "Crowley, 777, col. VI (The Heavens of Assiah)"
     },
     {
       "source": "tiphareth-qabalah",
@@ -1286,7 +1286,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Hermetic",
-      "notes": "Crowley, 777, col. XXXIX"
+      "notes": "Crowley, 777, col. VI (The Heavens of Assiah)"
     },
     {
       "source": "netzach-qabalah",
@@ -1295,7 +1295,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Hermetic",
-      "notes": "Crowley, 777, col. XXXIX"
+      "notes": "Crowley, 777, col. VI (The Heavens of Assiah)"
     },
     {
       "source": "hod-qabalah",
@@ -1304,7 +1304,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Hermetic",
-      "notes": "Crowley, 777, col. XXXIX"
+      "notes": "Crowley, 777, col. VI (The Heavens of Assiah)"
     },
     {
       "source": "yesod-qabalah",
@@ -1313,7 +1313,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Hermetic",
-      "notes": "Crowley, 777, col. XXXIX"
+      "notes": "Crowley, 777, col. VI (The Heavens of Assiah)"
     },
     {
       "source": "planet-saturn",
@@ -1323,7 +1323,7 @@
       "inverse_label": "IS_RULED_BY",
       "bidirectional": false,
       "tradition": "Hermetic",
-      "notes": "Crowley, 777, col. XXXVIII"
+      "notes": "Crowley, 777, col. LXXXI (Metals), Table III"
     },
     {
       "source": "planet-jupiter",
@@ -1333,7 +1333,7 @@
       "inverse_label": "IS_RULED_BY",
       "bidirectional": false,
       "tradition": "Hermetic",
-      "notes": "Crowley, 777, col. XXXVIII"
+      "notes": "Crowley, 777, col. LXXXI (Metals), Table III"
     },
     {
       "source": "planet-mars",
@@ -1343,7 +1343,7 @@
       "inverse_label": "IS_RULED_BY",
       "bidirectional": false,
       "tradition": "Hermetic",
-      "notes": "Crowley, 777, col. XXXVIII"
+      "notes": "Crowley, 777, col. LXXXI (Metals), Table III"
     },
     {
       "source": "planet-sun",
@@ -1353,7 +1353,7 @@
       "inverse_label": "IS_RULED_BY",
       "bidirectional": false,
       "tradition": "Hermetic",
-      "notes": "Crowley, 777, col. XXXVIII"
+      "notes": "Crowley, 777, col. LXXXI (Metals), Table III"
     },
     {
       "source": "planet-venus",
@@ -1363,7 +1363,7 @@
       "inverse_label": "IS_RULED_BY",
       "bidirectional": false,
       "tradition": "Hermetic",
-      "notes": "Crowley, 777, col. XXXVIII"
+      "notes": "Crowley, 777, col. LXXXI (Metals), Table III"
     },
     {
       "source": "planet-mercury",
@@ -1373,7 +1373,7 @@
       "inverse_label": "IS_RULED_BY",
       "bidirectional": false,
       "tradition": "Hermetic",
-      "notes": "Crowley, 777, col. XXXVIII"
+      "notes": "Crowley, 777, col. LXXXI (Metals), Table III"
     },
     {
       "source": "planet-moon",
@@ -1383,7 +1383,7 @@
       "inverse_label": "IS_RULED_BY",
       "bidirectional": false,
       "tradition": "Hermetic",
-      "notes": "Crowley, 777, col. XXXVIII"
+      "notes": "Crowley, 777, col. LXXXI (Metals), Table III"
     },
     {
       "source": "malkuth-qabalah",
@@ -1392,7 +1392,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Hermetic",
-      "notes": "Crowley, 777, col. V"
+      "notes": "Crowley, 777, col. XI (The Elements, with their Planetary Rulers)"
     },
     {
       "source": "geburah-qabalah",
@@ -1401,7 +1401,7 @@
       "weight": 0.8,
       "bidirectional": true,
       "tradition": "Hermetic",
-      "notes": "Crowley, 777, col. V — Fire attributed to Geburah via Mars"
+      "notes": "Crowley, 777, col. XI (The Elements, with their Planetary Rulers)"
     },
     {
       "source": "binah-qabalah",
@@ -1410,7 +1410,7 @@
       "weight": 0.8,
       "bidirectional": true,
       "tradition": "Hermetic",
-      "notes": "Crowley, 777, col. V — Water attributed to Binah, the Great Sea"
+      "notes": "Crowley, 777, col. XI (The Elements, with their Planetary Rulers)"
     },
     {
       "source": "tiphareth-qabalah",
@@ -1419,7 +1419,7 @@
       "weight": 0.8,
       "bidirectional": true,
       "tradition": "Hermetic",
-      "notes": "Crowley, 777 — Air/Spirit associated with Tiphareth"
+      "notes": "Crowley, 777, col. XI (The Elements, with their Planetary Rulers)"
     },
     {
       "source": "path-11-aleph",
@@ -1429,7 +1429,7 @@
       "inverse_label": "HAS_PATH",
       "bidirectional": false,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. I — path 11 joins Kether to Chokmah"
+      "notes": "Crowley, 777, col. I (Key Scale) numbers this path 11; its termini are read from the Tree of Life diagram, not from col. I"
     },
     {
       "source": "path-11-aleph",
@@ -1439,7 +1439,7 @@
       "inverse_label": "HAS_PATH",
       "bidirectional": false,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. I — path 11 joins Kether to Chokmah"
+      "notes": "Crowley, 777, col. I (Key Scale) numbers this path 11; its termini are read from the Tree of Life diagram, not from col. I"
     },
     {
       "source": "path-11-aleph",
@@ -1448,7 +1448,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. IV"
+      "notes": "Crowley, 777, col. II (Hebrew names of Numbers and Letters)"
     },
     {
       "source": "path-11-aleph",
@@ -1457,7 +1457,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Hermetic",
-      "notes": "Crowley, 777, col. V"
+      "notes": "Crowley, 777, col. XIV (General Attributions of the Tarot)"
     },
     {
       "source": "path-12-beth",
@@ -1467,7 +1467,7 @@
       "inverse_label": "HAS_PATH",
       "bidirectional": false,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. I — path 12 joins Kether to Binah"
+      "notes": "Crowley, 777, col. I (Key Scale) numbers this path 12; its termini are read from the Tree of Life diagram, not from col. I"
     },
     {
       "source": "path-12-beth",
@@ -1477,7 +1477,7 @@
       "inverse_label": "HAS_PATH",
       "bidirectional": false,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. I — path 12 joins Kether to Binah"
+      "notes": "Crowley, 777, col. I (Key Scale) numbers this path 12; its termini are read from the Tree of Life diagram, not from col. I"
     },
     {
       "source": "path-12-beth",
@@ -1486,7 +1486,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. IV"
+      "notes": "Crowley, 777, col. II (Hebrew names of Numbers and Letters)"
     },
     {
       "source": "path-12-beth",
@@ -1495,7 +1495,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Hermetic",
-      "notes": "Crowley, 777, col. V"
+      "notes": "Crowley, 777, col. XIV (General Attributions of the Tarot)"
     },
     {
       "source": "path-13-gimel",
@@ -1505,7 +1505,7 @@
       "inverse_label": "HAS_PATH",
       "bidirectional": false,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. I — path 13 joins Kether to Tiphareth"
+      "notes": "Crowley, 777, col. I (Key Scale) numbers this path 13; its termini are read from the Tree of Life diagram, not from col. I"
     },
     {
       "source": "path-13-gimel",
@@ -1515,7 +1515,7 @@
       "inverse_label": "HAS_PATH",
       "bidirectional": false,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. I — path 13 joins Kether to Tiphareth"
+      "notes": "Crowley, 777, col. I (Key Scale) numbers this path 13; its termini are read from the Tree of Life diagram, not from col. I"
     },
     {
       "source": "path-13-gimel",
@@ -1524,7 +1524,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. IV"
+      "notes": "Crowley, 777, col. II (Hebrew names of Numbers and Letters)"
     },
     {
       "source": "path-13-gimel",
@@ -1533,7 +1533,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Hermetic",
-      "notes": "Crowley, 777, col. V"
+      "notes": "Crowley, 777, col. XIV (General Attributions of the Tarot)"
     },
     {
       "source": "path-14-daleth",
@@ -1543,7 +1543,7 @@
       "inverse_label": "HAS_PATH",
       "bidirectional": false,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. I — path 14 joins Chokmah to Binah"
+      "notes": "Crowley, 777, col. I (Key Scale) numbers this path 14; its termini are read from the Tree of Life diagram, not from col. I"
     },
     {
       "source": "path-14-daleth",
@@ -1553,7 +1553,7 @@
       "inverse_label": "HAS_PATH",
       "bidirectional": false,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. I — path 14 joins Chokmah to Binah"
+      "notes": "Crowley, 777, col. I (Key Scale) numbers this path 14; its termini are read from the Tree of Life diagram, not from col. I"
     },
     {
       "source": "path-14-daleth",
@@ -1562,7 +1562,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. IV"
+      "notes": "Crowley, 777, col. II (Hebrew names of Numbers and Letters)"
     },
     {
       "source": "path-14-daleth",
@@ -1571,7 +1571,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Hermetic",
-      "notes": "Crowley, 777, col. V"
+      "notes": "Crowley, 777, col. XIV (General Attributions of the Tarot)"
     },
     {
       "source": "path-15-heh",
@@ -1581,7 +1581,7 @@
       "inverse_label": "HAS_PATH",
       "bidirectional": false,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. I — path 15 joins Chokmah to Tiphareth"
+      "notes": "Crowley, 777, col. I (Key Scale) numbers this path 15; its termini are read from the Tree of Life diagram, not from col. I"
     },
     {
       "source": "path-15-heh",
@@ -1591,7 +1591,7 @@
       "inverse_label": "HAS_PATH",
       "bidirectional": false,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. I — path 15 joins Chokmah to Tiphareth"
+      "notes": "Crowley, 777, col. I (Key Scale) numbers this path 15; its termini are read from the Tree of Life diagram, not from col. I"
     },
     {
       "source": "path-15-heh",
@@ -1600,7 +1600,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. IV"
+      "notes": "Crowley, 777, col. II (Hebrew names of Numbers and Letters)"
     },
     {
       "source": "path-15-heh",
@@ -1609,7 +1609,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Hermetic",
-      "notes": "Crowley, 777, col. V"
+      "notes": "Crowley, 777, col. XIV (General Attributions of the Tarot)"
     },
     {
       "source": "path-16-vau",
@@ -1619,7 +1619,7 @@
       "inverse_label": "HAS_PATH",
       "bidirectional": false,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. I — path 16 joins Chokmah to Chesed"
+      "notes": "Crowley, 777, col. I (Key Scale) numbers this path 16; its termini are read from the Tree of Life diagram, not from col. I"
     },
     {
       "source": "path-16-vau",
@@ -1629,7 +1629,7 @@
       "inverse_label": "HAS_PATH",
       "bidirectional": false,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. I — path 16 joins Chokmah to Chesed"
+      "notes": "Crowley, 777, col. I (Key Scale) numbers this path 16; its termini are read from the Tree of Life diagram, not from col. I"
     },
     {
       "source": "path-16-vau",
@@ -1638,7 +1638,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. IV"
+      "notes": "Crowley, 777, col. II (Hebrew names of Numbers and Letters)"
     },
     {
       "source": "path-16-vau",
@@ -1647,7 +1647,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Hermetic",
-      "notes": "Crowley, 777, col. V"
+      "notes": "Crowley, 777, col. XIV (General Attributions of the Tarot)"
     },
     {
       "source": "path-17-zain",
@@ -1657,7 +1657,7 @@
       "inverse_label": "HAS_PATH",
       "bidirectional": false,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. I — path 17 joins Binah to Tiphareth"
+      "notes": "Crowley, 777, col. I (Key Scale) numbers this path 17; its termini are read from the Tree of Life diagram, not from col. I"
     },
     {
       "source": "path-17-zain",
@@ -1667,7 +1667,7 @@
       "inverse_label": "HAS_PATH",
       "bidirectional": false,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. I — path 17 joins Binah to Tiphareth"
+      "notes": "Crowley, 777, col. I (Key Scale) numbers this path 17; its termini are read from the Tree of Life diagram, not from col. I"
     },
     {
       "source": "path-17-zain",
@@ -1676,7 +1676,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. IV"
+      "notes": "Crowley, 777, col. II (Hebrew names of Numbers and Letters)"
     },
     {
       "source": "path-17-zain",
@@ -1685,7 +1685,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Hermetic",
-      "notes": "Crowley, 777, col. V"
+      "notes": "Crowley, 777, col. XIV (General Attributions of the Tarot)"
     },
     {
       "source": "path-18-cheth",
@@ -1695,7 +1695,7 @@
       "inverse_label": "HAS_PATH",
       "bidirectional": false,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. I — path 18 joins Binah to Geburah"
+      "notes": "Crowley, 777, col. I (Key Scale) numbers this path 18; its termini are read from the Tree of Life diagram, not from col. I"
     },
     {
       "source": "path-18-cheth",
@@ -1705,7 +1705,7 @@
       "inverse_label": "HAS_PATH",
       "bidirectional": false,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. I — path 18 joins Binah to Geburah"
+      "notes": "Crowley, 777, col. I (Key Scale) numbers this path 18; its termini are read from the Tree of Life diagram, not from col. I"
     },
     {
       "source": "path-18-cheth",
@@ -1714,7 +1714,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. IV"
+      "notes": "Crowley, 777, col. II (Hebrew names of Numbers and Letters)"
     },
     {
       "source": "path-18-cheth",
@@ -1723,7 +1723,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Hermetic",
-      "notes": "Crowley, 777, col. V"
+      "notes": "Crowley, 777, col. XIV (General Attributions of the Tarot)"
     },
     {
       "source": "path-19-teth",
@@ -1733,7 +1733,7 @@
       "inverse_label": "HAS_PATH",
       "bidirectional": false,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. I — path 19 joins Chesed to Geburah"
+      "notes": "Crowley, 777, col. I (Key Scale) numbers this path 19; its termini are read from the Tree of Life diagram, not from col. I"
     },
     {
       "source": "path-19-teth",
@@ -1743,7 +1743,7 @@
       "inverse_label": "HAS_PATH",
       "bidirectional": false,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. I — path 19 joins Chesed to Geburah"
+      "notes": "Crowley, 777, col. I (Key Scale) numbers this path 19; its termini are read from the Tree of Life diagram, not from col. I"
     },
     {
       "source": "path-19-teth",
@@ -1752,7 +1752,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. IV"
+      "notes": "Crowley, 777, col. II (Hebrew names of Numbers and Letters)"
     },
     {
       "source": "path-19-teth",
@@ -1761,7 +1761,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Hermetic",
-      "notes": "Crowley, 777, col. V"
+      "notes": "Crowley, 777, col. XIV (General Attributions of the Tarot)"
     },
     {
       "source": "path-20-yod",
@@ -1771,7 +1771,7 @@
       "inverse_label": "HAS_PATH",
       "bidirectional": false,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. I — path 20 joins Chesed to Tiphareth"
+      "notes": "Crowley, 777, col. I (Key Scale) numbers this path 20; its termini are read from the Tree of Life diagram, not from col. I"
     },
     {
       "source": "path-20-yod",
@@ -1781,7 +1781,7 @@
       "inverse_label": "HAS_PATH",
       "bidirectional": false,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. I — path 20 joins Chesed to Tiphareth"
+      "notes": "Crowley, 777, col. I (Key Scale) numbers this path 20; its termini are read from the Tree of Life diagram, not from col. I"
     },
     {
       "source": "path-20-yod",
@@ -1790,7 +1790,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. IV"
+      "notes": "Crowley, 777, col. II (Hebrew names of Numbers and Letters)"
     },
     {
       "source": "path-20-yod",
@@ -1799,7 +1799,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Hermetic",
-      "notes": "Crowley, 777, col. V"
+      "notes": "Crowley, 777, col. XIV (General Attributions of the Tarot)"
     },
     {
       "source": "path-21-kaph",
@@ -1809,7 +1809,7 @@
       "inverse_label": "HAS_PATH",
       "bidirectional": false,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. I — path 21 joins Chesed to Netzach"
+      "notes": "Crowley, 777, col. I (Key Scale) numbers this path 21; its termini are read from the Tree of Life diagram, not from col. I"
     },
     {
       "source": "path-21-kaph",
@@ -1819,7 +1819,7 @@
       "inverse_label": "HAS_PATH",
       "bidirectional": false,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. I — path 21 joins Chesed to Netzach"
+      "notes": "Crowley, 777, col. I (Key Scale) numbers this path 21; its termini are read from the Tree of Life diagram, not from col. I"
     },
     {
       "source": "path-21-kaph",
@@ -1828,7 +1828,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. IV"
+      "notes": "Crowley, 777, col. II (Hebrew names of Numbers and Letters)"
     },
     {
       "source": "path-21-kaph",
@@ -1837,7 +1837,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Hermetic",
-      "notes": "Crowley, 777, col. V"
+      "notes": "Crowley, 777, col. XIV (General Attributions of the Tarot)"
     },
     {
       "source": "path-22-lamed",
@@ -1847,7 +1847,7 @@
       "inverse_label": "HAS_PATH",
       "bidirectional": false,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. I — path 22 joins Geburah to Tiphareth"
+      "notes": "Crowley, 777, col. I (Key Scale) numbers this path 22; its termini are read from the Tree of Life diagram, not from col. I"
     },
     {
       "source": "path-22-lamed",
@@ -1857,7 +1857,7 @@
       "inverse_label": "HAS_PATH",
       "bidirectional": false,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. I — path 22 joins Geburah to Tiphareth"
+      "notes": "Crowley, 777, col. I (Key Scale) numbers this path 22; its termini are read from the Tree of Life diagram, not from col. I"
     },
     {
       "source": "path-22-lamed",
@@ -1866,7 +1866,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. IV"
+      "notes": "Crowley, 777, col. II (Hebrew names of Numbers and Letters)"
     },
     {
       "source": "path-22-lamed",
@@ -1875,7 +1875,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Hermetic",
-      "notes": "Crowley, 777, col. V"
+      "notes": "Crowley, 777, col. XIV (General Attributions of the Tarot)"
     },
     {
       "source": "path-23-mem",
@@ -1885,7 +1885,7 @@
       "inverse_label": "HAS_PATH",
       "bidirectional": false,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. I — path 23 joins Geburah to Hod"
+      "notes": "Crowley, 777, col. I (Key Scale) numbers this path 23; its termini are read from the Tree of Life diagram, not from col. I"
     },
     {
       "source": "path-23-mem",
@@ -1895,7 +1895,7 @@
       "inverse_label": "HAS_PATH",
       "bidirectional": false,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. I — path 23 joins Geburah to Hod"
+      "notes": "Crowley, 777, col. I (Key Scale) numbers this path 23; its termini are read from the Tree of Life diagram, not from col. I"
     },
     {
       "source": "path-23-mem",
@@ -1904,7 +1904,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. IV"
+      "notes": "Crowley, 777, col. II (Hebrew names of Numbers and Letters)"
     },
     {
       "source": "path-23-mem",
@@ -1913,7 +1913,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Hermetic",
-      "notes": "Crowley, 777, col. V"
+      "notes": "Crowley, 777, col. XIV (General Attributions of the Tarot)"
     },
     {
       "source": "path-24-nun",
@@ -1923,7 +1923,7 @@
       "inverse_label": "HAS_PATH",
       "bidirectional": false,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. I — path 24 joins Tiphareth to Netzach"
+      "notes": "Crowley, 777, col. I (Key Scale) numbers this path 24; its termini are read from the Tree of Life diagram, not from col. I"
     },
     {
       "source": "path-24-nun",
@@ -1933,7 +1933,7 @@
       "inverse_label": "HAS_PATH",
       "bidirectional": false,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. I — path 24 joins Tiphareth to Netzach"
+      "notes": "Crowley, 777, col. I (Key Scale) numbers this path 24; its termini are read from the Tree of Life diagram, not from col. I"
     },
     {
       "source": "path-24-nun",
@@ -1942,7 +1942,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. IV"
+      "notes": "Crowley, 777, col. II (Hebrew names of Numbers and Letters)"
     },
     {
       "source": "path-24-nun",
@@ -1951,7 +1951,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Hermetic",
-      "notes": "Crowley, 777, col. V"
+      "notes": "Crowley, 777, col. XIV (General Attributions of the Tarot)"
     },
     {
       "source": "path-25-samekh",
@@ -1961,7 +1961,7 @@
       "inverse_label": "HAS_PATH",
       "bidirectional": false,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. I — path 25 joins Tiphareth to Yesod"
+      "notes": "Crowley, 777, col. I (Key Scale) numbers this path 25; its termini are read from the Tree of Life diagram, not from col. I"
     },
     {
       "source": "path-25-samekh",
@@ -1971,7 +1971,7 @@
       "inverse_label": "HAS_PATH",
       "bidirectional": false,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. I — path 25 joins Tiphareth to Yesod"
+      "notes": "Crowley, 777, col. I (Key Scale) numbers this path 25; its termini are read from the Tree of Life diagram, not from col. I"
     },
     {
       "source": "path-25-samekh",
@@ -1980,7 +1980,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. IV"
+      "notes": "Crowley, 777, col. II (Hebrew names of Numbers and Letters)"
     },
     {
       "source": "path-25-samekh",
@@ -1989,7 +1989,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Hermetic",
-      "notes": "Crowley, 777, col. V"
+      "notes": "Crowley, 777, col. XIV (General Attributions of the Tarot)"
     },
     {
       "source": "path-26-ayin",
@@ -1999,7 +1999,7 @@
       "inverse_label": "HAS_PATH",
       "bidirectional": false,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. I — path 26 joins Tiphareth to Hod"
+      "notes": "Crowley, 777, col. I (Key Scale) numbers this path 26; its termini are read from the Tree of Life diagram, not from col. I"
     },
     {
       "source": "path-26-ayin",
@@ -2009,7 +2009,7 @@
       "inverse_label": "HAS_PATH",
       "bidirectional": false,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. I — path 26 joins Tiphareth to Hod"
+      "notes": "Crowley, 777, col. I (Key Scale) numbers this path 26; its termini are read from the Tree of Life diagram, not from col. I"
     },
     {
       "source": "path-26-ayin",
@@ -2018,7 +2018,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. IV"
+      "notes": "Crowley, 777, col. II (Hebrew names of Numbers and Letters)"
     },
     {
       "source": "path-26-ayin",
@@ -2027,7 +2027,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Hermetic",
-      "notes": "Crowley, 777, col. V"
+      "notes": "Crowley, 777, col. XIV (General Attributions of the Tarot)"
     },
     {
       "source": "path-27-peh",
@@ -2037,7 +2037,7 @@
       "inverse_label": "HAS_PATH",
       "bidirectional": false,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. I — path 27 joins Netzach to Hod"
+      "notes": "Crowley, 777, col. I (Key Scale) numbers this path 27; its termini are read from the Tree of Life diagram, not from col. I"
     },
     {
       "source": "path-27-peh",
@@ -2047,7 +2047,7 @@
       "inverse_label": "HAS_PATH",
       "bidirectional": false,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. I — path 27 joins Netzach to Hod"
+      "notes": "Crowley, 777, col. I (Key Scale) numbers this path 27; its termini are read from the Tree of Life diagram, not from col. I"
     },
     {
       "source": "path-27-peh",
@@ -2056,7 +2056,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. IV"
+      "notes": "Crowley, 777, col. II (Hebrew names of Numbers and Letters)"
     },
     {
       "source": "path-27-peh",
@@ -2065,7 +2065,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Hermetic",
-      "notes": "Crowley, 777, col. V"
+      "notes": "Crowley, 777, col. XIV (General Attributions of the Tarot)"
     },
     {
       "source": "path-28-tzaddi",
@@ -2075,7 +2075,7 @@
       "inverse_label": "HAS_PATH",
       "bidirectional": false,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. I — path 28 joins Netzach to Yesod"
+      "notes": "Crowley, 777, col. I (Key Scale) numbers this path 28; its termini are read from the Tree of Life diagram, not from col. I"
     },
     {
       "source": "path-28-tzaddi",
@@ -2085,7 +2085,7 @@
       "inverse_label": "HAS_PATH",
       "bidirectional": false,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. I — path 28 joins Netzach to Yesod"
+      "notes": "Crowley, 777, col. I (Key Scale) numbers this path 28; its termini are read from the Tree of Life diagram, not from col. I"
     },
     {
       "source": "path-28-tzaddi",
@@ -2094,7 +2094,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. IV"
+      "notes": "Crowley, 777, col. II (Hebrew names of Numbers and Letters)"
     },
     {
       "source": "path-28-tzaddi",
@@ -2103,7 +2103,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Hermetic",
-      "notes": "Crowley, 777, col. V"
+      "notes": "Crowley, 777, col. XIV (General Attributions of the Tarot)"
     },
     {
       "source": "path-29-qoph",
@@ -2113,7 +2113,7 @@
       "inverse_label": "HAS_PATH",
       "bidirectional": false,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. I — path 29 joins Netzach to Malkuth"
+      "notes": "Crowley, 777, col. I (Key Scale) numbers this path 29; its termini are read from the Tree of Life diagram, not from col. I"
     },
     {
       "source": "path-29-qoph",
@@ -2123,7 +2123,7 @@
       "inverse_label": "HAS_PATH",
       "bidirectional": false,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. I — path 29 joins Netzach to Malkuth"
+      "notes": "Crowley, 777, col. I (Key Scale) numbers this path 29; its termini are read from the Tree of Life diagram, not from col. I"
     },
     {
       "source": "path-29-qoph",
@@ -2132,7 +2132,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. IV"
+      "notes": "Crowley, 777, col. II (Hebrew names of Numbers and Letters)"
     },
     {
       "source": "path-29-qoph",
@@ -2141,7 +2141,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Hermetic",
-      "notes": "Crowley, 777, col. V"
+      "notes": "Crowley, 777, col. XIV (General Attributions of the Tarot)"
     },
     {
       "source": "path-30-resh",
@@ -2151,7 +2151,7 @@
       "inverse_label": "HAS_PATH",
       "bidirectional": false,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. I — path 30 joins Hod to Yesod"
+      "notes": "Crowley, 777, col. I (Key Scale) numbers this path 30; its termini are read from the Tree of Life diagram, not from col. I"
     },
     {
       "source": "path-30-resh",
@@ -2161,7 +2161,7 @@
       "inverse_label": "HAS_PATH",
       "bidirectional": false,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. I — path 30 joins Hod to Yesod"
+      "notes": "Crowley, 777, col. I (Key Scale) numbers this path 30; its termini are read from the Tree of Life diagram, not from col. I"
     },
     {
       "source": "path-30-resh",
@@ -2170,7 +2170,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. IV"
+      "notes": "Crowley, 777, col. II (Hebrew names of Numbers and Letters)"
     },
     {
       "source": "path-30-resh",
@@ -2179,7 +2179,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Hermetic",
-      "notes": "Crowley, 777, col. V"
+      "notes": "Crowley, 777, col. XIV (General Attributions of the Tarot)"
     },
     {
       "source": "path-31-shin",
@@ -2189,7 +2189,7 @@
       "inverse_label": "HAS_PATH",
       "bidirectional": false,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. I — path 31 joins Hod to Malkuth"
+      "notes": "Crowley, 777, col. I (Key Scale) numbers this path 31; its termini are read from the Tree of Life diagram, not from col. I"
     },
     {
       "source": "path-31-shin",
@@ -2199,7 +2199,7 @@
       "inverse_label": "HAS_PATH",
       "bidirectional": false,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. I — path 31 joins Hod to Malkuth"
+      "notes": "Crowley, 777, col. I (Key Scale) numbers this path 31; its termini are read from the Tree of Life diagram, not from col. I"
     },
     {
       "source": "path-31-shin",
@@ -2208,7 +2208,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. IV"
+      "notes": "Crowley, 777, col. II (Hebrew names of Numbers and Letters)"
     },
     {
       "source": "path-31-shin",
@@ -2217,7 +2217,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Hermetic",
-      "notes": "Crowley, 777, col. V"
+      "notes": "Crowley, 777, col. XIV (General Attributions of the Tarot)"
     },
     {
       "source": "path-32-tau",
@@ -2227,7 +2227,7 @@
       "inverse_label": "HAS_PATH",
       "bidirectional": false,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. I — path 32 joins Yesod to Malkuth"
+      "notes": "Crowley, 777, col. I (Key Scale) numbers this path 32; its termini are read from the Tree of Life diagram, not from col. I"
     },
     {
       "source": "path-32-tau",
@@ -2237,7 +2237,7 @@
       "inverse_label": "HAS_PATH",
       "bidirectional": false,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. I — path 32 joins Yesod to Malkuth"
+      "notes": "Crowley, 777, col. I (Key Scale) numbers this path 32; its termini are read from the Tree of Life diagram, not from col. I"
     },
     {
       "source": "path-32-tau",
@@ -2246,7 +2246,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Qabalah",
-      "notes": "Crowley, 777, col. IV"
+      "notes": "Crowley, 777, col. II (Hebrew names of Numbers and Letters)"
     },
     {
       "source": "path-32-tau",
@@ -2255,7 +2255,7 @@
       "weight": 1,
       "bidirectional": true,
       "tradition": "Hermetic",
-      "notes": "Crowley, 777, col. V"
+      "notes": "Crowley, 777, col. XIV (General Attributions of the Tarot)"
     },
     {
       "source": "path-15-heh",
@@ -2264,7 +2264,7 @@
       "weight": 0.9,
       "bidirectional": true,
       "tradition": "Thelemic",
-      "notes": "Liber AL vel Legis II:57 \"Tzaddi is not the Star\"; see The Book of Thoth. Crowley reassigns the Star to Heh, against 777 col. V"
+      "notes": "Liber AL vel Legis I:57 \"but Tzaddi is not the Star\"; Crowley's New Comment thereon reassigns the Star to Heh, against 777 col. XIV. Spelt out in full in The Book of Thoth"
     },
     {
       "source": "path-28-tzaddi",
@@ -2273,7 +2273,7 @@
       "weight": 0.9,
       "bidirectional": true,
       "tradition": "Thelemic",
-      "notes": "Liber AL vel Legis II:57 \"Tzaddi is not the Star\"; see The Book of Thoth. Crowley reassigns the Emperor to Tzaddi, against 777 col. V"
+      "notes": "Liber AL vel Legis I:57 \"but Tzaddi is not the Star\"; Crowley's New Comment thereon reassigns the Emperor to Tzaddi, against 777 col. XIV. Spelt out in full in The Book of Thoth"
     }
   ]
 }
