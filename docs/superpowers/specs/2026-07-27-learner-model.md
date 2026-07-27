@@ -122,10 +122,23 @@ Rejected by these answers, explicitly or by implication:
 - Explanations diluted for a generic beginner.
 - Rigid lesson sequences that block curiosity mid-thought.
 
+## 9. Revisit cadence
+
+> "primarily contextual, secondarily exploration-triggered, and only lightly time-based"
+
+In priority order:
+
+1. **Contextual (primary).** A mechanism resurfaces because it is genuinely operating in whatever is currently on screen. The trigger is the material, not a schedule.
+2. **Exploration-triggered (secondary).** Resurfacing keyed to where he has and hasn't been — a mechanism met once and not seen since, surfacing when he enters territory it governs.
+3. **Time-based (light only).** A faint decay signal at most. Not spaced repetition, not a review queue, not a streak.
+
+**Consequence:** the revisit system reads the graph and the exploration history, not a calendar. Any design whose resurfacing could fire on a node where the mechanism is not actually operating has failed this requirement.
+
+**Open sub-question:** how a contextual resurfacing announces itself — interrupt, quiet annotation, or wait to be noticed. Deliberately varied across the Phase 2 interaction models so the choice of model settles it.
+
 ## Still open
 
-- **Revisit cadence.** How often previously-learned mechanisms should resurface, and whether resurfacing is time-based, exploration-triggered, or purely contextual. Not yet asked.
-- **Pilot selection.** Path 15 / Heh / Emperor–Star versus a Malkuth-centred pilot. The Chesed/tin case has emerged as a third strong candidate, since it exercises the link taxonomy harder than either.
+- **Pilot selection.** Path 15 / Heh / Emperor–Star versus a Malkuth-centred pilot. The Chesed/tin case has emerged as a third strong candidate, since it exercises the link taxonomy harder than either. Max has since required that Chesed/tin appear as a stress test in *every* proposed interaction model, which may settle this.
 
 ---
 
