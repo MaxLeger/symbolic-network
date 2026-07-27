@@ -311,9 +311,38 @@ Each answers a different question: C what the unit is, A how a beat is delivered
 
 The Architecture tour is simply `thread.architecture` — the spine. Replay-by-section comes free because sections are beats.
 
-### Tree action vocabulary
+### The canonical views
 
-Declarative, so beats stay data.
+777 is a matrix. Rows are the Key Scale 0–32, columns are correspondence classes, every fact is a cell address. That is the source's own organisation, and the display system is built from slices of it rather than from bespoke diagrams.
+
+**Every beat declares exactly one view.** There are four, plus one modifier.
+
+| View | Shows | Legal relation verbs |
+|---|---|---|
+| `row` | One Key Scale row across its columns | `tie` only |
+| `column` | One column down all 32 rows | none |
+| `tree` | Rows 1–32 in canonical space; position carries meaning | none |
+| `chain` | A traversal crossing rows | `derive`, `interpret`, `forbid`, `tie` |
+| `group` | Labelled boundary over a set — a modifier, not a view | — |
+
+**Arrows exist only in `chain`.** `row`, `column` and `tree` are stative: they show what is aligned, never what produces what. In a row view every relationship is a tie *by construction* — you are looking at one row, so nothing in it can cause anything else in it. This is not a convention imposed on authors; it falls out of the structure, and it means the view enforces the grammar before the link typing does.
+
+```yaml
+view: chain
+lanes: [4, 21]
+```
+
+### Navigation: Tree is home, matrix is a mode
+
+The Tree remains the persistent anchor and the default surface. The matrix is entered — from any row band in a chain view, from a column reference in a beat, or from the map — and returned from.
+
+**Known risk, accepted deliberately.** The Tree is a projection of the row axis alone and structurally cannot display columns. Making it home therefore risks the column axis becoming second-class, and correspondence-as-mechanism never acquiring a permanent home.
+
+**Mitigation, required:** the architecture tour's final beat — correspondence as the mechanism linking the layers, per the learner-model sequence — takes place *in matrix mode*. Columns are introduced as the tour's destination rather than as a utility drawer. A reader who completes the spine thread has been to the matrix and knows what it is for.
+
+### Actions, scoped by view
+
+Declarative, so beats stay data. Attention and notation verbs are legal in every view; relation verbs are gated by the table above.
 
 **Attention:** `highlight(ids)` · `dim(ids)` · `isolate(ids)` · `traverse(from, to)` · `reset`
 
@@ -381,7 +410,11 @@ Synthesis prompts must never gate progress. "Restate this in your own words" as 
 
 **Thread player** — beat prose in a panel, Tree responding beside it. Forward, back, and jump-to-beat. Exiting mid-thread leaves the Tree where the thread left it.
 
-**Node detail** — gains a "mechanisms passing through here" section listing threads that touch this node. Existing correspondence rows are unchanged.
+**Matrix mode** — the row and column views. Entered from a row band, a column reference, or the map; always returns to the Tree. Column view is the one surface that teaches a column's own voice, and it is the only place the reader can read downward.
+
+**Node detail** — gains a "mechanisms passing through here" section listing threads that touch this node.
+
+A caution about this surface: node detail slices across rows *and* columns at once, and is therefore the only view with no counterpart in 777. It is convenient, and its shape was not dictated by the material — which is the likeliest reason the app currently reads as a wiki. It stays, but it is not the primary surface and beats do not use it.
 
 **Evidence expander** — any beat or correspondence row expands into the typed claim stack with locators and verification states.
 
