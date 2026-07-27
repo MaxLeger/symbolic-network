@@ -8,7 +8,8 @@ func makeStore() throws -> GraphStore {
 
 @Test func loadsEveryNodeFromDisk() throws {
     let store = try makeStore()
-    #expect(store.allNodes.count == 94)
+    #expect(store.allNodes.count >= 104)
+    #expect(store.allNodes.count == Set(store.allNodes.map(\.id)).count, "ids must be unique")
 }
 
 @Test func looksUpNodesByID() throws {

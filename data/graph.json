@@ -1249,6 +1249,136 @@
         "golden_dawn_name": "The World",
         "attribution": "Saturn"
       }
+    },
+    {
+      "id": "number-1",
+      "label": "1",
+      "category": "Number",
+      "tradition": "Qabalah",
+      "description": "The mystic number of Kether — 1, the sum of every integer up to 1",
+      "metadata": {
+        "value": 1,
+        "sephirah_number": 1,
+        "rule": "n(n+1)/2",
+        "summands": 1
+      }
+    },
+    {
+      "id": "number-3",
+      "label": "3",
+      "category": "Number",
+      "tradition": "Qabalah",
+      "description": "The mystic number of Chokmah — 1 + 2 + … + 2, the sum of every integer up to 2",
+      "metadata": {
+        "value": 3,
+        "sephirah_number": 2,
+        "rule": "n(n+1)/2",
+        "summands": 2
+      }
+    },
+    {
+      "id": "number-6",
+      "label": "6",
+      "category": "Number",
+      "tradition": "Qabalah",
+      "description": "The mystic number of Binah — 1 + 2 + … + 3, the sum of every integer up to 3",
+      "metadata": {
+        "value": 6,
+        "sephirah_number": 3,
+        "rule": "n(n+1)/2",
+        "summands": 3
+      }
+    },
+    {
+      "id": "number-10",
+      "label": "10",
+      "category": "Number",
+      "tradition": "Qabalah",
+      "description": "The mystic number of Chesed — 1 + 2 + … + 4, the sum of every integer up to 4",
+      "metadata": {
+        "value": 10,
+        "sephirah_number": 4,
+        "rule": "n(n+1)/2",
+        "summands": 4
+      }
+    },
+    {
+      "id": "number-15",
+      "label": "15",
+      "category": "Number",
+      "tradition": "Qabalah",
+      "description": "The mystic number of Geburah — 1 + 2 + … + 5, the sum of every integer up to 5",
+      "metadata": {
+        "value": 15,
+        "sephirah_number": 5,
+        "rule": "n(n+1)/2",
+        "summands": 5
+      }
+    },
+    {
+      "id": "number-21",
+      "label": "21",
+      "category": "Number",
+      "tradition": "Qabalah",
+      "description": "The mystic number of Tiphareth — 1 + 2 + … + 6, the sum of every integer up to 6",
+      "metadata": {
+        "value": 21,
+        "sephirah_number": 6,
+        "rule": "n(n+1)/2",
+        "summands": 6
+      }
+    },
+    {
+      "id": "number-28",
+      "label": "28",
+      "category": "Number",
+      "tradition": "Qabalah",
+      "description": "The mystic number of Netzach — 1 + 2 + … + 7, the sum of every integer up to 7",
+      "metadata": {
+        "value": 28,
+        "sephirah_number": 7,
+        "rule": "n(n+1)/2",
+        "summands": 7
+      }
+    },
+    {
+      "id": "number-36",
+      "label": "36",
+      "category": "Number",
+      "tradition": "Qabalah",
+      "description": "The mystic number of Hod — 1 + 2 + … + 8, the sum of every integer up to 8",
+      "metadata": {
+        "value": 36,
+        "sephirah_number": 8,
+        "rule": "n(n+1)/2",
+        "summands": 8
+      }
+    },
+    {
+      "id": "number-45",
+      "label": "45",
+      "category": "Number",
+      "tradition": "Qabalah",
+      "description": "The mystic number of Yesod — 1 + 2 + … + 9, the sum of every integer up to 9",
+      "metadata": {
+        "value": 45,
+        "sephirah_number": 9,
+        "rule": "n(n+1)/2",
+        "summands": 9
+      }
+    },
+    {
+      "id": "number-55",
+      "label": "55",
+      "category": "Number",
+      "tradition": "Qabalah",
+      "description": "The mystic number of Malkuth — 1 + 2 + … + 10, the sum of every integer up to 10",
+      "metadata": {
+        "value": 55,
+        "sephirah_number": 10,
+        "rule": "n(n+1)/2",
+        "summands": 10
+      }
     }
   ],
   "edges": [
@@ -2328,6 +2458,96 @@
       "bidirectional": true,
       "tradition": "Qabalah",
       "notes": "Crowley, 777, col. XI (The Elements, with their Planetary Rulers) — per Liber 418, Athyr XI"
+    },
+    {
+      "source": "kether-qabalah",
+      "target": "number-1",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. X (The Mystic Numbers of the Sephiroth) — the 1th triangular number"
+    },
+    {
+      "source": "chokmah-qabalah",
+      "target": "number-3",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. X (The Mystic Numbers of the Sephiroth) — the 2th triangular number"
+    },
+    {
+      "source": "binah-qabalah",
+      "target": "number-6",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. X (The Mystic Numbers of the Sephiroth) — the 3th triangular number"
+    },
+    {
+      "source": "chesed-qabalah",
+      "target": "number-10",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. X (The Mystic Numbers of the Sephiroth) — the 4th triangular number"
+    },
+    {
+      "source": "geburah-qabalah",
+      "target": "number-15",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. X (The Mystic Numbers of the Sephiroth) — the 5th triangular number"
+    },
+    {
+      "source": "tiphareth-qabalah",
+      "target": "number-21",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. X (The Mystic Numbers of the Sephiroth) — the 6th triangular number"
+    },
+    {
+      "source": "netzach-qabalah",
+      "target": "number-28",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. X (The Mystic Numbers of the Sephiroth) — the 7th triangular number"
+    },
+    {
+      "source": "hod-qabalah",
+      "target": "number-36",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. X (The Mystic Numbers of the Sephiroth) — the 8th triangular number"
+    },
+    {
+      "source": "yesod-qabalah",
+      "target": "number-45",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. X (The Mystic Numbers of the Sephiroth) — the 9th triangular number"
+    },
+    {
+      "source": "malkuth-qabalah",
+      "target": "number-55",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. X (The Mystic Numbers of the Sephiroth) — the 10th triangular number"
     }
   ]
 }

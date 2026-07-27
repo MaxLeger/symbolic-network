@@ -159,6 +159,15 @@ Rationale: the correspondence schema encodes *things that carry correspondences*
 
 **Evidence that would justify promotion:** if a concept must become a traversal target (routing through the Abyss), or must itself carry cited correspondences, it belongs in the graph. Revisit at that point, not before.
 
+**The Pillars have now met that test.** The rationale above claimed they "carry none — they are a reading of the arrangement." That is false. **Col. XII prints a plane and a pillar for every Sephirah** as table data: Kether 1st Plane Middle, Chokmah 2nd Right, Binah 2nd Left, and so on to Malkuth 7th Middle — four Middle, three Right, three Left, matching the app's `TreeLayout` coordinates exactly.
+
+So pillar membership is a cited attribution, not an editorial overlay, and the stated promotion criterion is satisfied. Two ways forward, and this is a decision to be taken rather than assumed:
+
+- **Node metadata** on each Sephirah (`plane`, `pillar`). No schema change, no new `Category`, and correct if the pillar is understood as an attribute of the Sephirah.
+- **Three Pillar nodes** plus a new `Category` case, which means Zod and the Swift enums changing in lockstep. Correct if a pillar must itself carry correspondences or be a traversal target.
+
+Metadata is the smaller, likelier-right answer for v1. Recorded here because the earlier rationale was wrong and should not be quietly inherited.
+
 ### 4.6 Storage format
 
 **One YAML file per thread**, in `guide/threads/`, plus `guide/sources.yaml` for the registry.
