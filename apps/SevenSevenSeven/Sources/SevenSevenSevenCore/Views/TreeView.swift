@@ -55,6 +55,9 @@ public struct TreeView: View {
     @State private var baseZoom: CGFloat = 1
     @State private var pan: CGSize = .zero
     @State private var basePan: CGSize = .zero
+    /// The position we have zoomed into. Depth 0 is the Tree; depth 1 is one
+    /// position opened into its zone. Double-tap moves between them.
+    @State private var focusedID: String?
 
     public init(
         store: GraphStore,
@@ -81,6 +84,58 @@ public struct TreeView: View {
     }
 
     public var body: some View {
+        if let focusedID, let beat = try? store.zoneBeat(for: focusedID) {
+            zoomedIn(beat, positionID: focusedID)
+        } else {
+            treeLevel
+        }
+    }
+
+    /// Depth 1 — one position opened. Drawn by the same GrammarCanvas that
+    /// draws Layer Zero, so the grammar is identical whether the shapes are
+    /// abstract or real.
+    private func zoomedIn(_ beat: GrammarBeat, positionID: String) -> some View {
+        VStack(spacing: 0) {
+            HStack {
+                Button {
+                    withAnimation(.easeInOut(duration: 0.25)) { focusedID = nil }
+                } label: {
+                    Label("The Tree", systemImage: "chevron.left")
+                        .font(.system(size: 11))
+                }
+                .buttonStyle(.plain)
+                .foregroundStyle(Theme.accent)
+                Spacer()
+                Text("double-tap the background to zoom out")
+                    .font(.system(size: 10))
+                    .foregroundStyle(Theme.muted)
+            }
+            .padding(.horizontal, 20)
+            .padding(.top, 16)
+
+            GrammarCanvas(beat: beat, itemRadius: 30)
+                .frame(maxWidth: .infinity, maxHeight: .infinity)
+                .padding(14)
+
+            if !beat.prose.isEmpty {
+                Text(beat.prose)
+                    .font(.system(size: 12))
+                    .italic()
+                    .foregroundStyle(Theme.text.opacity(0.75))
+                    .multilineTextAlignment(.center)
+                    .padding(.horizontal, 30)
+                    .padding(.bottom, 18)
+            }
+        }
+        .background(Theme.ground)
+        .contentShape(Rectangle())
+        .onTapGesture(count: 2) {
+            withAnimation(.easeInOut(duration: 0.25)) { focusedID = nil }
+        }
+        .transition(.opacity)
+    }
+
+    private var treeLevel: some View {
         GeometryReader { proxy in
             let size = proxy.size
             let inset: CGFloat = 52
@@ -117,8 +172,11 @@ public struct TreeView: View {
                         .background(Circle().fill(Theme.ground))
                         .position(x: (a.x + b.x) / 2, y: (a.y + b.y) / 2)
                         .onHover { hoveredID = $0 ? segment.pathID : nil }
+                        .onTapGesture(count: 2) {
+                            withAnimation(.easeInOut(duration: 0.25)) { focusedID = segment.pathID }
+                        }
                         .onTapGesture { onSelect(segment.pathID) }
-                        .help(store.node(id: segment.pathID)?.label ?? "")
+                        .help("\(store.node(id: segment.pathID)?.label ?? "") — double-tap to open")
                 }
 
                 ForEach(sephiroth) { node in
@@ -146,8 +204,12 @@ public struct TreeView: View {
                         .frame(width: 66, height: 66)
                         .position(point)
                         .onHover { hoveredID = $0 ? node.id : nil }
+                        // Double-tap descends a depth; single tap selects.
+                        .onTapGesture(count: 2) {
+                            withAnimation(.easeInOut(duration: 0.25)) { focusedID = node.id }
+                        }
                         .onTapGesture { onSelect(node.id) }
-                        .help(node.label)
+                        .help("\(node.label) — double-tap to open")
                     }
                 }
             }
