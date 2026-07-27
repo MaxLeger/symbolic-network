@@ -236,11 +236,11 @@ beats:
     epistemic_mode: practical_exercise
     view: chain
     gated_behind: [tier.5]
-    lanes: [7, null]
+    lanes: [7]
     actions:
       - {action: lane, key_scale_row: 7, label: "POSITION 7"}
       - {action: derive, from: planet-venus, to: letter-daleth, label: "has the double letter"}
-      - {action: forbid, a: unknown_row, b: unknown_metal, label: "?"}
+      - {action: predict, from: letter-daleth, to: "?", label: "is assigned the metal"}
     answer:
       row: 14
       item: metal-copper

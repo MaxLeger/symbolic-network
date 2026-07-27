@@ -399,6 +399,19 @@ In the Chesed chain the arrow starts at **Jupiter**, not at position 4. Chesed h
 
 **Validation rule:** an arrow endpoint must resolve to an item, never to a zone or lane. A beat whose arrow anchors to a container fails.
 
+### `predict` — the one verb that may point at nothing
+
+Prediction asks the reader to supply an endpoint, so a prediction beat necessarily draws an arrow to something unknown. That collides with the anchoring rule, and the collision is real: authoring the first pilot produced a beat that could not validate.
+
+The resolution is a fifth relation verb rather than a loosened rule. `predict(from, to, label)` accepts the reserved token `?` as an endpoint. No other verb may, and a beat containing `predict` must carry an `answer` block. Prediction is the single case where an unknown endpoint is the point rather than a defect, and confining the token to one verb keeps every other arrow strict.
+
+```yaml
+- {action: predict, from: letter-daleth, to: "?", label: "is assigned the metal"}
+answer: {row: 14, item: metal-copper, evidence: [ev.777.col_lxxxi.row14]}
+```
+
+This was found by the validator on the real corpus, not by review — which is the argument for building the validator before the rest of the content.
+
 ### Arrows carry the name of their relationship
 
 An unlabelled arrow says only "produces," which is too coarse. Each arrow is labelled at its midpoint with the specific relationship, in plain language, chosen case by case: *has the double letter*, *is assigned the metal*, *is the sphere of*.
