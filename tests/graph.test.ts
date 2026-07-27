@@ -162,6 +162,41 @@ describe('addEdge / getNeighbors', () => {
     ).toThrow('No edge "jupiter-roman --[CORRESPONDS_TO]--> metal-tin"');
   });
 
+  it('addCitation appends a second attestation to an existing edge', () => {
+    const gm = new GraphManager(filePath);
+    gm.load();
+    gm.addNode(jupiter);
+    gm.addNode(tin);
+    gm.addEdge(EdgeSchema.parse({ ...rulesEdge, notes: 'col. XVI, row 1' }));
+
+    gm.addCitation('jupiter-roman', 'metal-tin', 'RULES', 'col. XVII, row 1');
+
+    expect(gm.getGraph().edges[0].notes).toBe('col. XVI, row 1; also col. XVII, row 1');
+    expect(gm.getGraph().edges).toHaveLength(1);
+  });
+
+  it('addCitation is idempotent so reseeding cannot pile up duplicates', () => {
+    const gm = new GraphManager(filePath);
+    gm.load();
+    gm.addNode(jupiter);
+    gm.addNode(tin);
+    gm.addEdge(EdgeSchema.parse({ ...rulesEdge, notes: 'col. XVI, row 1' }));
+
+    gm.addCitation('jupiter-roman', 'metal-tin', 'RULES', 'col. XVII, row 1');
+    gm.addCitation('jupiter-roman', 'metal-tin', 'RULES', 'col. XVII, row 1');
+
+    expect(gm.getGraph().edges[0].notes).toBe('col. XVI, row 1; also col. XVII, row 1');
+  });
+
+  it('addCitation throws when the edge does not exist', () => {
+    const gm = new GraphManager(filePath);
+    gm.load();
+    gm.addNode(jupiter);
+    gm.addNode(tin);
+
+    expect(() => gm.addCitation('jupiter-roman', 'metal-tin', 'RULES', 'x')).toThrow('to cite');
+  });
+
   it('addEdge throws if source node does not exist', () => {
     const gm = new GraphManager(filePath);
     gm.load();

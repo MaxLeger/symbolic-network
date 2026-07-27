@@ -86,6 +86,27 @@ export class GraphManager {
     edge.notes = notes;
   }
 
+  // Records a further attestation of an edge that already exists.
+  //
+  // The same correspondence is often printed in more than one column — Kether
+  // is "White brilliance" in both the Queen and Emperor scales. That is one
+  // relationship attested twice, not two relationships, so it stays one edge
+  // and gains a citation. Without this the duplicate guard silently discards
+  // the second attestation, since edge identity is source/target/type and the
+  // column lives only in the notes.
+  //
+  // Idempotent: re-running a seeder cannot pile up repeated citations.
+  addCitation(source: string, target: string, relationshipType: Relationship, citation: string): void {
+    const edge = this.graph.edges.find(
+      e => e.source === source && e.target === target && e.relationship_type === relationshipType
+    );
+    if (!edge) {
+      throw new Error(`No edge "${source} --[${relationshipType}]--> ${target}" to cite`);
+    }
+    if (edge.notes?.includes(citation)) return;
+    edge.notes = edge.notes ? `${edge.notes}; also ${citation}` : citation;
+  }
+
   // Returns every node adjacent to `id`, following edges in both directions.
   // Edges are returned unmodified, so callers can compare `edge.source === id`
   // to tell an outbound correspondence from an inbound one and label it with

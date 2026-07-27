@@ -110,6 +110,14 @@ for (const scale of SCALES) {
       nodes++;
     }, () => nodesSkipped++);
 
+    const citation =
+      `Crowley, 777, col. ${scale.column} (The ${scale.name} Scale of Colour), row ${row}` +
+      ` — the scales are attributed to the four letters of Tetragrammaton; ${scale.name} is ${scale.letter}, the world of ${scale.world}` +
+      (scale.sourced ? ', which Crowley states outright' : ', which follows from the letters in order');
+
+    // A colour repeating at the same position in another scale is the same
+    // correspondence attested again, so it gains a citation rather than
+    // being dropped by the duplicate guard.
     attempt(() => {
       gm.addEdge(EdgeSchema.parse({
         source: SEPHIRAH[row],
@@ -118,13 +126,13 @@ for (const scale of SCALES) {
         weight: 1.0,
         bidirectional: true,
         tradition: 'Hermetic',
-        notes:
-          `Crowley, 777, col. ${scale.column} (The ${scale.name} Scale of Colour), row ${row}` +
-          ` — the scales are attributed to the four letters of Tetragrammaton; ${scale.name} is ${scale.letter}, the world of ${scale.world}` +
-          (scale.sourced ? ', which Crowley states outright' : ', which follows from the letters in order'),
+        notes: citation,
       }));
       edges++;
-    }, () => edgesSkipped++);
+    }, () => {
+      gm.addCitation(SEPHIRAH[row], id, 'CORRESPONDS_TO', citation);
+      edgesSkipped++;
+    });
   }
 }
 
