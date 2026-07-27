@@ -303,6 +303,26 @@ Per beat, distinct from per-link kinds:
 
 The interface exposes these as a quiet marker, not a banner. The requirement is that a reader can always tell which voice is speaking; the requirement is not that they be reminded constantly.
 
+### Three claim types, three standards
+
+One standard was being applied to three different kinds of claim, and it made the interpretive layer timid to no purpose.
+
+| Claim | Example | Verified by |
+|---|---|---|
+| **Attributional** — what a source says | "777 assigns tin to row 21" | The edition. Citation discipline applies in full; this is the class the author fabricates fluently |
+| **Structural** — what is true of the corpus | "Col. X is the triangular numbers"; "Malkuth receives exactly one path of each letter class" | Computation over `data/graph.json`. **No citation required or appropriate** — these are run, not looked up |
+| **Interpretive** — what the shape suggests | "Chesed and Geburah are one force at two temperatures" | Nothing. It is a reading, and it is marked as one |
+
+Structural claims had been held to a bibliographic standard they cannot meet and do not need. They require a *reproducible computation*, which is a stronger guarantee than a page reference: it can be re-run against the current corpus and will fail if the data changes underneath it.
+
+### Interpretation is first-class, and it is not hedged
+
+`interpretive_explanation` and `editorial_explanation` were being treated as last resorts. They are not. They carry the reading that makes the material teachable, and a marked interpretation should be **stated plainly and boldly** rather than qualified into uselessness.
+
+The marking is what makes the boldness safe. An unmarked claim has to be cautious because the reader cannot tell whose voice it is. A marked one can say the striking thing, because the reader already knows it is a reading and can take it or leave it.
+
+**What the marking does not license:** presenting an interpretation as what a source says, or as objective fact about the world. The boundary in §14 is unchanged. What changes is that inside the interpretive register the writing stops apologising.
+
 ---
 
 ## 7. Concept dependency map
