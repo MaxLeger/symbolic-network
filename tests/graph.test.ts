@@ -112,6 +112,30 @@ describe('addEdge / getNeighbors', () => {
     expect(neighbors[0].edge.relationship_type).toBe('RULES');
   });
 
+  it('addEdge throws on a duplicate source/target/relationship triple', () => {
+    const gm = new GraphManager(filePath);
+    gm.load();
+    gm.addNode(jupiter);
+    gm.addNode(tin);
+    gm.addEdge(rulesEdge);
+
+    expect(() => gm.addEdge(rulesEdge)).toThrow(
+      'Edge "jupiter-roman --[RULES]--> metal-tin" already exists'
+    );
+    expect(gm.getGraph().edges).toHaveLength(1);
+  });
+
+  it('addEdge allows a second relationship type between the same pair', () => {
+    const gm = new GraphManager(filePath);
+    gm.load();
+    gm.addNode(jupiter);
+    gm.addNode(tin);
+    gm.addEdge(rulesEdge);
+
+    expect(() => gm.addEdge(bidirectionalEdge)).not.toThrow();
+    expect(gm.getGraph().edges).toHaveLength(2);
+  });
+
   it('addEdge throws if source node does not exist', () => {
     const gm = new GraphManager(filePath);
     gm.load();
@@ -126,7 +150,7 @@ describe('addEdge / getNeighbors', () => {
     expect(() => gm.addEdge(rulesEdge)).toThrow('Node "metal-tin" not found');
   });
 
-  it('non-bidirectional edge only appears for source', () => {
+  it('non-bidirectional edge appears for both endpoints', () => {
     const gm = new GraphManager(filePath);
     gm.load();
     gm.addNode(jupiter);
@@ -134,7 +158,20 @@ describe('addEdge / getNeighbors', () => {
     gm.addEdge(rulesEdge); // bidirectional: false
 
     expect(gm.getNeighbors('jupiter-roman')).toHaveLength(1);
-    expect(gm.getNeighbors('metal-tin')).toHaveLength(0);
+    expect(gm.getNeighbors('metal-tin')).toHaveLength(1);
+  });
+
+  it('inbound neighbor reports the edge with its original direction intact', () => {
+    const gm = new GraphManager(filePath);
+    gm.load();
+    gm.addNode(jupiter);
+    gm.addNode(tin);
+    gm.addEdge(rulesEdge);
+
+    const [inbound] = gm.getNeighbors('metal-tin');
+    expect(inbound.node.id).toBe('jupiter-roman');
+    expect(inbound.edge.source).toBe('jupiter-roman');
+    expect(inbound.edge.target).toBe('metal-tin');
   });
 
   it('bidirectional edge appears for both endpoints', () => {

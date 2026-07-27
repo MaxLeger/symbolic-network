@@ -54,16 +54,36 @@ export class GraphManager {
     if (!this.getNode(validated.target)) {
       throw new Error(`Node "${validated.target}" not found`);
     }
+    // A pair may hold several relationships (Jupiter RULES tin and CORRESPONDS_TO
+    // tin are distinct claims), so identity is the source/target/type triple.
+    // The reverse of a symmetric relation is not caught here — the schema marks
+    // symmetry per edge, not per relationship type.
+    const duplicate = this.graph.edges.some(
+      e =>
+        e.source === validated.source &&
+        e.target === validated.target &&
+        e.relationship_type === validated.relationship_type
+    );
+    if (duplicate) {
+      throw new Error(
+        `Edge "${validated.source} --[${validated.relationship_type}]--> ${validated.target}" already exists`
+      );
+    }
     this.graph.edges.push(validated);
   }
 
+  // Returns every node adjacent to `id`, following edges in both directions.
+  // Edges are returned unmodified, so callers can compare `edge.source === id`
+  // to tell an outbound correspondence from an inbound one and label it with
+  // `inverse_label`. `bidirectional` is a claim about the relation's symmetry
+  // (CORRESPONDS_TO is mutual, RULES is not) — it does not gate traversal.
   getNeighbors(id: string): { node: Node; edge: Edge }[] {
     const result: { node: Node; edge: Edge }[] = [];
     for (const edge of this.graph.edges) {
       if (edge.source === id) {
         const node = this.getNode(edge.target);
         if (node) result.push({ node, edge });
-      } else if (edge.bidirectional && edge.target === id) {
+      } else if (edge.target === id) {
         const node = this.getNode(edge.source);
         if (node) result.push({ node, edge });
       }
