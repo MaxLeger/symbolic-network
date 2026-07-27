@@ -7,7 +7,10 @@
       "tradition": "Qabalah",
       "description": "The Crown — the first emanation, pure being, the point of unity above all distinction",
       "archetype_id": "archetype-1-kether",
-      "metadata": { "number": 1, "gematria": 620 }
+      "metadata": {
+        "number": 1,
+        "gematria": 620
+      }
     },
     {
       "id": "chokmah-qabalah",
@@ -16,7 +19,10 @@
       "tradition": "Qabalah",
       "description": "Wisdom — the second emanation, raw undifferentiated force, the primal Father",
       "archetype_id": "archetype-2-chokmah",
-      "metadata": { "number": 2, "gematria": 73 }
+      "metadata": {
+        "number": 2,
+        "gematria": 73
+      }
     },
     {
       "id": "binah-qabalah",
@@ -25,7 +31,10 @@
       "tradition": "Qabalah",
       "description": "Understanding — the third emanation, the Great Mother, form and limitation",
       "archetype_id": "archetype-3-binah",
-      "metadata": { "number": 3, "gematria": 67 }
+      "metadata": {
+        "number": 3,
+        "gematria": 67
+      }
     },
     {
       "id": "chesed-qabalah",
@@ -34,7 +43,10 @@
       "tradition": "Qabalah",
       "description": "Mercy — the fourth Sephirah, loving-kindness, abundance, the benevolent king",
       "archetype_id": "archetype-4-chesed",
-      "metadata": { "number": 4, "gematria": 72 }
+      "metadata": {
+        "number": 4,
+        "gematria": 72
+      }
     },
     {
       "id": "geburah-qabalah",
@@ -43,7 +55,10 @@
       "tradition": "Qabalah",
       "description": "Strength — the fifth Sephirah, severity, justice, the power that destroys to purify",
       "archetype_id": "archetype-5-geburah",
-      "metadata": { "number": 5, "gematria": 216 }
+      "metadata": {
+        "number": 5,
+        "gematria": 216
+      }
     },
     {
       "id": "tiphareth-qabalah",
@@ -52,7 +67,10 @@
       "tradition": "Qabalah",
       "description": "Beauty — the sixth Sephirah, harmony, the sacrificed and reborn god, the Solar centre",
       "archetype_id": "archetype-6-tiphareth",
-      "metadata": { "number": 6, "gematria": 1081 }
+      "metadata": {
+        "number": 6,
+        "gematria": 1081
+      }
     },
     {
       "id": "netzach-qabalah",
@@ -61,7 +79,10 @@
       "tradition": "Qabalah",
       "description": "Victory — the seventh Sephirah, instinct, emotion, nature, the world of desire",
       "archetype_id": "archetype-7-netzach",
-      "metadata": { "number": 7, "gematria": 148 }
+      "metadata": {
+        "number": 7,
+        "gematria": 148
+      }
     },
     {
       "id": "hod-qabalah",
@@ -70,7 +91,10 @@
       "tradition": "Qabalah",
       "description": "Splendour — the eighth Sephirah, intellect, language, magic, the world of form",
       "archetype_id": "archetype-8-hod",
-      "metadata": { "number": 8, "gematria": 15 }
+      "metadata": {
+        "number": 8,
+        "gematria": 15
+      }
     },
     {
       "id": "yesod-qabalah",
@@ -79,7 +103,10 @@
       "tradition": "Qabalah",
       "description": "Foundation — the ninth Sephirah, the astral plane, the unconscious, the lunar mirror",
       "archetype_id": "archetype-9-yesod",
-      "metadata": { "number": 9, "gematria": 80 }
+      "metadata": {
+        "number": 9,
+        "gematria": 80
+      }
     },
     {
       "id": "malkuth-qabalah",
@@ -88,7 +115,10 @@
       "tradition": "Qabalah",
       "description": "The Kingdom — the tenth Sephirah, the material world, the Earth, the Bride",
       "archetype_id": "archetype-10-malkuth",
-      "metadata": { "number": 10, "gematria": 496 }
+      "metadata": {
+        "number": 10,
+        "gematria": 496
+      }
     },
     {
       "id": "planet-saturn",
@@ -229,6 +259,996 @@
       "category": "Element",
       "tradition": "Universal",
       "description": "The material element — stability, manifestation, the physical world, Tau"
+    },
+    {
+      "id": "path-11-aleph",
+      "label": "Path 11 — Aleph",
+      "category": "Path",
+      "tradition": "Qabalah",
+      "description": "The 11th path, joining Kether to Chokmah, lettered Aleph and attributed to Air",
+      "archetype_id": "archetype-11-aleph",
+      "metadata": {
+        "number": 11,
+        "connects": [
+          "kether-qabalah",
+          "chokmah-qabalah"
+        ],
+        "attribution": "Air"
+      }
+    },
+    {
+      "id": "letter-aleph",
+      "label": "Aleph (א)",
+      "category": "HebrewLetter",
+      "tradition": "Qabalah",
+      "description": "The Hebrew letter Aleph, a Mother letter of value 1",
+      "archetype_id": "archetype-11-aleph",
+      "metadata": {
+        "glyph": "א",
+        "transliteration": "Aleph",
+        "gematria": 1,
+        "letter_type": "Mother"
+      }
+    },
+    {
+      "id": "tarot-0-fool",
+      "label": "The Fool",
+      "category": "Tarot",
+      "tradition": "Hermetic",
+      "description": "Trump 0, attributed to Air",
+      "archetype_id": "archetype-11-aleph",
+      "metadata": {
+        "number": 0,
+        "roman": "0",
+        "thoth_name": "The Fool",
+        "golden_dawn_name": "The Fool",
+        "attribution": "Air"
+      }
+    },
+    {
+      "id": "path-12-beth",
+      "label": "Path 12 — Beth",
+      "category": "Path",
+      "tradition": "Qabalah",
+      "description": "The 12th path, joining Kether to Binah, lettered Beth and attributed to Mercury",
+      "archetype_id": "archetype-12-beth",
+      "metadata": {
+        "number": 12,
+        "connects": [
+          "kether-qabalah",
+          "binah-qabalah"
+        ],
+        "attribution": "Mercury"
+      }
+    },
+    {
+      "id": "letter-beth",
+      "label": "Beth (ב)",
+      "category": "HebrewLetter",
+      "tradition": "Qabalah",
+      "description": "The Hebrew letter Beth, a Double letter of value 2",
+      "archetype_id": "archetype-12-beth",
+      "metadata": {
+        "glyph": "ב",
+        "transliteration": "Beth",
+        "gematria": 2,
+        "letter_type": "Double"
+      }
+    },
+    {
+      "id": "tarot-1-magus",
+      "label": "The Magus",
+      "category": "Tarot",
+      "tradition": "Hermetic",
+      "description": "Trump I, attributed to Mercury; titled \"The Magician\" in the Golden Dawn and Rider-Waite decks",
+      "archetype_id": "archetype-12-beth",
+      "metadata": {
+        "number": 1,
+        "roman": "I",
+        "thoth_name": "The Magus",
+        "golden_dawn_name": "The Magician",
+        "attribution": "Mercury"
+      }
+    },
+    {
+      "id": "path-13-gimel",
+      "label": "Path 13 — Gimel",
+      "category": "Path",
+      "tradition": "Qabalah",
+      "description": "The 13th path, joining Kether to Tiphareth, lettered Gimel and attributed to Moon",
+      "archetype_id": "archetype-13-gimel",
+      "metadata": {
+        "number": 13,
+        "connects": [
+          "kether-qabalah",
+          "tiphareth-qabalah"
+        ],
+        "attribution": "Moon"
+      }
+    },
+    {
+      "id": "letter-gimel",
+      "label": "Gimel (ג)",
+      "category": "HebrewLetter",
+      "tradition": "Qabalah",
+      "description": "The Hebrew letter Gimel, a Double letter of value 3",
+      "archetype_id": "archetype-13-gimel",
+      "metadata": {
+        "glyph": "ג",
+        "transliteration": "Gimel",
+        "gematria": 3,
+        "letter_type": "Double"
+      }
+    },
+    {
+      "id": "tarot-2-priestess",
+      "label": "The Priestess",
+      "category": "Tarot",
+      "tradition": "Hermetic",
+      "description": "Trump II, attributed to Moon; titled \"The High Priestess\" in the Golden Dawn and Rider-Waite decks",
+      "archetype_id": "archetype-13-gimel",
+      "metadata": {
+        "number": 2,
+        "roman": "II",
+        "thoth_name": "The Priestess",
+        "golden_dawn_name": "The High Priestess",
+        "attribution": "Moon"
+      }
+    },
+    {
+      "id": "path-14-daleth",
+      "label": "Path 14 — Daleth",
+      "category": "Path",
+      "tradition": "Qabalah",
+      "description": "The 14th path, joining Chokmah to Binah, lettered Daleth and attributed to Venus",
+      "archetype_id": "archetype-14-daleth",
+      "metadata": {
+        "number": 14,
+        "connects": [
+          "chokmah-qabalah",
+          "binah-qabalah"
+        ],
+        "attribution": "Venus"
+      }
+    },
+    {
+      "id": "letter-daleth",
+      "label": "Daleth (ד)",
+      "category": "HebrewLetter",
+      "tradition": "Qabalah",
+      "description": "The Hebrew letter Daleth, a Double letter of value 4",
+      "archetype_id": "archetype-14-daleth",
+      "metadata": {
+        "glyph": "ד",
+        "transliteration": "Daleth",
+        "gematria": 4,
+        "letter_type": "Double"
+      }
+    },
+    {
+      "id": "tarot-3-empress",
+      "label": "The Empress",
+      "category": "Tarot",
+      "tradition": "Hermetic",
+      "description": "Trump III, attributed to Venus",
+      "archetype_id": "archetype-14-daleth",
+      "metadata": {
+        "number": 3,
+        "roman": "III",
+        "thoth_name": "The Empress",
+        "golden_dawn_name": "The Empress",
+        "attribution": "Venus"
+      }
+    },
+    {
+      "id": "path-15-heh",
+      "label": "Path 15 — Heh",
+      "category": "Path",
+      "tradition": "Qabalah",
+      "description": "The 15th path, joining Chokmah to Tiphareth, lettered Heh and attributed to Aries",
+      "archetype_id": "archetype-15-heh",
+      "metadata": {
+        "number": 15,
+        "connects": [
+          "chokmah-qabalah",
+          "tiphareth-qabalah"
+        ],
+        "attribution": "Aries"
+      }
+    },
+    {
+      "id": "letter-heh",
+      "label": "Heh (ה)",
+      "category": "HebrewLetter",
+      "tradition": "Qabalah",
+      "description": "The Hebrew letter Heh, a Simple letter of value 5",
+      "archetype_id": "archetype-15-heh",
+      "metadata": {
+        "glyph": "ה",
+        "transliteration": "Heh",
+        "gematria": 5,
+        "letter_type": "Simple"
+      }
+    },
+    {
+      "id": "tarot-4-emperor",
+      "label": "The Emperor",
+      "category": "Tarot",
+      "tradition": "Hermetic",
+      "description": "Trump IV, attributed to Aries",
+      "archetype_id": "archetype-15-heh",
+      "metadata": {
+        "number": 4,
+        "roman": "IV",
+        "thoth_name": "The Emperor",
+        "golden_dawn_name": "The Emperor",
+        "attribution": "Aries"
+      }
+    },
+    {
+      "id": "path-16-vau",
+      "label": "Path 16 — Vau",
+      "category": "Path",
+      "tradition": "Qabalah",
+      "description": "The 16th path, joining Chokmah to Chesed, lettered Vau and attributed to Taurus",
+      "archetype_id": "archetype-16-vau",
+      "metadata": {
+        "number": 16,
+        "connects": [
+          "chokmah-qabalah",
+          "chesed-qabalah"
+        ],
+        "attribution": "Taurus"
+      }
+    },
+    {
+      "id": "letter-vau",
+      "label": "Vau (ו)",
+      "category": "HebrewLetter",
+      "tradition": "Qabalah",
+      "description": "The Hebrew letter Vau, a Simple letter of value 6",
+      "archetype_id": "archetype-16-vau",
+      "metadata": {
+        "glyph": "ו",
+        "transliteration": "Vau",
+        "gematria": 6,
+        "letter_type": "Simple"
+      }
+    },
+    {
+      "id": "tarot-5-hierophant",
+      "label": "The Hierophant",
+      "category": "Tarot",
+      "tradition": "Hermetic",
+      "description": "Trump V, attributed to Taurus",
+      "archetype_id": "archetype-16-vau",
+      "metadata": {
+        "number": 5,
+        "roman": "V",
+        "thoth_name": "The Hierophant",
+        "golden_dawn_name": "The Hierophant",
+        "attribution": "Taurus"
+      }
+    },
+    {
+      "id": "path-17-zain",
+      "label": "Path 17 — Zain",
+      "category": "Path",
+      "tradition": "Qabalah",
+      "description": "The 17th path, joining Binah to Tiphareth, lettered Zain and attributed to Gemini",
+      "archetype_id": "archetype-17-zain",
+      "metadata": {
+        "number": 17,
+        "connects": [
+          "binah-qabalah",
+          "tiphareth-qabalah"
+        ],
+        "attribution": "Gemini"
+      }
+    },
+    {
+      "id": "letter-zain",
+      "label": "Zain (ז)",
+      "category": "HebrewLetter",
+      "tradition": "Qabalah",
+      "description": "The Hebrew letter Zain, a Simple letter of value 7",
+      "archetype_id": "archetype-17-zain",
+      "metadata": {
+        "glyph": "ז",
+        "transliteration": "Zain",
+        "gematria": 7,
+        "letter_type": "Simple"
+      }
+    },
+    {
+      "id": "tarot-6-lovers",
+      "label": "The Lovers",
+      "category": "Tarot",
+      "tradition": "Hermetic",
+      "description": "Trump VI, attributed to Gemini",
+      "archetype_id": "archetype-17-zain",
+      "metadata": {
+        "number": 6,
+        "roman": "VI",
+        "thoth_name": "The Lovers",
+        "golden_dawn_name": "The Lovers",
+        "attribution": "Gemini"
+      }
+    },
+    {
+      "id": "path-18-cheth",
+      "label": "Path 18 — Cheth",
+      "category": "Path",
+      "tradition": "Qabalah",
+      "description": "The 18th path, joining Binah to Geburah, lettered Cheth and attributed to Cancer",
+      "archetype_id": "archetype-18-cheth",
+      "metadata": {
+        "number": 18,
+        "connects": [
+          "binah-qabalah",
+          "geburah-qabalah"
+        ],
+        "attribution": "Cancer"
+      }
+    },
+    {
+      "id": "letter-cheth",
+      "label": "Cheth (ח)",
+      "category": "HebrewLetter",
+      "tradition": "Qabalah",
+      "description": "The Hebrew letter Cheth, a Simple letter of value 8",
+      "archetype_id": "archetype-18-cheth",
+      "metadata": {
+        "glyph": "ח",
+        "transliteration": "Cheth",
+        "gematria": 8,
+        "letter_type": "Simple"
+      }
+    },
+    {
+      "id": "tarot-7-chariot",
+      "label": "The Chariot",
+      "category": "Tarot",
+      "tradition": "Hermetic",
+      "description": "Trump VII, attributed to Cancer",
+      "archetype_id": "archetype-18-cheth",
+      "metadata": {
+        "number": 7,
+        "roman": "VII",
+        "thoth_name": "The Chariot",
+        "golden_dawn_name": "The Chariot",
+        "attribution": "Cancer"
+      }
+    },
+    {
+      "id": "path-19-teth",
+      "label": "Path 19 — Teth",
+      "category": "Path",
+      "tradition": "Qabalah",
+      "description": "The 19th path, joining Chesed to Geburah, lettered Teth and attributed to Leo",
+      "archetype_id": "archetype-19-teth",
+      "metadata": {
+        "number": 19,
+        "connects": [
+          "chesed-qabalah",
+          "geburah-qabalah"
+        ],
+        "attribution": "Leo"
+      }
+    },
+    {
+      "id": "letter-teth",
+      "label": "Teth (ט)",
+      "category": "HebrewLetter",
+      "tradition": "Qabalah",
+      "description": "The Hebrew letter Teth, a Simple letter of value 9",
+      "archetype_id": "archetype-19-teth",
+      "metadata": {
+        "glyph": "ט",
+        "transliteration": "Teth",
+        "gematria": 9,
+        "letter_type": "Simple"
+      }
+    },
+    {
+      "id": "tarot-11-lust",
+      "label": "Lust",
+      "category": "Tarot",
+      "tradition": "Hermetic",
+      "description": "Trump XI, attributed to Leo; titled \"Strength\" in the Golden Dawn and Rider-Waite decks",
+      "archetype_id": "archetype-19-teth",
+      "metadata": {
+        "number": 11,
+        "roman": "XI",
+        "thoth_name": "Lust",
+        "golden_dawn_name": "Strength",
+        "attribution": "Leo"
+      }
+    },
+    {
+      "id": "path-20-yod",
+      "label": "Path 20 — Yod",
+      "category": "Path",
+      "tradition": "Qabalah",
+      "description": "The 20th path, joining Chesed to Tiphareth, lettered Yod and attributed to Virgo",
+      "archetype_id": "archetype-20-yod",
+      "metadata": {
+        "number": 20,
+        "connects": [
+          "chesed-qabalah",
+          "tiphareth-qabalah"
+        ],
+        "attribution": "Virgo"
+      }
+    },
+    {
+      "id": "letter-yod",
+      "label": "Yod (י)",
+      "category": "HebrewLetter",
+      "tradition": "Qabalah",
+      "description": "The Hebrew letter Yod, a Simple letter of value 10",
+      "archetype_id": "archetype-20-yod",
+      "metadata": {
+        "glyph": "י",
+        "transliteration": "Yod",
+        "gematria": 10,
+        "letter_type": "Simple"
+      }
+    },
+    {
+      "id": "tarot-9-hermit",
+      "label": "The Hermit",
+      "category": "Tarot",
+      "tradition": "Hermetic",
+      "description": "Trump IX, attributed to Virgo",
+      "archetype_id": "archetype-20-yod",
+      "metadata": {
+        "number": 9,
+        "roman": "IX",
+        "thoth_name": "The Hermit",
+        "golden_dawn_name": "The Hermit",
+        "attribution": "Virgo"
+      }
+    },
+    {
+      "id": "path-21-kaph",
+      "label": "Path 21 — Kaph",
+      "category": "Path",
+      "tradition": "Qabalah",
+      "description": "The 21th path, joining Chesed to Netzach, lettered Kaph and attributed to Jupiter",
+      "archetype_id": "archetype-21-kaph",
+      "metadata": {
+        "number": 21,
+        "connects": [
+          "chesed-qabalah",
+          "netzach-qabalah"
+        ],
+        "attribution": "Jupiter"
+      }
+    },
+    {
+      "id": "letter-kaph",
+      "label": "Kaph (כ)",
+      "category": "HebrewLetter",
+      "tradition": "Qabalah",
+      "description": "The Hebrew letter Kaph, a Double letter of value 20",
+      "archetype_id": "archetype-21-kaph",
+      "metadata": {
+        "glyph": "כ",
+        "transliteration": "Kaph",
+        "gematria": 20,
+        "letter_type": "Double"
+      }
+    },
+    {
+      "id": "tarot-10-fortune",
+      "label": "Fortune",
+      "category": "Tarot",
+      "tradition": "Hermetic",
+      "description": "Trump X, attributed to Jupiter; titled \"Wheel of Fortune\" in the Golden Dawn and Rider-Waite decks",
+      "archetype_id": "archetype-21-kaph",
+      "metadata": {
+        "number": 10,
+        "roman": "X",
+        "thoth_name": "Fortune",
+        "golden_dawn_name": "Wheel of Fortune",
+        "attribution": "Jupiter"
+      }
+    },
+    {
+      "id": "path-22-lamed",
+      "label": "Path 22 — Lamed",
+      "category": "Path",
+      "tradition": "Qabalah",
+      "description": "The 22th path, joining Geburah to Tiphareth, lettered Lamed and attributed to Libra",
+      "archetype_id": "archetype-22-lamed",
+      "metadata": {
+        "number": 22,
+        "connects": [
+          "geburah-qabalah",
+          "tiphareth-qabalah"
+        ],
+        "attribution": "Libra"
+      }
+    },
+    {
+      "id": "letter-lamed",
+      "label": "Lamed (ל)",
+      "category": "HebrewLetter",
+      "tradition": "Qabalah",
+      "description": "The Hebrew letter Lamed, a Simple letter of value 30",
+      "archetype_id": "archetype-22-lamed",
+      "metadata": {
+        "glyph": "ל",
+        "transliteration": "Lamed",
+        "gematria": 30,
+        "letter_type": "Simple"
+      }
+    },
+    {
+      "id": "tarot-8-adjustment",
+      "label": "Adjustment",
+      "category": "Tarot",
+      "tradition": "Hermetic",
+      "description": "Trump VIII, attributed to Libra; titled \"Justice\" in the Golden Dawn and Rider-Waite decks",
+      "archetype_id": "archetype-22-lamed",
+      "metadata": {
+        "number": 8,
+        "roman": "VIII",
+        "thoth_name": "Adjustment",
+        "golden_dawn_name": "Justice",
+        "attribution": "Libra"
+      }
+    },
+    {
+      "id": "path-23-mem",
+      "label": "Path 23 — Mem",
+      "category": "Path",
+      "tradition": "Qabalah",
+      "description": "The 23th path, joining Geburah to Hod, lettered Mem and attributed to Water",
+      "archetype_id": "archetype-23-mem",
+      "metadata": {
+        "number": 23,
+        "connects": [
+          "geburah-qabalah",
+          "hod-qabalah"
+        ],
+        "attribution": "Water"
+      }
+    },
+    {
+      "id": "letter-mem",
+      "label": "Mem (מ)",
+      "category": "HebrewLetter",
+      "tradition": "Qabalah",
+      "description": "The Hebrew letter Mem, a Mother letter of value 40",
+      "archetype_id": "archetype-23-mem",
+      "metadata": {
+        "glyph": "מ",
+        "transliteration": "Mem",
+        "gematria": 40,
+        "letter_type": "Mother"
+      }
+    },
+    {
+      "id": "tarot-12-hanged-man",
+      "label": "The Hanged Man",
+      "category": "Tarot",
+      "tradition": "Hermetic",
+      "description": "Trump XII, attributed to Water",
+      "archetype_id": "archetype-23-mem",
+      "metadata": {
+        "number": 12,
+        "roman": "XII",
+        "thoth_name": "The Hanged Man",
+        "golden_dawn_name": "The Hanged Man",
+        "attribution": "Water"
+      }
+    },
+    {
+      "id": "path-24-nun",
+      "label": "Path 24 — Nun",
+      "category": "Path",
+      "tradition": "Qabalah",
+      "description": "The 24th path, joining Tiphareth to Netzach, lettered Nun and attributed to Scorpio",
+      "archetype_id": "archetype-24-nun",
+      "metadata": {
+        "number": 24,
+        "connects": [
+          "tiphareth-qabalah",
+          "netzach-qabalah"
+        ],
+        "attribution": "Scorpio"
+      }
+    },
+    {
+      "id": "letter-nun",
+      "label": "Nun (נ)",
+      "category": "HebrewLetter",
+      "tradition": "Qabalah",
+      "description": "The Hebrew letter Nun, a Simple letter of value 50",
+      "archetype_id": "archetype-24-nun",
+      "metadata": {
+        "glyph": "נ",
+        "transliteration": "Nun",
+        "gematria": 50,
+        "letter_type": "Simple"
+      }
+    },
+    {
+      "id": "tarot-13-death",
+      "label": "Death",
+      "category": "Tarot",
+      "tradition": "Hermetic",
+      "description": "Trump XIII, attributed to Scorpio",
+      "archetype_id": "archetype-24-nun",
+      "metadata": {
+        "number": 13,
+        "roman": "XIII",
+        "thoth_name": "Death",
+        "golden_dawn_name": "Death",
+        "attribution": "Scorpio"
+      }
+    },
+    {
+      "id": "path-25-samekh",
+      "label": "Path 25 — Samekh",
+      "category": "Path",
+      "tradition": "Qabalah",
+      "description": "The 25th path, joining Tiphareth to Yesod, lettered Samekh and attributed to Sagittarius",
+      "archetype_id": "archetype-25-samekh",
+      "metadata": {
+        "number": 25,
+        "connects": [
+          "tiphareth-qabalah",
+          "yesod-qabalah"
+        ],
+        "attribution": "Sagittarius"
+      }
+    },
+    {
+      "id": "letter-samekh",
+      "label": "Samekh (ס)",
+      "category": "HebrewLetter",
+      "tradition": "Qabalah",
+      "description": "The Hebrew letter Samekh, a Simple letter of value 60",
+      "archetype_id": "archetype-25-samekh",
+      "metadata": {
+        "glyph": "ס",
+        "transliteration": "Samekh",
+        "gematria": 60,
+        "letter_type": "Simple"
+      }
+    },
+    {
+      "id": "tarot-14-art",
+      "label": "Art",
+      "category": "Tarot",
+      "tradition": "Hermetic",
+      "description": "Trump XIV, attributed to Sagittarius; titled \"Temperance\" in the Golden Dawn and Rider-Waite decks",
+      "archetype_id": "archetype-25-samekh",
+      "metadata": {
+        "number": 14,
+        "roman": "XIV",
+        "thoth_name": "Art",
+        "golden_dawn_name": "Temperance",
+        "attribution": "Sagittarius"
+      }
+    },
+    {
+      "id": "path-26-ayin",
+      "label": "Path 26 — Ayin",
+      "category": "Path",
+      "tradition": "Qabalah",
+      "description": "The 26th path, joining Tiphareth to Hod, lettered Ayin and attributed to Capricorn",
+      "archetype_id": "archetype-26-ayin",
+      "metadata": {
+        "number": 26,
+        "connects": [
+          "tiphareth-qabalah",
+          "hod-qabalah"
+        ],
+        "attribution": "Capricorn"
+      }
+    },
+    {
+      "id": "letter-ayin",
+      "label": "Ayin (ע)",
+      "category": "HebrewLetter",
+      "tradition": "Qabalah",
+      "description": "The Hebrew letter Ayin, a Simple letter of value 70",
+      "archetype_id": "archetype-26-ayin",
+      "metadata": {
+        "glyph": "ע",
+        "transliteration": "Ayin",
+        "gematria": 70,
+        "letter_type": "Simple"
+      }
+    },
+    {
+      "id": "tarot-15-devil",
+      "label": "The Devil",
+      "category": "Tarot",
+      "tradition": "Hermetic",
+      "description": "Trump XV, attributed to Capricorn",
+      "archetype_id": "archetype-26-ayin",
+      "metadata": {
+        "number": 15,
+        "roman": "XV",
+        "thoth_name": "The Devil",
+        "golden_dawn_name": "The Devil",
+        "attribution": "Capricorn"
+      }
+    },
+    {
+      "id": "path-27-peh",
+      "label": "Path 27 — Peh",
+      "category": "Path",
+      "tradition": "Qabalah",
+      "description": "The 27th path, joining Netzach to Hod, lettered Peh and attributed to Mars",
+      "archetype_id": "archetype-27-peh",
+      "metadata": {
+        "number": 27,
+        "connects": [
+          "netzach-qabalah",
+          "hod-qabalah"
+        ],
+        "attribution": "Mars"
+      }
+    },
+    {
+      "id": "letter-peh",
+      "label": "Peh (פ)",
+      "category": "HebrewLetter",
+      "tradition": "Qabalah",
+      "description": "The Hebrew letter Peh, a Double letter of value 80",
+      "archetype_id": "archetype-27-peh",
+      "metadata": {
+        "glyph": "פ",
+        "transliteration": "Peh",
+        "gematria": 80,
+        "letter_type": "Double"
+      }
+    },
+    {
+      "id": "tarot-16-tower",
+      "label": "The Tower",
+      "category": "Tarot",
+      "tradition": "Hermetic",
+      "description": "Trump XVI, attributed to Mars",
+      "archetype_id": "archetype-27-peh",
+      "metadata": {
+        "number": 16,
+        "roman": "XVI",
+        "thoth_name": "The Tower",
+        "golden_dawn_name": "The Tower",
+        "attribution": "Mars"
+      }
+    },
+    {
+      "id": "path-28-tzaddi",
+      "label": "Path 28 — Tzaddi",
+      "category": "Path",
+      "tradition": "Qabalah",
+      "description": "The 28th path, joining Netzach to Yesod, lettered Tzaddi and attributed to Aquarius",
+      "archetype_id": "archetype-28-tzaddi",
+      "metadata": {
+        "number": 28,
+        "connects": [
+          "netzach-qabalah",
+          "yesod-qabalah"
+        ],
+        "attribution": "Aquarius"
+      }
+    },
+    {
+      "id": "letter-tzaddi",
+      "label": "Tzaddi (צ)",
+      "category": "HebrewLetter",
+      "tradition": "Qabalah",
+      "description": "The Hebrew letter Tzaddi, a Simple letter of value 90",
+      "archetype_id": "archetype-28-tzaddi",
+      "metadata": {
+        "glyph": "צ",
+        "transliteration": "Tzaddi",
+        "gematria": 90,
+        "letter_type": "Simple"
+      }
+    },
+    {
+      "id": "tarot-17-star",
+      "label": "The Star",
+      "category": "Tarot",
+      "tradition": "Hermetic",
+      "description": "Trump XVII, attributed to Aquarius",
+      "archetype_id": "archetype-28-tzaddi",
+      "metadata": {
+        "number": 17,
+        "roman": "XVII",
+        "thoth_name": "The Star",
+        "golden_dawn_name": "The Star",
+        "attribution": "Aquarius"
+      }
+    },
+    {
+      "id": "path-29-qoph",
+      "label": "Path 29 — Qoph",
+      "category": "Path",
+      "tradition": "Qabalah",
+      "description": "The 29th path, joining Netzach to Malkuth, lettered Qoph and attributed to Pisces",
+      "archetype_id": "archetype-29-qoph",
+      "metadata": {
+        "number": 29,
+        "connects": [
+          "netzach-qabalah",
+          "malkuth-qabalah"
+        ],
+        "attribution": "Pisces"
+      }
+    },
+    {
+      "id": "letter-qoph",
+      "label": "Qoph (ק)",
+      "category": "HebrewLetter",
+      "tradition": "Qabalah",
+      "description": "The Hebrew letter Qoph, a Simple letter of value 100",
+      "archetype_id": "archetype-29-qoph",
+      "metadata": {
+        "glyph": "ק",
+        "transliteration": "Qoph",
+        "gematria": 100,
+        "letter_type": "Simple"
+      }
+    },
+    {
+      "id": "tarot-18-moon",
+      "label": "The Moon",
+      "category": "Tarot",
+      "tradition": "Hermetic",
+      "description": "Trump XVIII, attributed to Pisces",
+      "archetype_id": "archetype-29-qoph",
+      "metadata": {
+        "number": 18,
+        "roman": "XVIII",
+        "thoth_name": "The Moon",
+        "golden_dawn_name": "The Moon",
+        "attribution": "Pisces"
+      }
+    },
+    {
+      "id": "path-30-resh",
+      "label": "Path 30 — Resh",
+      "category": "Path",
+      "tradition": "Qabalah",
+      "description": "The 30th path, joining Hod to Yesod, lettered Resh and attributed to Sun",
+      "archetype_id": "archetype-30-resh",
+      "metadata": {
+        "number": 30,
+        "connects": [
+          "hod-qabalah",
+          "yesod-qabalah"
+        ],
+        "attribution": "Sun"
+      }
+    },
+    {
+      "id": "letter-resh",
+      "label": "Resh (ר)",
+      "category": "HebrewLetter",
+      "tradition": "Qabalah",
+      "description": "The Hebrew letter Resh, a Double letter of value 200",
+      "archetype_id": "archetype-30-resh",
+      "metadata": {
+        "glyph": "ר",
+        "transliteration": "Resh",
+        "gematria": 200,
+        "letter_type": "Double"
+      }
+    },
+    {
+      "id": "tarot-19-sun",
+      "label": "The Sun",
+      "category": "Tarot",
+      "tradition": "Hermetic",
+      "description": "Trump XIX, attributed to Sun",
+      "archetype_id": "archetype-30-resh",
+      "metadata": {
+        "number": 19,
+        "roman": "XIX",
+        "thoth_name": "The Sun",
+        "golden_dawn_name": "The Sun",
+        "attribution": "Sun"
+      }
+    },
+    {
+      "id": "path-31-shin",
+      "label": "Path 31 — Shin",
+      "category": "Path",
+      "tradition": "Qabalah",
+      "description": "The 31th path, joining Hod to Malkuth, lettered Shin and attributed to Fire",
+      "archetype_id": "archetype-31-shin",
+      "metadata": {
+        "number": 31,
+        "connects": [
+          "hod-qabalah",
+          "malkuth-qabalah"
+        ],
+        "attribution": "Fire"
+      }
+    },
+    {
+      "id": "letter-shin",
+      "label": "Shin (ש)",
+      "category": "HebrewLetter",
+      "tradition": "Qabalah",
+      "description": "The Hebrew letter Shin, a Mother letter of value 300",
+      "archetype_id": "archetype-31-shin",
+      "metadata": {
+        "glyph": "ש",
+        "transliteration": "Shin",
+        "gematria": 300,
+        "letter_type": "Mother"
+      }
+    },
+    {
+      "id": "tarot-20-aeon",
+      "label": "The Aeon",
+      "category": "Tarot",
+      "tradition": "Hermetic",
+      "description": "Trump XX, attributed to Fire; titled \"Judgement\" in the Golden Dawn and Rider-Waite decks",
+      "archetype_id": "archetype-31-shin",
+      "metadata": {
+        "number": 20,
+        "roman": "XX",
+        "thoth_name": "The Aeon",
+        "golden_dawn_name": "Judgement",
+        "attribution": "Fire"
+      }
+    },
+    {
+      "id": "path-32-tau",
+      "label": "Path 32 — Tau",
+      "category": "Path",
+      "tradition": "Qabalah",
+      "description": "The 32th path, joining Yesod to Malkuth, lettered Tau and attributed to Saturn",
+      "archetype_id": "archetype-32-tau",
+      "metadata": {
+        "number": 32,
+        "connects": [
+          "yesod-qabalah",
+          "malkuth-qabalah"
+        ],
+        "attribution": "Saturn"
+      }
+    },
+    {
+      "id": "letter-tau",
+      "label": "Tau (ת)",
+      "category": "HebrewLetter",
+      "tradition": "Qabalah",
+      "description": "The Hebrew letter Tau, a Double letter of value 400",
+      "archetype_id": "archetype-32-tau",
+      "metadata": {
+        "glyph": "ת",
+        "transliteration": "Tau",
+        "gematria": 400,
+        "letter_type": "Double"
+      }
+    },
+    {
+      "id": "tarot-21-universe",
+      "label": "The Universe",
+      "category": "Tarot",
+      "tradition": "Hermetic",
+      "description": "Trump XXI, attributed to Saturn; titled \"The World\" in the Golden Dawn and Rider-Waite decks",
+      "archetype_id": "archetype-32-tau",
+      "metadata": {
+        "number": 21,
+        "roman": "XXI",
+        "thoth_name": "The Universe",
+        "golden_dawn_name": "The World",
+        "attribution": "Saturn"
+      }
     }
   ],
   "edges": [
@@ -236,7 +1256,7 @@
       "source": "binah-qabalah",
       "target": "planet-saturn",
       "relationship_type": "CORRESPONDS_TO",
-      "weight": 1.0,
+      "weight": 1,
       "bidirectional": true,
       "tradition": "Hermetic",
       "notes": "Crowley, 777, col. XXXIX"
@@ -245,7 +1265,7 @@
       "source": "chesed-qabalah",
       "target": "planet-jupiter",
       "relationship_type": "CORRESPONDS_TO",
-      "weight": 1.0,
+      "weight": 1,
       "bidirectional": true,
       "tradition": "Hermetic",
       "notes": "Crowley, 777, col. XXXIX"
@@ -254,7 +1274,7 @@
       "source": "geburah-qabalah",
       "target": "planet-mars",
       "relationship_type": "CORRESPONDS_TO",
-      "weight": 1.0,
+      "weight": 1,
       "bidirectional": true,
       "tradition": "Hermetic",
       "notes": "Crowley, 777, col. XXXIX"
@@ -263,7 +1283,7 @@
       "source": "tiphareth-qabalah",
       "target": "planet-sun",
       "relationship_type": "CORRESPONDS_TO",
-      "weight": 1.0,
+      "weight": 1,
       "bidirectional": true,
       "tradition": "Hermetic",
       "notes": "Crowley, 777, col. XXXIX"
@@ -272,7 +1292,7 @@
       "source": "netzach-qabalah",
       "target": "planet-venus",
       "relationship_type": "CORRESPONDS_TO",
-      "weight": 1.0,
+      "weight": 1,
       "bidirectional": true,
       "tradition": "Hermetic",
       "notes": "Crowley, 777, col. XXXIX"
@@ -281,7 +1301,7 @@
       "source": "hod-qabalah",
       "target": "planet-mercury",
       "relationship_type": "CORRESPONDS_TO",
-      "weight": 1.0,
+      "weight": 1,
       "bidirectional": true,
       "tradition": "Hermetic",
       "notes": "Crowley, 777, col. XXXIX"
@@ -290,7 +1310,7 @@
       "source": "yesod-qabalah",
       "target": "planet-moon",
       "relationship_type": "CORRESPONDS_TO",
-      "weight": 1.0,
+      "weight": 1,
       "bidirectional": true,
       "tradition": "Hermetic",
       "notes": "Crowley, 777, col. XXXIX"
@@ -299,7 +1319,7 @@
       "source": "planet-saturn",
       "target": "metal-lead",
       "relationship_type": "RULES",
-      "weight": 1.0,
+      "weight": 1,
       "inverse_label": "IS_RULED_BY",
       "bidirectional": false,
       "tradition": "Hermetic",
@@ -309,7 +1329,7 @@
       "source": "planet-jupiter",
       "target": "metal-tin",
       "relationship_type": "RULES",
-      "weight": 1.0,
+      "weight": 1,
       "inverse_label": "IS_RULED_BY",
       "bidirectional": false,
       "tradition": "Hermetic",
@@ -319,7 +1339,7 @@
       "source": "planet-mars",
       "target": "metal-iron",
       "relationship_type": "RULES",
-      "weight": 1.0,
+      "weight": 1,
       "inverse_label": "IS_RULED_BY",
       "bidirectional": false,
       "tradition": "Hermetic",
@@ -329,7 +1349,7 @@
       "source": "planet-sun",
       "target": "metal-gold",
       "relationship_type": "RULES",
-      "weight": 1.0,
+      "weight": 1,
       "inverse_label": "IS_RULED_BY",
       "bidirectional": false,
       "tradition": "Hermetic",
@@ -339,7 +1359,7 @@
       "source": "planet-venus",
       "target": "metal-copper",
       "relationship_type": "RULES",
-      "weight": 1.0,
+      "weight": 1,
       "inverse_label": "IS_RULED_BY",
       "bidirectional": false,
       "tradition": "Hermetic",
@@ -349,7 +1369,7 @@
       "source": "planet-mercury",
       "target": "metal-quicksilver",
       "relationship_type": "RULES",
-      "weight": 1.0,
+      "weight": 1,
       "inverse_label": "IS_RULED_BY",
       "bidirectional": false,
       "tradition": "Hermetic",
@@ -359,17 +1379,7 @@
       "source": "planet-moon",
       "target": "metal-silver",
       "relationship_type": "RULES",
-      "weight": 1.0,
-      "inverse_label": "IS_RULED_BY",
-      "bidirectional": false,
-      "tradition": "Hermetic",
-      "notes": "Crowley, 777, col. XXXVIII"
-    },
-    {
-      "source": "chesed-qabalah",
-      "target": "metal-tin",
-      "relationship_type": "RULES",
-      "weight": 1.0,
+      "weight": 1,
       "inverse_label": "IS_RULED_BY",
       "bidirectional": false,
       "tradition": "Hermetic",
@@ -379,7 +1389,7 @@
       "source": "malkuth-qabalah",
       "target": "element-earth",
       "relationship_type": "CORRESPONDS_TO",
-      "weight": 1.0,
+      "weight": 1,
       "bidirectional": true,
       "tradition": "Hermetic",
       "notes": "Crowley, 777, col. V"
@@ -410,6 +1420,860 @@
       "bidirectional": true,
       "tradition": "Hermetic",
       "notes": "Crowley, 777 — Air/Spirit associated with Tiphareth"
+    },
+    {
+      "source": "path-11-aleph",
+      "target": "kether-qabalah",
+      "relationship_type": "PATH_OF",
+      "weight": 1,
+      "inverse_label": "HAS_PATH",
+      "bidirectional": false,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. I — path 11 joins Kether to Chokmah"
+    },
+    {
+      "source": "path-11-aleph",
+      "target": "chokmah-qabalah",
+      "relationship_type": "PATH_OF",
+      "weight": 1,
+      "inverse_label": "HAS_PATH",
+      "bidirectional": false,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. I — path 11 joins Kether to Chokmah"
+    },
+    {
+      "source": "path-11-aleph",
+      "target": "letter-aleph",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. IV"
+    },
+    {
+      "source": "path-11-aleph",
+      "target": "tarot-0-fool",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. V"
+    },
+    {
+      "source": "path-12-beth",
+      "target": "kether-qabalah",
+      "relationship_type": "PATH_OF",
+      "weight": 1,
+      "inverse_label": "HAS_PATH",
+      "bidirectional": false,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. I — path 12 joins Kether to Binah"
+    },
+    {
+      "source": "path-12-beth",
+      "target": "binah-qabalah",
+      "relationship_type": "PATH_OF",
+      "weight": 1,
+      "inverse_label": "HAS_PATH",
+      "bidirectional": false,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. I — path 12 joins Kether to Binah"
+    },
+    {
+      "source": "path-12-beth",
+      "target": "letter-beth",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. IV"
+    },
+    {
+      "source": "path-12-beth",
+      "target": "tarot-1-magus",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. V"
+    },
+    {
+      "source": "path-13-gimel",
+      "target": "kether-qabalah",
+      "relationship_type": "PATH_OF",
+      "weight": 1,
+      "inverse_label": "HAS_PATH",
+      "bidirectional": false,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. I — path 13 joins Kether to Tiphareth"
+    },
+    {
+      "source": "path-13-gimel",
+      "target": "tiphareth-qabalah",
+      "relationship_type": "PATH_OF",
+      "weight": 1,
+      "inverse_label": "HAS_PATH",
+      "bidirectional": false,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. I — path 13 joins Kether to Tiphareth"
+    },
+    {
+      "source": "path-13-gimel",
+      "target": "letter-gimel",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. IV"
+    },
+    {
+      "source": "path-13-gimel",
+      "target": "tarot-2-priestess",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. V"
+    },
+    {
+      "source": "path-14-daleth",
+      "target": "chokmah-qabalah",
+      "relationship_type": "PATH_OF",
+      "weight": 1,
+      "inverse_label": "HAS_PATH",
+      "bidirectional": false,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. I — path 14 joins Chokmah to Binah"
+    },
+    {
+      "source": "path-14-daleth",
+      "target": "binah-qabalah",
+      "relationship_type": "PATH_OF",
+      "weight": 1,
+      "inverse_label": "HAS_PATH",
+      "bidirectional": false,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. I — path 14 joins Chokmah to Binah"
+    },
+    {
+      "source": "path-14-daleth",
+      "target": "letter-daleth",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. IV"
+    },
+    {
+      "source": "path-14-daleth",
+      "target": "tarot-3-empress",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. V"
+    },
+    {
+      "source": "path-15-heh",
+      "target": "chokmah-qabalah",
+      "relationship_type": "PATH_OF",
+      "weight": 1,
+      "inverse_label": "HAS_PATH",
+      "bidirectional": false,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. I — path 15 joins Chokmah to Tiphareth"
+    },
+    {
+      "source": "path-15-heh",
+      "target": "tiphareth-qabalah",
+      "relationship_type": "PATH_OF",
+      "weight": 1,
+      "inverse_label": "HAS_PATH",
+      "bidirectional": false,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. I — path 15 joins Chokmah to Tiphareth"
+    },
+    {
+      "source": "path-15-heh",
+      "target": "letter-heh",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. IV"
+    },
+    {
+      "source": "path-15-heh",
+      "target": "tarot-4-emperor",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. V"
+    },
+    {
+      "source": "path-16-vau",
+      "target": "chokmah-qabalah",
+      "relationship_type": "PATH_OF",
+      "weight": 1,
+      "inverse_label": "HAS_PATH",
+      "bidirectional": false,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. I — path 16 joins Chokmah to Chesed"
+    },
+    {
+      "source": "path-16-vau",
+      "target": "chesed-qabalah",
+      "relationship_type": "PATH_OF",
+      "weight": 1,
+      "inverse_label": "HAS_PATH",
+      "bidirectional": false,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. I — path 16 joins Chokmah to Chesed"
+    },
+    {
+      "source": "path-16-vau",
+      "target": "letter-vau",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. IV"
+    },
+    {
+      "source": "path-16-vau",
+      "target": "tarot-5-hierophant",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. V"
+    },
+    {
+      "source": "path-17-zain",
+      "target": "binah-qabalah",
+      "relationship_type": "PATH_OF",
+      "weight": 1,
+      "inverse_label": "HAS_PATH",
+      "bidirectional": false,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. I — path 17 joins Binah to Tiphareth"
+    },
+    {
+      "source": "path-17-zain",
+      "target": "tiphareth-qabalah",
+      "relationship_type": "PATH_OF",
+      "weight": 1,
+      "inverse_label": "HAS_PATH",
+      "bidirectional": false,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. I — path 17 joins Binah to Tiphareth"
+    },
+    {
+      "source": "path-17-zain",
+      "target": "letter-zain",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. IV"
+    },
+    {
+      "source": "path-17-zain",
+      "target": "tarot-6-lovers",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. V"
+    },
+    {
+      "source": "path-18-cheth",
+      "target": "binah-qabalah",
+      "relationship_type": "PATH_OF",
+      "weight": 1,
+      "inverse_label": "HAS_PATH",
+      "bidirectional": false,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. I — path 18 joins Binah to Geburah"
+    },
+    {
+      "source": "path-18-cheth",
+      "target": "geburah-qabalah",
+      "relationship_type": "PATH_OF",
+      "weight": 1,
+      "inverse_label": "HAS_PATH",
+      "bidirectional": false,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. I — path 18 joins Binah to Geburah"
+    },
+    {
+      "source": "path-18-cheth",
+      "target": "letter-cheth",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. IV"
+    },
+    {
+      "source": "path-18-cheth",
+      "target": "tarot-7-chariot",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. V"
+    },
+    {
+      "source": "path-19-teth",
+      "target": "chesed-qabalah",
+      "relationship_type": "PATH_OF",
+      "weight": 1,
+      "inverse_label": "HAS_PATH",
+      "bidirectional": false,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. I — path 19 joins Chesed to Geburah"
+    },
+    {
+      "source": "path-19-teth",
+      "target": "geburah-qabalah",
+      "relationship_type": "PATH_OF",
+      "weight": 1,
+      "inverse_label": "HAS_PATH",
+      "bidirectional": false,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. I — path 19 joins Chesed to Geburah"
+    },
+    {
+      "source": "path-19-teth",
+      "target": "letter-teth",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. IV"
+    },
+    {
+      "source": "path-19-teth",
+      "target": "tarot-11-lust",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. V"
+    },
+    {
+      "source": "path-20-yod",
+      "target": "chesed-qabalah",
+      "relationship_type": "PATH_OF",
+      "weight": 1,
+      "inverse_label": "HAS_PATH",
+      "bidirectional": false,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. I — path 20 joins Chesed to Tiphareth"
+    },
+    {
+      "source": "path-20-yod",
+      "target": "tiphareth-qabalah",
+      "relationship_type": "PATH_OF",
+      "weight": 1,
+      "inverse_label": "HAS_PATH",
+      "bidirectional": false,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. I — path 20 joins Chesed to Tiphareth"
+    },
+    {
+      "source": "path-20-yod",
+      "target": "letter-yod",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. IV"
+    },
+    {
+      "source": "path-20-yod",
+      "target": "tarot-9-hermit",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. V"
+    },
+    {
+      "source": "path-21-kaph",
+      "target": "chesed-qabalah",
+      "relationship_type": "PATH_OF",
+      "weight": 1,
+      "inverse_label": "HAS_PATH",
+      "bidirectional": false,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. I — path 21 joins Chesed to Netzach"
+    },
+    {
+      "source": "path-21-kaph",
+      "target": "netzach-qabalah",
+      "relationship_type": "PATH_OF",
+      "weight": 1,
+      "inverse_label": "HAS_PATH",
+      "bidirectional": false,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. I — path 21 joins Chesed to Netzach"
+    },
+    {
+      "source": "path-21-kaph",
+      "target": "letter-kaph",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. IV"
+    },
+    {
+      "source": "path-21-kaph",
+      "target": "tarot-10-fortune",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. V"
+    },
+    {
+      "source": "path-22-lamed",
+      "target": "geburah-qabalah",
+      "relationship_type": "PATH_OF",
+      "weight": 1,
+      "inverse_label": "HAS_PATH",
+      "bidirectional": false,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. I — path 22 joins Geburah to Tiphareth"
+    },
+    {
+      "source": "path-22-lamed",
+      "target": "tiphareth-qabalah",
+      "relationship_type": "PATH_OF",
+      "weight": 1,
+      "inverse_label": "HAS_PATH",
+      "bidirectional": false,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. I — path 22 joins Geburah to Tiphareth"
+    },
+    {
+      "source": "path-22-lamed",
+      "target": "letter-lamed",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. IV"
+    },
+    {
+      "source": "path-22-lamed",
+      "target": "tarot-8-adjustment",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. V"
+    },
+    {
+      "source": "path-23-mem",
+      "target": "geburah-qabalah",
+      "relationship_type": "PATH_OF",
+      "weight": 1,
+      "inverse_label": "HAS_PATH",
+      "bidirectional": false,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. I — path 23 joins Geburah to Hod"
+    },
+    {
+      "source": "path-23-mem",
+      "target": "hod-qabalah",
+      "relationship_type": "PATH_OF",
+      "weight": 1,
+      "inverse_label": "HAS_PATH",
+      "bidirectional": false,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. I — path 23 joins Geburah to Hod"
+    },
+    {
+      "source": "path-23-mem",
+      "target": "letter-mem",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. IV"
+    },
+    {
+      "source": "path-23-mem",
+      "target": "tarot-12-hanged-man",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. V"
+    },
+    {
+      "source": "path-24-nun",
+      "target": "tiphareth-qabalah",
+      "relationship_type": "PATH_OF",
+      "weight": 1,
+      "inverse_label": "HAS_PATH",
+      "bidirectional": false,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. I — path 24 joins Tiphareth to Netzach"
+    },
+    {
+      "source": "path-24-nun",
+      "target": "netzach-qabalah",
+      "relationship_type": "PATH_OF",
+      "weight": 1,
+      "inverse_label": "HAS_PATH",
+      "bidirectional": false,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. I — path 24 joins Tiphareth to Netzach"
+    },
+    {
+      "source": "path-24-nun",
+      "target": "letter-nun",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. IV"
+    },
+    {
+      "source": "path-24-nun",
+      "target": "tarot-13-death",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. V"
+    },
+    {
+      "source": "path-25-samekh",
+      "target": "tiphareth-qabalah",
+      "relationship_type": "PATH_OF",
+      "weight": 1,
+      "inverse_label": "HAS_PATH",
+      "bidirectional": false,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. I — path 25 joins Tiphareth to Yesod"
+    },
+    {
+      "source": "path-25-samekh",
+      "target": "yesod-qabalah",
+      "relationship_type": "PATH_OF",
+      "weight": 1,
+      "inverse_label": "HAS_PATH",
+      "bidirectional": false,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. I — path 25 joins Tiphareth to Yesod"
+    },
+    {
+      "source": "path-25-samekh",
+      "target": "letter-samekh",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. IV"
+    },
+    {
+      "source": "path-25-samekh",
+      "target": "tarot-14-art",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. V"
+    },
+    {
+      "source": "path-26-ayin",
+      "target": "tiphareth-qabalah",
+      "relationship_type": "PATH_OF",
+      "weight": 1,
+      "inverse_label": "HAS_PATH",
+      "bidirectional": false,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. I — path 26 joins Tiphareth to Hod"
+    },
+    {
+      "source": "path-26-ayin",
+      "target": "hod-qabalah",
+      "relationship_type": "PATH_OF",
+      "weight": 1,
+      "inverse_label": "HAS_PATH",
+      "bidirectional": false,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. I — path 26 joins Tiphareth to Hod"
+    },
+    {
+      "source": "path-26-ayin",
+      "target": "letter-ayin",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. IV"
+    },
+    {
+      "source": "path-26-ayin",
+      "target": "tarot-15-devil",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. V"
+    },
+    {
+      "source": "path-27-peh",
+      "target": "netzach-qabalah",
+      "relationship_type": "PATH_OF",
+      "weight": 1,
+      "inverse_label": "HAS_PATH",
+      "bidirectional": false,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. I — path 27 joins Netzach to Hod"
+    },
+    {
+      "source": "path-27-peh",
+      "target": "hod-qabalah",
+      "relationship_type": "PATH_OF",
+      "weight": 1,
+      "inverse_label": "HAS_PATH",
+      "bidirectional": false,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. I — path 27 joins Netzach to Hod"
+    },
+    {
+      "source": "path-27-peh",
+      "target": "letter-peh",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. IV"
+    },
+    {
+      "source": "path-27-peh",
+      "target": "tarot-16-tower",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. V"
+    },
+    {
+      "source": "path-28-tzaddi",
+      "target": "netzach-qabalah",
+      "relationship_type": "PATH_OF",
+      "weight": 1,
+      "inverse_label": "HAS_PATH",
+      "bidirectional": false,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. I — path 28 joins Netzach to Yesod"
+    },
+    {
+      "source": "path-28-tzaddi",
+      "target": "yesod-qabalah",
+      "relationship_type": "PATH_OF",
+      "weight": 1,
+      "inverse_label": "HAS_PATH",
+      "bidirectional": false,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. I — path 28 joins Netzach to Yesod"
+    },
+    {
+      "source": "path-28-tzaddi",
+      "target": "letter-tzaddi",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. IV"
+    },
+    {
+      "source": "path-28-tzaddi",
+      "target": "tarot-17-star",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. V"
+    },
+    {
+      "source": "path-29-qoph",
+      "target": "netzach-qabalah",
+      "relationship_type": "PATH_OF",
+      "weight": 1,
+      "inverse_label": "HAS_PATH",
+      "bidirectional": false,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. I — path 29 joins Netzach to Malkuth"
+    },
+    {
+      "source": "path-29-qoph",
+      "target": "malkuth-qabalah",
+      "relationship_type": "PATH_OF",
+      "weight": 1,
+      "inverse_label": "HAS_PATH",
+      "bidirectional": false,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. I — path 29 joins Netzach to Malkuth"
+    },
+    {
+      "source": "path-29-qoph",
+      "target": "letter-qoph",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. IV"
+    },
+    {
+      "source": "path-29-qoph",
+      "target": "tarot-18-moon",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. V"
+    },
+    {
+      "source": "path-30-resh",
+      "target": "hod-qabalah",
+      "relationship_type": "PATH_OF",
+      "weight": 1,
+      "inverse_label": "HAS_PATH",
+      "bidirectional": false,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. I — path 30 joins Hod to Yesod"
+    },
+    {
+      "source": "path-30-resh",
+      "target": "yesod-qabalah",
+      "relationship_type": "PATH_OF",
+      "weight": 1,
+      "inverse_label": "HAS_PATH",
+      "bidirectional": false,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. I — path 30 joins Hod to Yesod"
+    },
+    {
+      "source": "path-30-resh",
+      "target": "letter-resh",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. IV"
+    },
+    {
+      "source": "path-30-resh",
+      "target": "tarot-19-sun",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. V"
+    },
+    {
+      "source": "path-31-shin",
+      "target": "hod-qabalah",
+      "relationship_type": "PATH_OF",
+      "weight": 1,
+      "inverse_label": "HAS_PATH",
+      "bidirectional": false,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. I — path 31 joins Hod to Malkuth"
+    },
+    {
+      "source": "path-31-shin",
+      "target": "malkuth-qabalah",
+      "relationship_type": "PATH_OF",
+      "weight": 1,
+      "inverse_label": "HAS_PATH",
+      "bidirectional": false,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. I — path 31 joins Hod to Malkuth"
+    },
+    {
+      "source": "path-31-shin",
+      "target": "letter-shin",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. IV"
+    },
+    {
+      "source": "path-31-shin",
+      "target": "tarot-20-aeon",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. V"
+    },
+    {
+      "source": "path-32-tau",
+      "target": "yesod-qabalah",
+      "relationship_type": "PATH_OF",
+      "weight": 1,
+      "inverse_label": "HAS_PATH",
+      "bidirectional": false,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. I — path 32 joins Yesod to Malkuth"
+    },
+    {
+      "source": "path-32-tau",
+      "target": "malkuth-qabalah",
+      "relationship_type": "PATH_OF",
+      "weight": 1,
+      "inverse_label": "HAS_PATH",
+      "bidirectional": false,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. I — path 32 joins Yesod to Malkuth"
+    },
+    {
+      "source": "path-32-tau",
+      "target": "letter-tau",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. IV"
+    },
+    {
+      "source": "path-32-tau",
+      "target": "tarot-21-universe",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. V"
+    },
+    {
+      "source": "path-15-heh",
+      "target": "tarot-17-star",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 0.9,
+      "bidirectional": true,
+      "tradition": "Thelemic",
+      "notes": "Liber AL vel Legis II:57 \"Tzaddi is not the Star\"; see The Book of Thoth. Crowley reassigns the Star to Heh, against 777 col. V"
+    },
+    {
+      "source": "path-28-tzaddi",
+      "target": "tarot-4-emperor",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 0.9,
+      "bidirectional": true,
+      "tradition": "Thelemic",
+      "notes": "Liber AL vel Legis II:57 \"Tzaddi is not the Star\"; see The Book of Thoth. Crowley reassigns the Emperor to Tzaddi, against 777 col. V"
     }
   ]
 }
