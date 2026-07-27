@@ -320,13 +320,13 @@ The Architecture tour is simply `thread.architecture` — the spine. Replay-by-s
 
 | View | Shows | Legal relation verbs |
 |---|---|---|
-| `row` | One Key Scale row across its columns | `tie` only |
+| `row` | One Key Scale row across its columns | none — the row *is* a zone |
 | `column` | One column down all 32 rows | none |
 | `tree` | Rows 1–32 in canonical space; position carries meaning | none |
-| `chain` | A traversal crossing rows | `derive`, `interpret`, `forbid`, `tie` |
+| `chain` | A traversal crossing rows | `derive`, `interpret`, `forbid` |
 | `group` | Labelled boundary over a set — a modifier, not a view | — |
 
-**Arrows exist only in `chain`.** `row`, `column` and `tree` are stative: they show what is aligned, never what produces what. In a row view every relationship is a tie *by construction* — you are looking at one row, so nothing in it can cause anything else in it. This is not a convention imposed on authors; it falls out of the structure, and it means the view enforces the grammar before the link typing does.
+**Arrows exist only in `chain`.** `row`, `column` and `tree` are stative: they show what is assigned where, never what produces what. A row view needs no relation verb at all, because the row is itself the zone and everything drawn inside it is thereby stated to be assigned together. This is not a convention imposed on authors; it falls out of the structure, and it means the view enforces the grammar before the link typing does.
 
 ```yaml
 view: chain
@@ -349,7 +349,7 @@ Declarative, so beats stay data. Attention and notation verbs are legal in every
 
 **Notation:** `badge(node, glyph)` · `annotate(node, text)` · `group(ids, label)` · `lane(key_scale_row, label)`
 
-**Relation:** `tie(a, b, label)` · `derive(from, to, label)` · `interpret(from, to, label)` · `forbid(a, b, label)`
+**Relation:** `derive(from, to, label)` · `interpret(from, to, label)` · `forbid(a, b, label)`
 
 `traverse` makes the Chesed/tin lie hard to tell, because the highlight visibly *leaves* row 4. The relation verbs make it impossible to draw.
 
@@ -360,10 +360,16 @@ Each link kind has exactly one rendering, and **the renderer reads the kind off 
 | Link kind | Rendering | Why |
 |---|---|---|
 | `direct_derivation` | Solid line, **arrowhead** | Directional: one thing produces another |
-| `shared_key_scale_placement` | Bracketed tie, **no arrowhead** | Not directional. Two things sit in a row; neither causes the other |
+| `shared_key_scale_placement` | **No mark at all — co-presence in a zone** | There is no relationship *between* the symbols. The fact is that both were assigned to one position, which containment already states |
 | `interpretive_explanation` | Dashed line, arrowhead, distinct hue | Directional but editorial — this app's reading, not the source's |
 
-**This is the single most important rule in the visual layer.** A shared row is not a cause, so it must not be drawable as one. An author who mistypes a link gets the wrong picture immediately and visibly, rather than shipping a fluent falsehood. The grammar has no way to express "Chesed causes tin," which is exactly why the Chesed/tin error could not survive being drawn.
+**Two primitives: a zone contains, an arrow derives.** Everything else follows.
+
+**Shared placement is rendered by absence**, and that is the strongest form the rule can take. A connector drawn between two symbols asserts a relationship between *them*; but symbols in one row have no relationship to each other, only a common container. Since shared placement has no ink of its own, it cannot be drawn to look causal even by accident.
+
+This also removes a redundancy. An earlier draft rendered shared placement as a bracketed tie *inside* a lane — the lane and the tie stating the same fact twice. The lane **is** the zone. The tie is deleted.
+
+**Consequence:** any line at all means derivation. The reader does not have to notice whether a small arrowhead is present; the presence of a connector is itself the signal.
 
 `forbid(a, b, label)` renders the crossed-out arrow explicitly — used to teach the absence of a link, and as the visual form of a falsification puzzle (§18.2). A puzzle can now be posed by drawing a chain with an arrowhead where a tie belongs and asking which stroke is wrong.
 
