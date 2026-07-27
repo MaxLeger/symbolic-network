@@ -531,6 +531,8 @@ Two sources, and the second matters for project risk:
 
 The second discharges the largest risk in this design — the authoring cost of Model C — for the mastery layer at least.
 
+**Sound chains must appear in every falsification set.** If every drawn chain is wrong, the reader learns to answer "wrong" without reading, and the instrument tests nothing. A meaningful proportion of items must be correctly-typed links whose right answer is "this is sound." Recognising a valid derivation is the same skill as rejecting an invalid one, and without both the format degrades into pattern-matching on the question rather than the diagram.
+
 **Framing discipline.** A false chain is always presented as a *candidate for judgement*, never asserted. On reveal, the app shows the true typing with its sources. The app must never state a false chain in its own voice outside a puzzle frame.
 
 **The canonical first puzzle** is the real error: "Chesed, Jupiter and tin all share row 4." It was written into this project's own data on 2026-07-26, shipped, described to the user as sourced, and caught only when the editions were finally opened. It is the best available demonstration that the skill is worth having.
