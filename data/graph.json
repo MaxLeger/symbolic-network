@@ -2067,6 +2067,98 @@
         "first_scale": "Empress",
         "first_row": 10
       }
+    },
+    {
+      "id": "incense-ambergris",
+      "label": "Ambergris",
+      "category": "Incense",
+      "tradition": "Hermetic",
+      "description": "A perfume of position 1",
+      "metadata": {
+        "row": 1
+      }
+    },
+    {
+      "id": "incense-musk",
+      "label": "Musk",
+      "category": "Incense",
+      "tradition": "Hermetic",
+      "description": "A perfume of position 2",
+      "metadata": {
+        "row": 2
+      }
+    },
+    {
+      "id": "incense-myrrh",
+      "label": "Myrrh",
+      "category": "Incense",
+      "tradition": "Hermetic",
+      "description": "A perfume of position 3, listed with Civet",
+      "metadata": {
+        "row": 3,
+        "listed_with": "Civet"
+      }
+    },
+    {
+      "id": "incense-cedar",
+      "label": "Cedar",
+      "category": "Incense",
+      "tradition": "Hermetic",
+      "description": "A perfume of position 4",
+      "metadata": {
+        "row": 4
+      }
+    },
+    {
+      "id": "incense-tobacco",
+      "label": "Tobacco",
+      "category": "Incense",
+      "tradition": "Hermetic",
+      "description": "A perfume of position 5",
+      "metadata": {
+        "row": 5
+      }
+    },
+    {
+      "id": "incense-olibanum",
+      "label": "Olibanum",
+      "category": "Incense",
+      "tradition": "Hermetic",
+      "description": "A perfume of position 6",
+      "metadata": {
+        "row": 6
+      }
+    },
+    {
+      "id": "incense-benzoin",
+      "label": "Benzoin",
+      "category": "Incense",
+      "tradition": "Hermetic",
+      "description": "A perfume of position 7, listed with Rose, Red Sandal",
+      "metadata": {
+        "row": 7,
+        "listed_with": "Rose, Red Sandal"
+      }
+    },
+    {
+      "id": "incense-storax",
+      "label": "Storax",
+      "category": "Incense",
+      "tradition": "Hermetic",
+      "description": "A perfume of position 8",
+      "metadata": {
+        "row": 8
+      }
+    },
+    {
+      "id": "incense-dittany-of-crete",
+      "label": "Dittany of Crete",
+      "category": "Incense",
+      "tradition": "Hermetic",
+      "description": "A perfume of position 10",
+      "metadata": {
+        "row": 10
+      }
     }
   ],
   "edges": [
@@ -3767,6 +3859,87 @@
       "bidirectional": true,
       "tradition": "Hermetic",
       "notes": "Crowley, 777, col. XVIII (The Empress Scale of Colour), row 10 — the scales are attributed to the four letters of Tetragrammaton; Empress is Heh final, the world of Assiah, which follows from the letters in order"
+    },
+    {
+      "source": "kether-qabalah",
+      "target": "incense-ambergris",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 0.8,
+      "bidirectional": true,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. XLII (Perfumes), row 1 — it has little perfume of its own but brings out the best of any it is mixed with, as Kether has no intrinsic quality but raises what it illuminates. Crowley notes this column rests largely on tradition, legend and clairvoyant observation, with a less apparent rational basis than the Gods or Magical Weapons."
+    },
+    {
+      "source": "chokmah-qabalah",
+      "target": "incense-musk",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 0.8,
+      "bidirectional": true,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. XLII (Perfumes), row 2 — its orchitic origin indicates Chokmah, the male aspect of the Work. Crowley notes this column rests largely on tradition, legend and clairvoyant observation, with a less apparent rational basis than the Gods or Magical Weapons."
+    },
+    {
+      "source": "binah-qabalah",
+      "target": "incense-myrrh",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 0.8,
+      "bidirectional": true,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. XLII (Perfumes), row 3 — myrrh is traditionally the odour of sorrow and bitterness, the dark and passive side of Binah; civet stands to musk as Binah to Chokmah, its origin being feminine. Crowley notes this column rests largely on tradition, legend and clairvoyant observation, with a less apparent rational basis than the Gods or Magical Weapons."
+    },
+    {
+      "source": "chesed-qabalah",
+      "target": "incense-cedar",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 0.8,
+      "bidirectional": true,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. XLII (Perfumes), row 4. Crowley notes this column rests largely on tradition, legend and clairvoyant observation, with a less apparent rational basis than the Gods or Magical Weapons."
+    },
+    {
+      "source": "geburah-qabalah",
+      "target": "incense-tobacco",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 0.8,
+      "bidirectional": true,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. XLII (Perfumes), row 5. Crowley notes this column rests largely on tradition, legend and clairvoyant observation, with a less apparent rational basis than the Gods or Magical Weapons."
+    },
+    {
+      "source": "tiphareth-qabalah",
+      "target": "incense-olibanum",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 0.8,
+      "bidirectional": true,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. XLII (Perfumes), row 6. Crowley notes this column rests largely on tradition, legend and clairvoyant observation, with a less apparent rational basis than the Gods or Magical Weapons."
+    },
+    {
+      "source": "netzach-qabalah",
+      "target": "incense-benzoin",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 0.8,
+      "bidirectional": true,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. XLII (Perfumes), row 7. Crowley notes this column rests largely on tradition, legend and clairvoyant observation, with a less apparent rational basis than the Gods or Magical Weapons."
+    },
+    {
+      "source": "hod-qabalah",
+      "target": "incense-storax",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 0.8,
+      "bidirectional": true,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. XLII (Perfumes), row 8. Crowley notes this column rests largely on tradition, legend and clairvoyant observation, with a less apparent rational basis than the Gods or Magical Weapons."
+    },
+    {
+      "source": "malkuth-qabalah",
+      "target": "incense-dittany-of-crete",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 0.8,
+      "bidirectional": true,
+      "tradition": "Hermetic",
+      "notes": "Crowley, 777, col. XLII (Perfumes), row 10. Crowley notes this column rests largely on tradition, legend and clairvoyant observation, with a less apparent rational basis than the Gods or Magical Weapons."
     }
   ]
 }
