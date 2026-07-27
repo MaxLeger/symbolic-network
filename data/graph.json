@@ -1379,6 +1379,276 @@
         "rule": "n(n+1)/2",
         "summands": 10
       }
+    },
+    {
+      "id": "deity-jupiter-roman",
+      "label": "Jupiter",
+      "category": "Deity",
+      "tradition": "Roman",
+      "description": "Roman god, placed at positions 1 and 4 of the Key Scale",
+      "metadata": {
+        "rows": [
+          1,
+          4
+        ],
+        "column": "XXXV",
+        "multi_slot": true
+      }
+    },
+    {
+      "id": "deity-janus-roman",
+      "label": "Janus",
+      "category": "Deity",
+      "tradition": "Roman",
+      "description": "Roman god, placed at position 2 of the Key Scale",
+      "archetype_id": "archetype-2-chokmah",
+      "metadata": {
+        "rows": [
+          2
+        ],
+        "column": "XXXV",
+        "multi_slot": false
+      }
+    },
+    {
+      "id": "deity-juno-roman",
+      "label": "Juno",
+      "category": "Deity",
+      "tradition": "Roman",
+      "description": "Roman god, placed at position 3 of the Key Scale",
+      "archetype_id": "archetype-3-binah",
+      "metadata": {
+        "rows": [
+          3
+        ],
+        "column": "XXXV",
+        "multi_slot": false
+      }
+    },
+    {
+      "id": "deity-mars-roman",
+      "label": "Mars",
+      "category": "Deity",
+      "tradition": "Roman",
+      "description": "Roman god, placed at position 5 of the Key Scale",
+      "archetype_id": "archetype-5-geburah",
+      "metadata": {
+        "rows": [
+          5
+        ],
+        "column": "XXXV",
+        "multi_slot": false
+      }
+    },
+    {
+      "id": "deity-apollo-roman",
+      "label": "Apollo",
+      "category": "Deity",
+      "tradition": "Roman",
+      "description": "Roman god, placed at position 6 of the Key Scale",
+      "archetype_id": "archetype-6-tiphareth",
+      "metadata": {
+        "rows": [
+          6
+        ],
+        "column": "XXXV",
+        "multi_slot": false
+      }
+    },
+    {
+      "id": "deity-venus-roman",
+      "label": "Venus",
+      "category": "Deity",
+      "tradition": "Roman",
+      "description": "Roman god, placed at position 7 of the Key Scale",
+      "archetype_id": "archetype-7-netzach",
+      "metadata": {
+        "rows": [
+          7
+        ],
+        "column": "XXXV",
+        "multi_slot": false
+      }
+    },
+    {
+      "id": "deity-mercury-roman",
+      "label": "Mercury",
+      "category": "Deity",
+      "tradition": "Roman",
+      "description": "Roman god, placed at position 8 of the Key Scale",
+      "archetype_id": "archetype-8-hod",
+      "metadata": {
+        "rows": [
+          8
+        ],
+        "column": "XXXV",
+        "multi_slot": false
+      }
+    },
+    {
+      "id": "deity-diana-roman",
+      "label": "Diana",
+      "category": "Deity",
+      "tradition": "Roman",
+      "description": "Roman god, placed at position 9 of the Key Scale",
+      "archetype_id": "archetype-9-yesod",
+      "metadata": {
+        "rows": [
+          9
+        ],
+        "column": "XXXV",
+        "multi_slot": false
+      }
+    },
+    {
+      "id": "deity-ceres-roman",
+      "label": "Ceres",
+      "category": "Deity",
+      "tradition": "Roman",
+      "description": "Roman god, placed at position 10 of the Key Scale",
+      "archetype_id": "archetype-10-malkuth",
+      "metadata": {
+        "rows": [
+          10
+        ],
+        "column": "XXXV",
+        "multi_slot": false
+      }
+    },
+    {
+      "id": "deity-zeus-greek",
+      "label": "Zeus",
+      "category": "Deity",
+      "tradition": "Greek",
+      "description": "Greek god, placed at positions 1 and 9 of the Key Scale",
+      "metadata": {
+        "rows": [
+          1,
+          9
+        ],
+        "column": "XXXIV",
+        "multi_slot": true
+      }
+    },
+    {
+      "id": "deity-athena-greek",
+      "label": "Athena",
+      "category": "Deity",
+      "tradition": "Greek",
+      "description": "Greek god, placed at position 2 of the Key Scale",
+      "archetype_id": "archetype-2-chokmah",
+      "metadata": {
+        "rows": [
+          2
+        ],
+        "column": "XXXIV",
+        "multi_slot": false
+      }
+    },
+    {
+      "id": "deity-cybele-greek",
+      "label": "Cybele",
+      "category": "Deity",
+      "tradition": "Greek",
+      "description": "Greek god, placed at position 3 of the Key Scale",
+      "archetype_id": "archetype-3-binah",
+      "metadata": {
+        "rows": [
+          3
+        ],
+        "column": "XXXIV",
+        "multi_slot": false
+      }
+    },
+    {
+      "id": "deity-poseidon-greek",
+      "label": "Poseidon",
+      "category": "Deity",
+      "tradition": "Greek",
+      "description": "Greek god, placed at position 4 of the Key Scale",
+      "archetype_id": "archetype-4-chesed",
+      "metadata": {
+        "rows": [
+          4
+        ],
+        "column": "XXXIV",
+        "multi_slot": false
+      }
+    },
+    {
+      "id": "deity-ares-greek",
+      "label": "Ares",
+      "category": "Deity",
+      "tradition": "Greek",
+      "description": "Greek god, placed at position 5 of the Key Scale",
+      "archetype_id": "archetype-5-geburah",
+      "metadata": {
+        "rows": [
+          5
+        ],
+        "column": "XXXIV",
+        "multi_slot": false
+      }
+    },
+    {
+      "id": "deity-iacchus-greek",
+      "label": "Iacchus",
+      "category": "Deity",
+      "tradition": "Greek",
+      "description": "Greek god, placed at position 6 of the Key Scale",
+      "archetype_id": "archetype-6-tiphareth",
+      "metadata": {
+        "rows": [
+          6
+        ],
+        "column": "XXXIV",
+        "multi_slot": false
+      }
+    },
+    {
+      "id": "deity-aphrodite-greek",
+      "label": "Aphrodite",
+      "category": "Deity",
+      "tradition": "Greek",
+      "description": "Greek god, placed at position 7 of the Key Scale",
+      "archetype_id": "archetype-7-netzach",
+      "metadata": {
+        "rows": [
+          7
+        ],
+        "column": "XXXIV",
+        "multi_slot": false
+      }
+    },
+    {
+      "id": "deity-hermes-greek",
+      "label": "Hermes",
+      "category": "Deity",
+      "tradition": "Greek",
+      "description": "Greek god, placed at position 8 of the Key Scale",
+      "archetype_id": "archetype-8-hod",
+      "metadata": {
+        "rows": [
+          8
+        ],
+        "column": "XXXIV",
+        "multi_slot": false
+      }
+    },
+    {
+      "id": "deity-persephone-greek",
+      "label": "Persephone",
+      "category": "Deity",
+      "tradition": "Greek",
+      "description": "Greek god, placed at position 10 of the Key Scale",
+      "archetype_id": "archetype-10-malkuth",
+      "metadata": {
+        "rows": [
+          10
+        ],
+        "column": "XXXIV",
+        "multi_slot": false
+      }
     }
   ],
   "edges": [
@@ -2548,6 +2818,186 @@
       "bidirectional": true,
       "tradition": "Qabalah",
       "notes": "Crowley, 777, col. X (The Mystic Numbers of the Sephiroth) — the 10th triangular number"
+    },
+    {
+      "source": "kether-qabalah",
+      "target": "deity-jupiter-roman",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Roman",
+      "notes": "Crowley, 777, col. XXXV (Some Roman Gods), row 1 — the Supreme Creator at 1; the Father at 4"
+    },
+    {
+      "source": "chesed-qabalah",
+      "target": "deity-jupiter-roman",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Roman",
+      "notes": "Crowley, 777, col. XXXV (Some Roman Gods), row 4 — the Supreme Creator at 1; the Father at 4"
+    },
+    {
+      "source": "chokmah-qabalah",
+      "target": "deity-janus-roman",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Roman",
+      "notes": "Crowley, 777, col. XXXV (Some Roman Gods), row 2 — Janus is the Dyad"
+    },
+    {
+      "source": "binah-qabalah",
+      "target": "deity-juno-roman",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Roman",
+      "notes": "Crowley, 777, col. XXXV (Some Roman Gods), row 3 — dark lunar, limited, or maternal character"
+    },
+    {
+      "source": "geburah-qabalah",
+      "target": "deity-mars-roman",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Roman",
+      "notes": "Crowley, 777, col. XXXV (Some Roman Gods), row 5 — the War God"
+    },
+    {
+      "source": "tiphareth-qabalah",
+      "target": "deity-apollo-roman",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Roman",
+      "notes": "Crowley, 777, col. XXXV (Some Roman Gods), row 6 — the Sun God"
+    },
+    {
+      "source": "netzach-qabalah",
+      "target": "deity-venus-roman",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Roman",
+      "notes": "Crowley, 777, col. XXXV (Some Roman Gods), row 7 — Goddess of Love"
+    },
+    {
+      "source": "hod-qabalah",
+      "target": "deity-mercury-roman",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Roman",
+      "notes": "Crowley, 777, col. XXXV (Some Roman Gods), row 8 — God of Thought"
+    },
+    {
+      "source": "yesod-qabalah",
+      "target": "deity-diana-roman",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Roman",
+      "notes": "Crowley, 777, col. XXXV (Some Roman Gods), row 9 — Goddess of the Moon"
+    },
+    {
+      "source": "malkuth-qabalah",
+      "target": "deity-ceres-roman",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Roman",
+      "notes": "Crowley, 777, col. XXXV (Some Roman Gods), row 10 — Goddess of Earth"
+    },
+    {
+      "source": "kether-qabalah",
+      "target": "deity-zeus-greek",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Greek",
+      "notes": "Crowley, 777, col. XXXIV (Some Greek Gods), row 1"
+    },
+    {
+      "source": "yesod-qabalah",
+      "target": "deity-zeus-greek",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Greek",
+      "notes": "Crowley, 777, col. XXXIV (Some Greek Gods), row 9"
+    },
+    {
+      "source": "chokmah-qabalah",
+      "target": "deity-athena-greek",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Greek",
+      "notes": "Crowley, 777, col. XXXIV (Some Greek Gods), row 2"
+    },
+    {
+      "source": "binah-qabalah",
+      "target": "deity-cybele-greek",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Greek",
+      "notes": "Crowley, 777, col. XXXIV (Some Greek Gods), row 3"
+    },
+    {
+      "source": "chesed-qabalah",
+      "target": "deity-poseidon-greek",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Greek",
+      "notes": "Crowley, 777, col. XXXIV (Some Greek Gods), row 4"
+    },
+    {
+      "source": "geburah-qabalah",
+      "target": "deity-ares-greek",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Greek",
+      "notes": "Crowley, 777, col. XXXIV (Some Greek Gods), row 5"
+    },
+    {
+      "source": "tiphareth-qabalah",
+      "target": "deity-iacchus-greek",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Greek",
+      "notes": "Crowley, 777, col. XXXIV (Some Greek Gods), row 6"
+    },
+    {
+      "source": "netzach-qabalah",
+      "target": "deity-aphrodite-greek",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Greek",
+      "notes": "Crowley, 777, col. XXXIV (Some Greek Gods), row 7"
+    },
+    {
+      "source": "hod-qabalah",
+      "target": "deity-hermes-greek",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Greek",
+      "notes": "Crowley, 777, col. XXXIV (Some Greek Gods), row 8"
+    },
+    {
+      "source": "malkuth-qabalah",
+      "target": "deity-persephone-greek",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Greek",
+      "notes": "Crowley, 777, col. XXXIV (Some Greek Gods), row 10"
     }
   ]
 }
