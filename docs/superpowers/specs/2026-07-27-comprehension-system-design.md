@@ -1,0 +1,443 @@
+# Comprehension System — Design
+
+**Date:** 2026-07-27
+**Status:** Awaiting approval (Phase 3)
+**Scope:** `guide/` corpus + comprehension layer in `apps/SevenSevenSeven/`
+**Governed by:** `docs/superpowers/specs/2026-07-27-learner-model.md`. Where this document and the learner model disagree, the learner model wins and this document changes.
+
+---
+
+## 1. Product constitution
+
+Five rules. Anything that violates one is wrong regardless of how well it tests.
+
+1. **The unit of content is a mechanism, not a node.** A reusable piece of machinery that generates many correspondences, taught across however many nodes it touches.
+2. **Every beat attaches an idea to something visible on the Tree.** Two or three sentences, then the diagram moves. Text that cannot drive a visual change does not belong in a beat.
+3. **No manufactured causation.** Every link declares whether it is derivation, shared table placement, or this app's reading. Where the sources give only parallel attribution, the app says only that.
+4. **The app never claims the system is objectively true.** It teaches a language for organising perception. Symbolic interpretation is never presented as proof of external cause.
+5. **Content validates machinery.** Format changes are driven by authoring real threads, never by architectural preference alone.
+
+---
+
+## 2. Learner model
+
+Established, not hypothesised — see the governing document. Summary of what constrains this design:
+
+| Dimension | Requirement |
+|---|---|
+| Entry | Whole architecture before any part |
+| Delivery | Guided tour, Tree responds per beat; animation subordinate to explanation |
+| Density | 2–3 sentences per beat, ~25 beats, diagram carries the load |
+| Comprehension order | trace mechanism → contrast with opposite → recognise elsewhere → predict last |
+| Links | Must declare kind; never invent a chain |
+| Revisiting | Contextual first, exploration-triggered second, time-based lightly |
+| Transfer | Four registers: decode, compose, name, contemplate |
+| Persistence | Architecture is a permanent replayable mode, never onboarding |
+
+---
+
+## 3. Target cognitive progression
+
+The brief's seven stages, mapped to what actually produces each transition.
+
+| Stage | Produced by |
+|---|---|
+| 1 Recognition | The Architecture spine thread; the persistent map |
+| 2 Function | Orientation beats — what this position does in the system |
+| 3 Relationship | Link beats with declared kinds |
+| 4 Mechanism | Completing a thread; meeting the same machinery a second time |
+| 5 Prediction | Prediction beats, gated behind prerequisite threads |
+| 6 Transfer | Transfer prompts in four registers |
+| 7 Internalisation | Not engineered. Emerges or does not; the app does not claim it |
+
+Stage 7 gets no feature. Claiming to deliver internalisation would be the same overreach as claiming a correspondence is objectively true.
+
+---
+
+## 4. Content model
+
+### 4.1 Thread
+
+The primary unit. An ordered sequence of beats teaching one reusable mechanism.
+
+```yaml
+id: thread.double-appearance-of-a-planet
+title: The Double Appearance of a Planet
+mechanism: >
+  A planet occupies two distinct positions — as the sphere of a Sephirah and as
+  the double letter of a Path — and different correspondences attach to each.
+requires: [thread.architecture]        # prerequisite threads
+touches: [chesed-qabalah, planet-jupiter, letter-kaph, path-21-kaph, metal-tin, ...]
+transfer_registers: [decode, compose]
+beats: [ ... ]
+```
+
+### 4.2 Beat
+
+```yaml
+- id: beat.4
+  prose: |
+    Tin is attributed at row 21, not row 4. The metal hangs off the letter
+    Kaph, not off Chesed — and Chesed and tin never share a row.
+  epistemic_mode: table_attribution
+  tree:
+    - action: traverse
+      from: chesed-qabalah
+      to: path-21-kaph
+    - action: badge
+      node: path-21-kaph
+      glyph: "♃"          # Jupiter, reappearing in its second role
+  links: [ ... ]
+  evidence: [ ... ]
+```
+
+`prose` is capped at three sentences by validation. This is a hard limit, not a guideline: it is the learner requirement most easily eroded by an author with more to say.
+
+### 4.3 Link — the load-bearing type
+
+```yaml
+- from: chesed-qabalah
+  to: planet-jupiter
+  kind: shared_key_scale_placement     # | direct_derivation | interpretive_explanation
+  note: Both stand at row 4.
+  evidence: [ev.777.col_vi.row4]
+```
+
+| Kind | Means | Example |
+|---|---|---|
+| `direct_derivation` | One attribution structurally or historically produces another | Jupiter → its double letter Kaph |
+| `shared_key_scale_placement` | Symbols aligned in the same table row | Chesed and the sphere of Jupiter, both row 4 |
+| `interpretive_explanation` | This app explaining a quality they appear to share | Why tin reads as Jupiterian |
+
+`interpretive_explanation` is always rendered as the app's voice, visually distinct, never blended into a sourced claim.
+
+### 4.4 Evidence
+
+```yaml
+- id: ev.777.col_lxxxi.row21
+  source: src.crowley.777.revised.1955
+  locator:
+    scheme: liber_777_column
+    column: LXXXI
+    table: III
+    key_scale: 21
+  verification: claim_verified
+  checked_by: claude
+  checked_on: 2026-07-27
+  quotation: null
+```
+
+**Verification states:** `unreviewed` → `locator_verified` → `claim_verified` → `quotation_verified`, plus `rejected`.
+
+A locator can exist and not support the claim attached to it. `locator_verified` means the column and row exist; `claim_verified` means they say what the beat says. **The 2026-07-27 audit exists because that distinction was not enforced** — col. I genuinely exists and genuinely did not support "path 15 joins Chokmah to Tiphareth."
+
+### 4.5 Concepts that are not graph nodes
+
+The Abyss, the Pillars, the Lightning Flash, the Four Worlds, Daath.
+
+**v1 decision: guide-only entities**, addressed as `concept.pillars`, referenceable by beats and by the map, not present in `data/graph.json`.
+
+Rationale: the correspondence schema encodes *things that carry correspondences*. The Pillars carry none — they are a reading of the arrangement. Adding them as nodes would require a new `Category`, changes to Zod and Swift in lockstep, and would put a structural overlay into a table of attributions.
+
+**Evidence that would justify promotion:** if a concept must become a traversal target (routing through the Abyss), or must itself carry cited correspondences, it belongs in the graph. Revisit at that point, not before.
+
+### 4.6 Storage format
+
+**One YAML file per thread**, in `guide/threads/`, plus `guide/sources.yaml` for the registry.
+
+Chosen over Markdown-with-frontmatter deliberately. Prose is 2–3 sentences per beat; **structure dominates content by volume.** Every beat carries tree actions, typed links, and evidence references, all of which must validate. Markdown would put the validated majority into frontmatter and leave a sentence in the body. YAML block scalars keep the prose readable while the structure stays first-class.
+
+```
+guide/
+├── sources.yaml              — edition registry
+├── concepts/                 — non-node structural entities
+└── threads/
+    ├── architecture.yaml     — the spine
+    ├── double-appearance-of-a-planet.yaml
+    ├── malkuth-and-manifestation.yaml
+    └── heh-tzaddi-contested.yaml
+```
+
+---
+
+## 5. Source registry
+
+`guide/sources.yaml`, one entry per edition, following the brief's required fields:
+
+```yaml
+- source_id: src.crowley.777.revised.1955
+  work_id: work.crowley.777
+  author: Aleister Crowley
+  title: 777 Revised
+  source_type: printed_edition_electronic_transcription
+  tradition: Thelemic
+  editor: "T.S. (Celephais Press)"
+  publisher: Neptune Press (1955); Celephais Press electronic text (2003)
+  year: 1955
+  edition_id: celephais-2003
+  canonical_locator_scheme: liber_777_column
+  provenance: archive.org/aleister-crowley-777-revised, OCR _djvu.txt
+  local_file: sources/777-revised-1955.txt
+  sha256: 9dfd5acd0faec5cd90cb432c61130ab2dc3bf0f4e2f7f1f7b89d294ba3d01bf4
+  verification_notes: >
+    OCR. Table blocks legible but noisy. Any quotation requires a second pass
+    against page images before shipping. The 1955 editorial apparatus and the
+    2003 Celephais annotations are separately authored and must be attributed
+    to their editors, not to Crowley.
+```
+
+Source IDs are **stable strings validated against this registry**, not a closed Swift enum. The bibliography will grow; a compile-time enum would make every addition a code change.
+
+### Verified column identities
+
+Established 2026-07-27 and already applied to all 108 edges:
+
+| Column | Heading |
+|---|---|
+| I | The Key Scale |
+| II | Hebrew names of Numbers and Letters |
+| VI | The Heavens of Assiah |
+| XI | The Elements, with their Planetary Rulers |
+| XIII | The Paths of the Sepher Yetzirah |
+| XIV | General Attributions of the Tarot |
+| XXXVIII | Animals, Real and Imaginary |
+| XXXIX | The Plants |
+| LXXXI | Metals (Table III) |
+
+### Locator schemes
+
+```yaml
+scheme: liber_777_column     # column, table?, key_scale
+scheme: chapter_verse        # chapter, verse
+scheme: named_heading        # part?, heading
+```
+
+Schemes are per-source and validated structurally. A free-form citation string is not acceptable — that is what produced the audit.
+
+### Missing sources
+
+*The Book of Thoth*, *Magick in Theory and Practice*, *The Vision and the Voice*, a *Sepher Yetzirah* translation, and Golden Dawn material are **not yet acquired**. Threads may not cite them.
+
+This constrains the Heh/Tzaddi pilot. Crowley's fullest statement of the swap is in *The Book of Thoth*, which we do not have. The thread therefore ships **without** the beats that would depend on it, and states the gap in its own text — "Crowley set this out at length in *The Book of Thoth*, which this guide has not yet consulted" — rather than shipping those beats in an `unreviewed` state.
+
+This is deliberate and resolves an otherwise contradictory rule: §16.7 fails release on any `unreviewed` shipping claim, so an unacquired source means an **absent beat**, never a hedged one. A visible gap is honest; a hedged claim invites the reader to trust it anyway.
+
+---
+
+## 6. Epistemic modes
+
+Per beat, distinct from per-link kinds:
+
+`primary_source_statement` · `table_attribution` · `inherited_tradition` · `crowley_revision` · `editorial_explanation` · `teaching_analogy` · `disputed_interpretation` · `graph_derived_observation` · `practical_exercise`
+
+The interface exposes these as a quiet marker, not a banner. The requirement is that a reader can always tell which voice is speaking; the requirement is not that they be reminded constantly.
+
+---
+
+## 7. Concept dependency map
+
+Derived from the learner-model sequence, not invented here.
+
+```
+Tree geometry
+  → the ten Sephiroth
+    → emanation and the Lightning Flash
+      → the three pillars and equilibrium
+        → the 22 Paths, and 10 + 22 = 32
+          → Hebrew letters as operators
+            → Mother / Double / Simple
+              → elements, planets, zodiac
+                → Tarot placement
+                  → correspondence as method
+                    → Golden Dawn inheritance
+                      → Crowley's revisions
+                        → contested attributions
+                          → limits of symbolic equivalence
+```
+
+Gematria, the Four Worlds, Tetragrammaton, the Abyss, and Daath attach as branches off "correspondence as method" rather than sitting on the spine. This ordering is a hypothesis that the three pilots will test.
+
+---
+
+## 8. Selected communication mechanism
+
+**Threads as the content unit (Model C), rendered as annotated motion on the Tree (Model A), with a typed evidence stack available on demand behind any beat (Model B, demoted).**
+
+Each answers a different question: C what the unit is, A how a beat is delivered, B how a claim is checked. See §17 for what was rejected and why.
+
+The Architecture tour is simply `thread.architecture` — the spine. Replay-by-section comes free because sections are beats.
+
+### Tree action vocabulary
+
+Declarative, so beats stay data:
+
+`highlight(ids)` · `dim(ids)` · `isolate(ids)` · `traverse(from, to)` · `badge(node, glyph)` · `annotate(node, text)` · `reset`
+
+`traverse` is the one that matters most: it is what makes the Chesed/tin lie impossible to tell, because the highlight visibly *leaves* row 4.
+
+---
+
+## 9. Learning loop
+
+The brief's ten steps, filtered against the learner model:
+
+| Step | Verdict |
+|---|---|
+| Encounter | Yes — node click or thread entry |
+| Orient | Yes — the beat's prose |
+| Observe | Yes — the tree action |
+| Relate | Yes — typed links |
+| Compare | Yes — inside the thread, not a separate feature |
+| Predict | **Gated** — only after prerequisite threads are complete |
+| Reveal | Yes — paired with prediction |
+| Synthesize | **Optional, never blocking** |
+| Transfer | Yes — four registers |
+| Revisit | Yes — contextual first |
+
+Synthesis prompts must never gate progress. "Restate this in your own words" as a required step is homework, which the learner model rejects.
+
+---
+
+## 10. Graph and content interaction
+
+- `data/graph.json` remains the single source of truth for correspondences, written only by the TypeScript side. **The app never writes.**
+- Guide content is a separate corpus keyed to node ids, which are stable and idempotent under reseed.
+- No long-form prose enters `notes`. `notes` is a citation field.
+- The guide may reference graph nodes; the graph never references guide content.
+
+---
+
+## 11. Interface behaviour
+
+**Architecture mode** — permanent, replayable per section, skippable. Not first-run-only.
+
+**Thread player** — beat prose in a panel, Tree responding beside it. Forward, back, and jump-to-beat. Exiting mid-thread leaves the Tree where the thread left it.
+
+**Node detail** — gains a "mechanisms passing through here" section listing threads that touch this node. Existing correspondence rows are unchanged.
+
+**Evidence expander** — any beat or correspondence row expands into the typed claim stack with locators and verification states.
+
+**The map** — the persistent annotated overview. Home base. Reachable from anywhere; shows which mechanisms have been walked.
+
+**Verification visibility** — an `unreviewed` locator is visibly unreviewed. This is not an edge case; it is the default state of everything not yet checked.
+
+---
+
+## 12. Search
+
+Must find **"Thoth"** — the concrete failure that started this. Search extends to thread titles, mechanism descriptions, concept names, and beat prose, in addition to the existing node fields.
+
+Results are grouped by kind (nodes, mechanisms, concepts) rather than flattened, because "Thoth" should return the deck, the Egyptian god, and the threads discussing Crowley's Tarot as visibly different things.
+
+---
+
+## 13. Transfer
+
+Prompts are tagged with one of four registers and the reader may filter or rotate:
+
+`decode` (structure in work consumed) · `compose` (structure in work made) · `name` (vocabulary for existing intuitions) · `contemplate` (states, decisions, the shape of a day)
+
+Transfer prompts are **invitations to interpret**, never assertions. A prompt may ask "where have you seen a Chesed/Geburah pair?" It may never say that seeing one means anything beyond the reading.
+
+---
+
+## 14. Boundaries against overinterpretation
+
+- The app never states that a symbolic correspondence proves an external cause, predicts an outcome, or reveals a hidden force.
+- Coincidence is never evidence.
+- The `contemplate` register carries the strongest framing discipline, being nearest the line.
+- Disputed material always shows all documented readings. The existing app already does this for edges; prose must match that standard, not fall below it.
+
+---
+
+## 15. Authorship workflow
+
+Per Max's staged hybrid:
+
+1. **Co-author three heterogeneous pilots in session.** Claude pulls and quotes verified local sources and proposes each beat; Max judges whether it produces comprehension.
+2. **Implement and test the complete interaction** against those three.
+3. **Extract the authoring standard** from what worked.
+4. **Claude drafts later threads** from the verified corpus.
+5. **Max reviews** against both the sources and the established comprehension standard.
+
+**Machinery and content are not separated.** The content is what reveals whether the machinery is correct.
+
+### The three pilots
+
+| Thread | Tests |
+|---|---|
+| **Chesed / Jupiter / tin** | Parallel attribution vs. derivation, link typing, contrast with Geburah |
+| **Malkuth** | Whole-system orientation, emanation, elemental manifestation, return to architecture |
+| **Path 15 / Heh / Emperor–Star** | Historical inheritance, Crowley's revision, contested evidence, competing readings |
+
+Deliberately heterogeneous. A single pilot would overfit the content system to one shape of correspondence.
+
+---
+
+## 16. Validation
+
+Automated, failing the build:
+
+1. Thread and beat IDs unique.
+2. Every `touches` and link endpoint resolves to a real node in `data/graph.json`.
+3. Every `source` resolves in `guide/sources.yaml`.
+4. Every locator structurally valid for its scheme.
+5. Every tree action references resolvable nodes; every action verb is in the vocabulary.
+6. Every internal thread/concept reference resolves.
+7. **Every shipping beat has claim-level verification.** `unreviewed` fails release.
+8. `[Needs Primary Source Verification]` anywhere fails release.
+9. Quotations match the cited edition byte-for-byte.
+10. Disputed interpretations retain every documented reading.
+11. `prose` is at most three sentences.
+12. Search finds "Thoth" through guide content.
+13. Pilot threads run end to end against the real graph.
+14. **No guide operation writes to `data/graph.json`.**
+
+### Human review checklist
+
+Automation cannot judge these:
+
+- Does the beat actually illuminate, or does it merely restate the correspondence?
+- Does the tree action show the argument, or just decorate it?
+- Is `interpretive_explanation` honest about being this app's reading?
+- Does the source genuinely support the nuance claimed, not merely the fact?
+- Would a knowledgeable reader recognise the tradition attribution as fair?
+- Is anything smoothed into false confidence where the record is ambiguous?
+
+---
+
+## 17. Rejected alternatives
+
+| Rejected | Why |
+|---|---|
+| Ledger as the primary surface | The brief's named failure mode — "a database browser with more text." Honest, unteaching, and contradicts "attached to something visible and spatial." |
+| Essay-shaped guidebook | Killed by the density answer. My own original handoff brief assumed this and was wrong. |
+| Node entries as the content unit | Cannot teach a mechanism spanning nodes, which is the stated primary comprehension route. |
+| Flashcards, spaced repetition, streaks | Rejected by the learner model. Revisiting is contextual. |
+| Prediction as an engagement hook | Prediction is a late instrument. Early prediction is a coin flip and teaches nothing. |
+| Single pilot (Chesed/tin only) | Max's catch: overfits the content system to one shape of correspondence. |
+| Promoting all structural concepts to graph nodes | Puts a reading of the arrangement into a table of attributions. Revisit only on the stated evidence. |
+| Required synthesis before progressing | Homework. Blocks curiosity. |
+
+---
+
+## 18. v1 scope
+
+- `guide/` corpus: sources registry, thread and concept schemas, validation.
+- `thread.architecture` — the spine, ~25 beats, matching the learner-model sequence.
+- Three co-authored pilot threads.
+- Thread player with the tree action vocabulary.
+- Evidence expander with verification states.
+- Persistent annotated map.
+- Search extended to guide content.
+- Transfer prompts in four registers.
+- Prediction beats, gated behind prerequisites.
+
+## 19. Deferred
+
+- Threads beyond the spine and the three pilots.
+- Sources not yet acquired, and every claim depending on them.
+- Contextual revisiting beyond "this node lies on a thread you have walked."
+- Any promotion of structural concepts into the graph.
+- iOS.
+- Authoring tools — threads are hand-written YAML in v1.
