@@ -37,7 +37,9 @@ interface PathRow {
   attribution: string;   // element, planet, or zodiac sign
 }
 
-// 777 col. I (path), col. IV (Hebrew letter), col. V (Tarot trump).
+// 777 col. I (Key Scale), col. II (Hebrew letter), col. XIV (Tarot trump).
+// Column identities verified against the editions on 2026-07-27; see
+// docs/superpowers/audits/2026-07-27-citation-audit.md.
 const PATHS: PathRow[] = [
   { num: 11, letter: 'Aleph',  glyph: 'א', gematria: 1,   letterType: 'Mother', from: 'kether-qabalah',    to: 'chokmah-qabalah',   trumpNum: 0,  trumpRoman: '0',    trumpThoth: 'The Fool',        trumpGD: 'The Fool',            attribution: 'Air' },
   { num: 12, letter: 'Beth',   glyph: 'ב', gematria: 2,   letterType: 'Double', from: 'kether-qabalah',    to: 'binah-qabalah',     trumpNum: 1,  trumpRoman: 'I',    trumpThoth: 'The Magus',       trumpGD: 'The Magician',        attribution: 'Mercury' },
@@ -186,7 +188,7 @@ for (const p of PATHS) {
   });
 }
 
-// --- Thelemic revision: "Tzaddi is not the Star" (Liber AL vel Legis II:57) ---
+// --- Thelemic revision: "Tzaddi is not the Star" (Liber AL vel Legis I:57) ---
 //
 // Crowley swapped the Emperor and the Star. 777's printed tables predate the
 // revision, so the baseline edges above stand; these record the later reading
