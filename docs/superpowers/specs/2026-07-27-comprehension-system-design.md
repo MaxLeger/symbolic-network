@@ -283,7 +283,8 @@ The interface exposes these as a quiet marker, not a banner. The requirement is 
 Derived from the learner-model sequence, not invented here.
 
 ```
-Tree geometry
+Layer Zero — position · path · slot · placed-together vs follows-from
+  → Tree geometry
   → the ten Sephiroth
     → emanation and the Lightning Flash
       → the three pillars and equilibrium
@@ -526,13 +527,32 @@ Automation cannot judge these:
 
 Intrinsic only. No points, no streaks, no timers, no daily goals, no completion percentages. The reward for understanding something is that you can now see something you could not see before, and the app makes that visible.
 
+### 18.0 Layer Zero — the grammar, before any content
+
+Tier 0 assumed the reader already knew what *kind of thing* a Sephirah is. Layer Zero teaches that, and nothing else.
+
+**No vocabulary from the tradition appears in Layer Zero.** No Hebrew, no planets, no numbers, no names, no Crowley. Positions are unlabelled circles; paths are lines; vocabularies are plain shapes. The reader learns the grammar on empty forms and only then meets the content that fills them.
+
+Three distinctions, specified by Max:
+
+1. **A Sephirah is a position or function** within the system — defined by what it does and where it sits, not by whatever occupies it.
+2. **A Path expresses a relationship or transition** between positions. It is not a place; it is how one position passes into another.
+3. **A correspondence places different symbolic vocabularies into related structural slots.** It does not necessarily mean one symbol causes another.
+
+A fourth beat follows from the third: *sometimes* one attribution genuinely does produce another, and that is a different and stronger claim, drawn differently. This is where the tie and the arrow are introduced — on abstract shapes, before any real correspondence is shown.
+
+**Why this placement matters.** The link taxonomy was previously scheduled to arrive at tier 5, alongside falsification. Putting it at Layer Zero makes it *the definition of the word "correspondence"* rather than a caveat added later. The epistemic discipline stops being a rule imposed on the material and becomes what the subject is. Every later beat is then practice at a distinction the reader met in the first two minutes.
+
+This precedes the tour sequence in the learner model; it does not alter it. The tour still opens on the ten Sephiroth as the primary structure — but by then "Sephirah" means something.
+
 ### 18.1 Tiers are derived, not authored
 
 The order comes from the Key Scale and the §7 dependency map. It is not a curriculum somebody designed; it is the structure of the material made legible.
 
 | Tier | Gained | Unlocks |
 |---|---|---|
-| 0 | The 32 positions exist; the Tree's shape | everything |
+| **0 — Layer Zero** | **Position, path, slot; placed-together vs follows-from** | **the vocabulary of every later beat** |
+| 0b | The 32 positions exist; the Tree's shape | everything |
 | 1 | The ten Sephiroth as **functions** — what each does | reading any Sephirah column |
 | 2 | The Lightning Flash — why that order | emanation arguments |
 | 3 | Pillars and equilibrium — why those columns | contrast pairs |
