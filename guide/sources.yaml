@@ -1,0 +1,109 @@
+# guide/sources.yaml — edition registry
+#
+# Source IDs are stable strings validated against this file. Evidence may never
+# claim a verification state above its source's max_verification ceiling.
+#
+# Local files live in sources/, which is gitignored. Checksums are recorded here
+# so a substituted file is detectable.
+
+- source_id: src.crowley.777.1909
+  work_id: work.crowley.777
+  author: Aleister Crowley
+  title: >-
+    777 (Prolegomena Symbolica ad Systemam Sceptico-Mysticae Viae Explicandae,
+    Fundamentum Hieroglyphicum Sanctissimorum Scientiae Summae)
+  source_type: ocr_of_scanned_first_edition
+  tradition: Thelemic
+  publisher: Walter Scott Publishing Co.
+  year: 1909
+  edition_id: first-1909
+  canonical_locator_scheme: liber_777_column
+  provenance: archive.org item `aleister-crowley-liber-777`, derivative `_djvu.txt`
+  local_file: sources/777-1909-liber777.txt
+  sha256: f693b8f2d26a00ef85c87067eaf8165c144d01c0c9b3b28ad165b7d8b74833b2
+  max_verification: claim_verified
+  verification_notes: >-
+    Public domain. OCR of a scan; table blocks are legible but noisy. Substance
+    is citable, wording is not, hence the claim_verified ceiling.
+
+- source_id: src.crowley.777.revised.1955
+  work_id: work.crowley.777
+  author: Aleister Crowley
+  title: 777 Revised
+  source_type: electronic_transcription_of_printed_edition
+  tradition: Thelemic
+  editor: T.S. (Celephais Press)
+  publisher: Neptune Press (1955); Celephais Press electronic text (2003)
+  year: 1955
+  edition_id: celephais-2003
+  canonical_locator_scheme: liber_777_column
+  provenance: archive.org item `aleister-crowley-777-revised`, derivative `_djvu.txt`
+  local_file: sources/777-revised-1955.txt
+  sha256: 9dfd5acd0faec5cd90cb432c61130ab2dc3bf0f4e2f7f1f7b89d294ba3d01bf4
+  max_verification: claim_verified
+  verification_notes: >-
+    Reproduces the 1909 tables in facsimile. Crowley died 1947, so his text is
+    public domain in life+70 jurisdictions; the 1955 editorial apparatus and the
+    2003 Celephais annotations are separately authored and must be attributed to
+    their editors, never to Crowley.
+
+- source_id: src.crowley.liber_al.hermetic
+  work_id: work.crowley.liber_al
+  author: Aleister Crowley
+  title: Liber AL vel Legis sub figura CCXX
+  source_type: web_transcription
+  tradition: Thelemic
+  publisher: Hermetic Library
+  year: 1904
+  edition_id: hermetic-library
+  canonical_locator_scheme: chapter_verse
+  provenance: hermetic.com/crowley/libers/lib220
+  local_file: sources/liber-al-vel-legis.html
+  sha256: ca85e3bd9cde88e7c0e61214e268d749c93c8236a57989a9ec8f0266dc20454f
+  max_verification: claim_verified
+  verification_notes: >-
+    Public domain. The Tzaddi statement is chapter I, verse 57 — confirmed
+    independently by both 777 editions and by The Book of Thoth.
+
+- source_id: src.crowley.book_of_thoth.weiser_1995_ocr
+  work_id: work.crowley.book_of_thoth
+  author: Aleister Crowley
+  title: The Book of Thoth (Egyptian Tarot)
+  source_type: ocr_of_web_transcription_conservatively_cleaned
+  tradition: Thelemic
+  publisher: Samuel Weiser (1995 printing; first published 1944, edition of 200)
+  year: 1944
+  edition_id: weiser-1995-ocr-cleaned
+  isbn: 0-87728-268-4
+  canonical_locator_scheme: named_heading
+  local_file: sources/book-of-thoth-weiser-1995-ocr-cleaned.txt
+  sha256: 3a292aea96f43bbb23ce02b4419b8f85803dabad49e2f5e153972f4a8e5d0d99
+  upstream_sha256: 921e353d12fe8073bff75a64cc82c01f72881f1ec3d55dd887b2122e2edf3a03
+  max_verification: claim_verified
+  provenance_warning: >-
+    Supplied via a directory explicitly labelled untrusted. The derivative is
+    conservatively made and internally consistent — four explicit OCR
+    corrections, ambiguous readings and table layout preserved, upstream MD5 and
+    SHA-1 verified against archive metadata — but its chain of custody was not
+    established by this project.
+  verification_notes: >-
+    OCR of an HTML transcription that was itself only partly proofread. Visible
+    damage throughout: "Kapli" for Kaph, "Tron" for Iron, "Anes" for Aries, and
+    the Hebrew Tzaddi rendered as a bare "x". Supports what Crowley argued,
+    never what he literally wrote.
+
+# ---------------------------------------------------------------------------
+# Verified column identities in 777, established 2026-07-27 by direct
+# inspection. See docs/superpowers/audits/2026-07-27-citation-audit.md.
+#
+#   I        The Key Scale
+#   II       Hebrew names of Numbers and Letters
+#   VI       The Heavens of Assiah          (the planetary spheres)
+#   XI       The Elements, with their Planetary Rulers
+#   XIII     The Paths of the Sepher Yetzirah
+#   XIV      General Attributions of the Tarot
+#   XXXVIII  Animals, Real and Imaginary
+#   XXXIX    The Plants
+#   XL       Precious Stones
+#   LXXXI    Metals  (Table III, keyed by planetary path number)
+# ---------------------------------------------------------------------------

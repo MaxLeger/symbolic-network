@@ -1,0 +1,247 @@
+# Pilot thread 1 of 3.
+# Tests: parallel attribution vs derivation, link typing, contrast, zone contents.
+#
+# Voice rule: the prose states, the grammar qualifies. No beat defends its
+# epistemics in words — a zone with no arrow in it already says nothing is
+# derived.
+
+id: thread.double-appearance-of-a-planet
+title: The Double Appearance of a Planet
+mechanism: >-
+  A planet stands in two distinct positions — as the sphere of a Sephirah and as
+  the planet of a Double letter — and different correspondences attach to each.
+requires: [thread.architecture]
+tier: 6
+touches:
+  - chesed-qabalah
+  - planet-jupiter
+  - letter-kaph
+  - path-21-kaph
+  - metal-tin
+  - geburah-qabalah
+  - planet-mars
+  - letter-peh
+  - path-27-peh
+  - metal-iron
+  - netzach-qabalah
+  - planet-venus
+  - letter-daleth
+transfer_registers: [decode, compose]
+
+evidence:
+  - id: ev.777.col_i.row4
+    source: src.crowley.777.revised.1955
+    locator: {scheme: liber_777_column, column: I, table: I, key_scale: 4}
+    verification: claim_verified
+    checked_by: claude
+    checked_on: 2026-07-27
+    note: Row 4 is Chesed, titled Mercy in col. III.
+
+  - id: ev.777.col_vi.row4
+    source: src.crowley.777.revised.1955
+    locator: {scheme: liber_777_column, column: VI, table: I, key_scale: 4}
+    verification: claim_verified
+    checked_by: claude
+    checked_on: 2026-07-27
+    note: Tzedeq, the Sphere of Jupiter.
+
+  - id: ev.777.col_xxxviii.row4
+    source: src.crowley.777.revised.1955
+    locator: {scheme: liber_777_column, column: XXXVIII, table: I, key_scale: 4}
+    verification: claim_verified
+    checked_by: claude
+    checked_on: 2026-07-27
+    note: Unicorn.
+
+  - id: ev.777.col_xxxix.row4
+    source: src.crowley.777.revised.1955
+    locator: {scheme: liber_777_column, column: XXXIX, table: I, key_scale: 4}
+    verification: claim_verified
+    checked_by: claude
+    checked_on: 2026-07-27
+    note: Olive, Shamrock.
+
+  - id: ev.thoth.letter_classes
+    source: src.crowley.book_of_thoth.weiser_1995_ocr
+    locator: {scheme: named_heading, heading: "The Tarot and the Hebrew Alphabet", page_marker: "p.22"}
+    verification: claim_verified
+    checked_by: claude
+    checked_on: 2026-07-27
+    note: >-
+      Three Mothers to the elements; seven Doubles — Beth, Gimel, Daleth, Kaph,
+      Peh, Resh, Tau — to the seven planets; the remaining twelve to the signs.
+      Source renders Kaph as "Kapli"; read through the OCR, not quoted.
+
+  - id: ev.777.col_lxxxi.row21
+    source: src.crowley.777.revised.1955
+    locator: {scheme: liber_777_column, column: LXXXI, table: III, key_scale: 21}
+    verification: claim_verified
+    checked_by: claude
+    checked_on: 2026-07-27
+    note: Tin. Col. LXXXI is keyed by planetary path number, not by Sephirah.
+
+  - id: ev.777.col_vi.row5
+    source: src.crowley.777.revised.1955
+    locator: {scheme: liber_777_column, column: VI, table: I, key_scale: 5}
+    verification: claim_verified
+    checked_by: claude
+    checked_on: 2026-07-27
+    note: Madim, the Sphere of Mars.
+
+  - id: ev.777.col_lxxxi.row27
+    source: src.crowley.777.revised.1955
+    locator: {scheme: liber_777_column, column: LXXXI, table: III, key_scale: 27}
+    verification: claim_verified
+    checked_by: claude
+    checked_on: 2026-07-27
+    note: Iron. Source renders it "Tron"; read through the OCR.
+
+  - id: ev.777.col_vi.row7
+    source: src.crowley.777.revised.1955
+    locator: {scheme: liber_777_column, column: VI, table: I, key_scale: 7}
+    verification: claim_verified
+    checked_by: claude
+    checked_on: 2026-07-27
+    note: Nogah, the Sphere of Venus.
+
+  - id: ev.777.col_lxxxi.row14
+    source: src.crowley.777.revised.1955
+    locator: {scheme: liber_777_column, column: LXXXI, table: III, key_scale: 14}
+    verification: claim_verified
+    checked_by: claude
+    checked_on: 2026-07-27
+    note: Copper. Withheld from the reader until beat 11 resolves.
+
+beats:
+  - id: beat.1
+    prose: Tin is attributed to Chesed.
+    epistemic_mode: table_attribution
+    view: tree
+    actions:
+      - {action: highlight, ids: [chesed-qabalah]}
+      - {action: badge, node: chesed-qabalah, glyph: "Sn"}
+
+  - id: beat.2
+    prose: Chesed stands at position 4, titled Mercy.
+    epistemic_mode: primary_source_statement
+    view: row
+    lanes: [4]
+    actions:
+      - {action: lane, key_scale_row: 4, label: "POSITION 4"}
+      - {action: highlight, ids: [chesed-qabalah]}
+    evidence: [ev.777.col_i.row4]
+
+  - id: beat.3
+    prose: Position 4 also holds the sphere of Jupiter, the unicorn, and the olive.
+    epistemic_mode: table_attribution
+    view: row
+    lanes: [4]
+    actions:
+      - {action: lane, key_scale_row: 4, label: "POSITION 4"}
+      - {action: badge, node: planet-jupiter, glyph: "♃"}
+      - {action: annotate, node: planet-jupiter, text: "col. VI"}
+    links:
+      - {from: chesed-qabalah, to: planet-jupiter, kind: shared_key_scale_placement, evidence: [ev.777.col_vi.row4]}
+    evidence: [ev.777.col_vi.row4, ev.777.col_xxxviii.row4, ev.777.col_xxxix.row4]
+
+  - id: beat.4
+    prose: Tin is assigned at position 21.
+    epistemic_mode: table_attribution
+    view: chain
+    lanes: [4, 21]
+    actions:
+      - {action: lane, key_scale_row: 4, label: "POSITION 4"}
+      - {action: lane, key_scale_row: 21, label: "POSITION 21"}
+      - {action: highlight, ids: [metal-tin]}
+    evidence: [ev.777.col_lxxxi.row21]
+
+  - id: beat.5
+    prose: >-
+      The twenty-two letters divide three ways. Three Mothers carry the elements,
+      seven Doubles carry the planets, and twelve Simples carry the signs.
+    epistemic_mode: inherited_tradition
+    view: tree
+    actions:
+      - {action: group, ids: [path-12-beth, path-13-gimel, path-14-daleth, path-21-kaph, path-27-peh, path-30-resh, path-32-tau], label: "THE SEVEN DOUBLES"}
+    evidence: [ev.thoth.letter_classes]
+
+  - id: beat.6
+    prose: Kaph is one of the seven Doubles, and it carries Jupiter.
+    epistemic_mode: inherited_tradition
+    view: tree
+    actions:
+      - {action: group, ids: [path-12-beth, path-13-gimel, path-14-daleth, path-21-kaph, path-27-peh, path-30-resh, path-32-tau], label: "THE SEVEN DOUBLES"}
+      - {action: isolate, ids: [path-21-kaph]}
+      - {action: badge, node: path-21-kaph, glyph: "♃"}
+    evidence: [ev.thoth.letter_classes]
+
+  - id: beat.7
+    prose: Kaph stands at position 21.
+    epistemic_mode: table_attribution
+    view: chain
+    lanes: [4, 21]
+    actions:
+      - {action: lane, key_scale_row: 4, label: "POSITION 4"}
+      - {action: lane, key_scale_row: 21, label: "POSITION 21"}
+      - {action: derive, from: planet-jupiter, to: letter-kaph, label: "has the double letter"}
+    links:
+      - {from: planet-jupiter, to: letter-kaph, kind: direct_derivation, evidence: [ev.thoth.letter_classes]}
+
+  - id: beat.8
+    prose: Position 21 is assigned tin.
+    epistemic_mode: table_attribution
+    view: chain
+    lanes: [4, 21]
+    actions:
+      - {action: derive, from: letter-kaph, to: metal-tin, label: "is assigned the metal"}
+    links:
+      - {from: letter-kaph, to: metal-tin, kind: direct_derivation, evidence: [ev.777.col_lxxxi.row21]}
+    evidence: [ev.777.col_lxxxi.row21]
+
+  - id: beat.9
+    prose: >-
+      Jupiter stands in both positions: at 4 as a sphere, at 21 as a letter. The
+      metal hangs off the letter.
+    epistemic_mode: editorial_explanation
+    view: chain
+    lanes: [4, 21]
+    actions:
+      - {action: highlight, ids: [planet-jupiter, letter-kaph]}
+      - {action: annotate, node: planet-jupiter, text: "as a sphere"}
+      - {action: annotate, node: letter-kaph, text: "as a letter"}
+
+  - id: beat.10
+    prose: >-
+      Geburah stands at position 5 with the sphere of Mars. Mars has the double
+      letter Peh at position 27, and position 27 is assigned iron.
+    epistemic_mode: table_attribution
+    view: chain
+    lanes: [4, 21, 5, 27]
+    actions:
+      - {action: lane, key_scale_row: 5, label: "POSITION 5"}
+      - {action: lane, key_scale_row: 27, label: "POSITION 27"}
+      - {action: derive, from: planet-mars, to: letter-peh, label: "has the double letter"}
+      - {action: derive, from: letter-peh, to: metal-iron, label: "is assigned the metal"}
+    links:
+      - {from: geburah-qabalah, to: planet-mars, kind: shared_key_scale_placement, evidence: [ev.777.col_vi.row5]}
+      - {from: planet-mars, to: letter-peh, kind: direct_derivation, evidence: [ev.thoth.letter_classes]}
+      - {from: letter-peh, to: metal-iron, kind: direct_derivation, evidence: [ev.777.col_lxxxi.row27]}
+    evidence: [ev.777.col_vi.row5, ev.777.col_lxxxi.row27]
+
+  - id: beat.11
+    prose: >-
+      Netzach stands at position 7 with the sphere of Venus, and Venus has the
+      double letter Daleth. Which position is assigned Venus's metal, and what
+      is it?
+    epistemic_mode: practical_exercise
+    view: chain
+    gated_behind: [tier.5]
+    lanes: [7, null]
+    actions:
+      - {action: lane, key_scale_row: 7, label: "POSITION 7"}
+      - {action: derive, from: planet-venus, to: letter-daleth, label: "has the double letter"}
+      - {action: forbid, a: unknown_row, b: unknown_metal, label: "?"}
+    answer:
+      row: 14
+      item: metal-copper
+      evidence: [ev.777.col_lxxxi.row14]

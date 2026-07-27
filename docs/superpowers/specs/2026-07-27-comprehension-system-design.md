@@ -93,6 +93,24 @@ beats: [ ... ]
 
 `prose` is capped at three sentences by validation. This is a hard limit, not a guideline: it is the learner requirement most easily eroded by an author with more to say.
 
+### Beat voice: state, do not argue
+
+**The prose states. The grammar qualifies.** A beat never defends its epistemics in words, because the visual grammar has already made them unfalsifiable — a zone with no arrow in it says nothing is derived, and saying so again in prose is both redundant and defensive.
+
+Forbidden in beat prose: *that is all the table asserts* · *this is not yet a derivation* · *it does not mean* · *nothing here implies*. These were all present in the first pilot draft and all were the author distrusting the picture.
+
+Write "Position 4 also holds the sphere of Jupiter." Do not write "Chesed and Jupiter share a row, but that is all it means."
+
+The same rule produced Layer Zero's positive definitions, and it is the same principle: define by what a thing is, and let the drawing carry the rest.
+
+### Where the grammar's protection ends
+
+The grammar prevents false **relationships**. It does nothing about false **contents**.
+
+An author can place an item in the wrong zone and every rule will pass — the arrows will be correctly anchored, correctly typed, correctly labelled, and the picture will be wrong. This happened during design: a draft diagram placed Water in position 4, where col. XI in fact attaches the elements to rows 11, 23, 31 and 32-bis, the Mother letter paths.
+
+Zone membership is therefore an **evidence-bearing claim** like any other, and every item drawn in a zone requires its own cited locator. The grammar is not a substitute for checking the table.
+
 ### 4.3 Link — the load-bearing type
 
 ```yaml
