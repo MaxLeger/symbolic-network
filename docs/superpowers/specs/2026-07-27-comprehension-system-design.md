@@ -216,11 +216,55 @@ Schemes are per-source and validated structurally. A free-form citation string i
 
 ### Missing sources
 
-*The Book of Thoth*, *Magick in Theory and Practice*, *The Vision and the Voice*, a *Sepher Yetzirah* translation, and Golden Dawn material are **not yet acquired**. Threads may not cite them.
+*Magick in Theory and Practice*, *The Vision and the Voice*, a *Sepher Yetzirah* translation, and Golden Dawn material are **not yet acquired**. Threads may not cite them.
 
-This constrains the Heh/Tzaddi pilot. Crowley's fullest statement of the swap is in *The Book of Thoth*, which we do not have. The thread therefore ships **without** the beats that would depend on it, and states the gap in its own text — "Crowley set this out at length in *The Book of Thoth*, which this guide has not yet consulted" — rather than shipping those beats in an `unreviewed` state.
+**Rule:** an unacquired source means an **absent beat**, never a hedged one. §16.7 fails release on any `unreviewed` shipping claim, so a gap is stated in the thread's own text rather than papered over. A visible hole is honest; a hedged claim invites the reader to trust it anyway.
 
-This is deliberate and resolves an otherwise contradictory rule: §16.7 fails release on any `unreviewed` shipping claim, so an unacquired source means an **absent beat**, never a hedged one. A visible gap is honest; a hedged claim invites the reader to trust it anyway.
+### Per-source verification ceiling
+
+Sources differ in how far they can be trusted, and the registry says so explicitly:
+
+```yaml
+max_verification: claim_verified   # this source can never reach quotation_verified
+```
+
+Validation refuses any evidence whose state exceeds its source's ceiling. This prevents the most likely future error: an author quoting confidently from a text whose wording is known to be damaged.
+
+### src.crowley.book_of_thoth — acquired 2026-07-27, with a ceiling
+
+```yaml
+- source_id: src.crowley.book_of_thoth.weiser_1995_ocr
+  work_id: work.crowley.book_of_thoth
+  author: Aleister Crowley
+  title: The Book of Thoth (Egyptian Tarot)
+  source_type: ocr_of_web_transcription_conservatively_cleaned
+  tradition: Thelemic
+  publisher: Samuel Weiser (1995 printing; first published 1944, edition of 200)
+  year: 1944
+  edition_id: weiser-1995-ocr-cleaned
+  isbn: 0-87728-268-4
+  canonical_locator_scheme: named_heading
+  local_file: sources/book-of-thoth-weiser-1995-ocr-cleaned.txt
+  sha256: 3a292aea96f43bbb23ce02b4419b8f85803dabad49e2f5e153972f4a8e5d0d99
+  upstream_sha256: 921e353d12fe8073bff75a64cc82c01f72881f1ec3d55dd887b2122e2edf3a03
+  max_verification: claim_verified
+  provenance_warning: >
+    Supplied via a directory explicitly labelled untrusted. The derivative is
+    internally consistent and conservatively made — four explicit OCR
+    corrections, ambiguous readings and table layout preserved, upstream MD5
+    and SHA-1 verified against archive metadata — but its chain of custody was
+    not established by this project.
+  verification_notes: >
+    OCR of an HTML transcription that was itself only partly proofread. Visible
+    damage throughout: "Ail these Wheels", "revolvmg", "Anes" for Aries, "eadi"
+    for each, and the Hebrew Tzaddi rendered as a bare "x". Substance is legible
+    and citable; wording is not. Hence the claim_verified ceiling — this source
+    can support what Crowley argued, never what he literally wrote.
+```
+
+**Consequence for the Heh/Tzaddi pilot: unblocked.** The Book of Thoth account is present and rich — Crowley's own narrative of asking "Have I got these attributions right?", the interpolated answer, the years of failure, and the eventual solution. It independently confirms the verse as **AL I:57**, a third witness alongside both editions of 777.
+
+It also supplies the material for the thread's hardest beat. Crowley writes that Tzaddi is The Emperor and "therefore the positions of XVII and IV must be counterchanged", then observes that the Star is referred to Aquarius and the Emperor to Aries, and that "Aries and Aquarius are on each side of Pisces." Whether the zodiacal signs travel with the cards or stay with the letters is **not settled by this passage**, and commentators disagree. The pilot must present the primary text and mark the question `disputed_interpretation` rather than resolve it. This is the beat that will prove whether the link taxonomy earns its cost.
 
 ---
 
