@@ -86,6 +86,53 @@ export class GraphManager {
     edge.notes = notes;
   }
 
+  // Every archetype a node belongs to, derived from the graph rather than
+  // stored on the node.
+  //
+  // The 32 anchors — the ten Sephiroth and the twenty-two Paths — declare an
+  // archetype in `archetype_id`. Everything else belongs to whichever anchors
+  // it can reach, found by breadth-first search and stopping at the first
+  // distance where any anchor is found.
+  //
+  // Deriving rather than storing is what makes multi-slot work. A single
+  // `archetype_id` field assumes one node sits in one slot, which holds for a
+  // metal and fails for a god: Jupiter stands at both Kether and Chesed, Zeus
+  // at both Kether and Yesod. The edges already record that, so the field was
+  // duplicating information the graph had and could not express the cases the
+  // graph handles perfectly well.
+  archetypesOf(id: string): string[] {
+    const start = this.getNode(id);
+    if (!start) return [];
+    if (start.archetype_id) return [start.archetype_id];
+
+    const isAnchor = (node: Node) =>
+      node.archetype_id !== undefined &&
+      (node.category === 'Sephirah' || node.category === 'Path');
+
+    let frontier = [id];
+    const visited = new Set([id]);
+
+    while (frontier.length > 0) {
+      const found = new Set<string>();
+      const next: string[] = [];
+
+      for (const current of frontier) {
+        for (const { node } of this.getNeighbors(current)) {
+          if (visited.has(node.id)) continue;
+          visited.add(node.id);
+          if (isAnchor(node)) found.add(node.archetype_id!);
+          else next.push(node.id);
+        }
+      }
+
+      // Stop at the first distance that reaches any anchor, so a node is not
+      // credited with every archetype in the graph.
+      if (found.size > 0) return [...found].sort();
+      frontier = next;
+    }
+    return [];
+  }
+
   // Records a further attestation of an edge that already exists.
   //
   // The same correspondence is often printed in more than one column — Kether

@@ -197,6 +197,48 @@ describe('addEdge / getNeighbors', () => {
     expect(() => gm.addCitation('jupiter-roman', 'metal-tin', 'RULES', 'x')).toThrow('to cite');
   });
 
+  it('archetypesOf returns every anchor a multi-slot node reaches', () => {
+    const gm = new GraphManager(filePath);
+    gm.load();
+    const anchorA = NodeSchema.parse({
+      id: 'a-seph', label: 'A', category: 'Sephirah', tradition: 'Qabalah', archetype_id: 'arch-a',
+    });
+    const anchorB = NodeSchema.parse({
+      id: 'b-seph', label: 'B', category: 'Sephirah', tradition: 'Qabalah', archetype_id: 'arch-b',
+    });
+    const god = NodeSchema.parse({ id: 'god', label: 'God', category: 'Deity', tradition: 'Roman' });
+    gm.addNode(anchorA);
+    gm.addNode(anchorB);
+    gm.addNode(god);
+    gm.addEdge(EdgeSchema.parse({ source: 'a-seph', target: 'god', relationship_type: 'CORRESPONDS_TO', weight: 1 }));
+    gm.addEdge(EdgeSchema.parse({ source: 'b-seph', target: 'god', relationship_type: 'CORRESPONDS_TO', weight: 1 }));
+
+    expect(gm.archetypesOf('god').sort()).toEqual(['arch-a', 'arch-b']);
+  });
+
+  it('archetypesOf reaches an anchor through an intermediary', () => {
+    const gm = new GraphManager(filePath);
+    gm.load();
+    gm.addNode(NodeSchema.parse({
+      id: 'seph', label: 'S', category: 'Sephirah', tradition: 'Qabalah', archetype_id: 'arch-s',
+    }));
+    gm.addNode(NodeSchema.parse({ id: 'planet', label: 'P', category: 'Planet', tradition: 'Hermetic' }));
+    gm.addNode(NodeSchema.parse({ id: 'metal', label: 'M', category: 'Metal', tradition: 'Hermetic' }));
+    gm.addEdge(EdgeSchema.parse({ source: 'seph', target: 'planet', relationship_type: 'CORRESPONDS_TO', weight: 1 }));
+    gm.addEdge(EdgeSchema.parse({ source: 'planet', target: 'metal', relationship_type: 'RULES', weight: 1 }));
+
+    expect(gm.archetypesOf('metal')).toEqual(['arch-s']);
+  });
+
+  it('archetypesOf returns an anchor its own archetype', () => {
+    const gm = new GraphManager(filePath);
+    gm.load();
+    gm.addNode(NodeSchema.parse({
+      id: 'seph', label: 'S', category: 'Sephirah', tradition: 'Qabalah', archetype_id: 'arch-s',
+    }));
+    expect(gm.archetypesOf('seph')).toEqual(['arch-s']);
+  });
+
   it('addEdge throws if source node does not exist', () => {
     const gm = new GraphManager(filePath);
     gm.load();
