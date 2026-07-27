@@ -371,6 +371,24 @@ This also removes a redundancy. An earlier draft rendered shared placement as a 
 
 **Consequence:** any line at all means derivation. The reader does not have to notice whether a small arrowhead is present; the presence of a connector is itself the signal.
 
+**Zones render green; arrows render gold.** The two primitives are distinguished by hue as well as form, so a glance separates containment from derivation before any label is read.
+
+### Arrows anchor to items, never to zones
+
+An arrow leaving a zone boundary asserts that *the position itself* produces the target. That claim is almost always false and is never what the sources say.
+
+In the Chesed chain the arrow starts at **Jupiter**, not at position 4. Chesed has no double letter; Jupiter does. Anchoring to the item makes the picture state which occupant of the position performs the derivation, and it is the difference between a true diagram and a plausible one.
+
+**Validation rule:** an arrow endpoint must resolve to an item, never to a zone or lane. A beat whose arrow anchors to a container fails.
+
+### Arrows carry the name of their relationship
+
+An unlabelled arrow says only "produces," which is too coarse. Each arrow is labelled at its midpoint with the specific relationship, in plain language, chosen case by case: *has the double letter*, *is assigned the metal*, *is the sphere of*.
+
+The label is authored per link rather than derived from `relationship_type`, because the graph's enum is a storage category and the label is an explanation. `RULES` is accurate and teaches nothing; "is assigned the metal" teaches. Where an edge carries `inverse_label`, an arrow drawn against the edge's stored direction uses it.
+
+This also keeps the epistemics honest at a finer grain than the link kind alone. Two `direct_derivation` arrows can assert quite different things — one a structural entailment, one a historical attribution — and the label is where that difference becomes visible.
+
 `forbid(a, b, label)` renders the crossed-out arrow explicitly — used to teach the absence of a link, and as the visual form of a falsification puzzle (§18.2).
 
 With containment as the grammar, a falsification puzzle becomes sharper: draw an **arrow between two symbols that merely share a zone**, and ask what is wrong with the picture. The reader is looking for a line that should not exist at all, rather than inspecting an arrowhead. A drawn line is a claim; the question is always whether the sources support making it.
