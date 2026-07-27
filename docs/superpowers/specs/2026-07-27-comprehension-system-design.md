@@ -371,7 +371,9 @@ This also removes a redundancy. An earlier draft rendered shared placement as a 
 
 **Consequence:** any line at all means derivation. The reader does not have to notice whether a small arrowhead is present; the presence of a connector is itself the signal.
 
-`forbid(a, b, label)` renders the crossed-out arrow explicitly — used to teach the absence of a link, and as the visual form of a falsification puzzle (§18.2). A puzzle can now be posed by drawing a chain with an arrowhead where a tie belongs and asking which stroke is wrong.
+`forbid(a, b, label)` renders the crossed-out arrow explicitly — used to teach the absence of a link, and as the visual form of a falsification puzzle (§18.2).
+
+With containment as the grammar, a falsification puzzle becomes sharper: draw an **arrow between two symbols that merely share a zone**, and ask what is wrong with the picture. The reader is looking for a line that should not exist at all, rather than inspecting an arrowhead. A drawn line is a claim; the question is always whether the sources support making it.
 
 ### Group boxes and lanes
 
