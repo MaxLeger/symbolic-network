@@ -1401,7 +1401,7 @@
       "weight": 0.8,
       "bidirectional": true,
       "tradition": "Hermetic",
-      "notes": "Crowley, 777, col. XI (The Elements, with their Planetary Rulers)"
+      "notes": "Crowley, 777, col. XI — \"the energy and mobility of Geburah naturally suggests Fire\". The printed edition reads \"Fire and Air\" here; the Celephais editor marks the passage corrupt and restores it conjecturally."
     },
     {
       "source": "binah-qabalah",
@@ -1410,7 +1410,7 @@
       "weight": 0.8,
       "bidirectional": true,
       "tradition": "Hermetic",
-      "notes": "Crowley, 777, col. XI (The Elements, with their Planetary Rulers)"
+      "notes": "Crowley, 777, col. XI (The Elements, with their Planetary Rulers) — \"Binah of Water, because of its receptive passivity, and its symbolism as the Great Sea\". Stated plainly."
     },
     {
       "source": "tiphareth-qabalah",
@@ -1419,7 +1419,7 @@
       "weight": 0.8,
       "bidirectional": true,
       "tradition": "Hermetic",
-      "notes": "Crowley, 777, col. XI (The Elements, with their Planetary Rulers)"
+      "notes": "Crowley, 777, col. XI — Tiphareth is Microprosopus, who is Vau in Tetragrammaton, and Vau is the letter of Air. Rests on the same conjecturally restored passage as the Geburah attribution."
     },
     {
       "source": "path-11-aleph",
@@ -2274,6 +2274,60 @@
       "bidirectional": true,
       "tradition": "Thelemic",
       "notes": "Liber AL vel Legis I:57 \"but Tzaddi is not the Star\"; Crowley's New Comment thereon reassigns the Emperor to Tzaddi, against 777 col. XIV. Spelt out in full in The Book of Thoth"
+    },
+    {
+      "source": "kether-qabalah",
+      "target": "element-air",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. XI (The Elements, with their Planetary Rulers) — the root of Air, the balance of Fire and Water"
+    },
+    {
+      "source": "chokmah-qabalah",
+      "target": "element-fire",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. XI (The Elements, with their Planetary Rulers) — the root of Fire, from its creative nature"
+    },
+    {
+      "source": "chesed-qabalah",
+      "target": "element-water",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. XI (The Elements, with their Planetary Rulers) — recipient of the male influence of the Supernals"
+    },
+    {
+      "source": "netzach-qabalah",
+      "target": "element-fire",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. XI (The Elements, with their Planetary Rulers) — the devouring quality of love"
+    },
+    {
+      "source": "hod-qabalah",
+      "target": "element-water",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. XI (The Elements, with their Planetary Rulers) — the reflecting quality of thought"
+    },
+    {
+      "source": "yesod-qabalah",
+      "target": "element-air",
+      "relationship_type": "CORRESPONDS_TO",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "Qabalah",
+      "notes": "Crowley, 777, col. XI (The Elements, with their Planetary Rulers) — per Liber 418, Athyr XI"
     }
   ]
 }
