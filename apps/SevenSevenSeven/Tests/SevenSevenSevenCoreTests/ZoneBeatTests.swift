@@ -15,6 +15,19 @@ private func store() throws -> GraphStore { try GraphStore(url: realGraphURL()) 
     #expect(beat.issues.isEmpty)
 }
 
+@Test func adjacentPositionsAreNotInsideTheZone() throws {
+    // Paths 16, 19, 20 and 21 terminate at Chesed but are not at position 4 —
+    // they are positions 16, 19, 20 and 21. A zone holds what is assigned to
+    // this row, and a path is its own row.
+    let beat = try store().zoneBeat(for: "chesed-qabalah")
+    let inZone = beat.items(in: "zone")
+
+    for item in inZone where item.id != "chesed-qabalah" {
+        #expect(!item.id.hasPrefix("path-"), "\(item.id) is an adjacent position, not a member")
+    }
+    #expect(!inZone.contains { $0.id.hasSuffix("-qabalah") && $0.id != "chesed-qabalah" })
+}
+
 @Test func aZoneCarriesNoArrowsBetweenItsOwnMembers() throws {
     // Everything in one position is assigned together. Nothing there produces
     // anything else there, so no arrow may join two members of the zone.
