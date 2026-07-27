@@ -8,6 +8,7 @@ public struct RootView: View {
     @State private var monitor: GraphFileMonitor?
     @State private var searchText = ""
     @State private var pinnedID: String?
+    @State private var showingLayerZero = false
     /// The last node that actually has a place on the Tree. Travelling to a
     /// letter or trump must not blank the diagram — 62 of 94 nodes are off-Tree,
     /// so losing the marker there would be the common case, not the edge case.
@@ -17,7 +18,9 @@ public struct RootView: View {
 
     public var body: some View {
         Group {
-            if let store {
+            if showingLayerZero {
+                LayerZeroView { showingLayerZero = false }
+            } else if let store {
                 loaded(store)
             } else {
                 MissingGraphView(error: startupError) { url in
@@ -93,6 +96,11 @@ public struct RootView: View {
                 Button { history.goForward() } label: { Image(systemName: "chevron.right") }
                     .disabled(!history.canGoForward)
                     .keyboardShortcut("]", modifiers: .command)
+            }
+            ToolbarItem(placement: .primaryAction) {
+                // A permanent mode, reachable at any time — not onboarding.
+                Button("Layer Zero") { showingLayerZero = true }
+                    .font(.system(size: 11))
             }
             ToolbarItem(placement: .primaryAction) {
                 SearchField(store: store, text: $searchText) { history.visit($0) }

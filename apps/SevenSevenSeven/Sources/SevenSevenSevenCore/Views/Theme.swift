@@ -8,4 +8,9 @@ public enum Theme {
     public static let accent = Color(red: 0.910, green: 0.725, blue: 0.333)    // #e8b955
     public static let text = Color(red: 0.941, green: 0.902, blue: 0.824)      // #f0e6d2
     public static let muted = Color(red: 0.420, green: 0.388, blue: 0.341)     // #6b6357
+
+    // The two primitives of the visual grammar are distinguished by hue as well
+    // as by form: zones are green and contain, arrows are gold and derive.
+    public static let zone = Color(red: 0.478, green: 0.604, blue: 0.427)      // #7a9a6b
+    public static let zoneFill = Color(red: 0.086, green: 0.125, blue: 0.059)  // #16200f
 }
