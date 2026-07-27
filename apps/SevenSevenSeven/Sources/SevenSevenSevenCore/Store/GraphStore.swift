@@ -55,7 +55,14 @@ public final class GraphStore {
         (edgesByNodeID[id] ?? []).compactMap { edge in
             let isOutbound = edge.source == id
             let otherID = isOutbound ? edge.target : edge.source
-            guard let other = nodesByID[otherID] else { return nil }
+            guard let other = nodesByID[otherID] else {
+                // The TypeScript side guarantees no dangling edges, so this is
+                // defence in depth — but it should say so rather than vanish.
+                FileHandle.standardError.write(
+                    Data("777: edge \(edge.source) -> \(edge.target) references missing node \(otherID)\n".utf8)
+                )
+                return nil
+            }
             return Neighbor(node: other, edge: edge, isOutbound: isOutbound)
         }
     }

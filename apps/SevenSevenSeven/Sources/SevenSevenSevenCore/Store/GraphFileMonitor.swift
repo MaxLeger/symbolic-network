@@ -15,6 +15,7 @@ public final class GraphFileMonitor: @unchecked Sendable {
     private var source: DispatchSourceFileSystemObject?
     private var pending: DispatchWorkItem?
     private var stopped = false
+    private var missingRetries = 0
 
     public init(url: URL, debounce: DispatchTimeInterval = .milliseconds(200), onChange: @escaping () -> Void) {
         self.url = url
@@ -22,8 +23,21 @@ public final class GraphFileMonitor: @unchecked Sendable {
         self.onChange = onChange
     }
 
+    deinit {
+        // Without this the DispatchSource is never cancelled, so its cancel
+        // handler never runs and the O_EVTONLY descriptor and its kevent
+        // registration outlive the monitor — one leak per window opened.
+        source?.cancel()
+        pending?.cancel()
+    }
+
     public func start() {
-        queue.async { [weak self] in self?.arm() }
+        queue.async { [weak self] in
+            guard let self else { return }
+            self.stopped = false
+            self.missingRetries = 0
+            self.arm()
+        }
     }
 
     public func stop() {
@@ -43,10 +57,15 @@ public final class GraphFileMonitor: @unchecked Sendable {
 
         let descriptor = open(url.path, O_EVTONLY)
         guard descriptor >= 0 else {
-            // File is momentarily absent mid-replace. Retry shortly.
+            // File is momentarily absent mid-replace. Retry a bounded number of
+            // times — a permanently deleted file or an unmounted volume must not
+            // leave the queue spinning every 100 ms for the life of the process.
+            guard missingRetries < 50 else { return }
+            missingRetries += 1
             queue.asyncAfter(deadline: .now() + .milliseconds(100)) { [weak self] in self?.arm() }
             return
         }
+        missingRetries = 0
 
         let newSource = DispatchSource.makeFileSystemObjectSource(
             fileDescriptor: descriptor,

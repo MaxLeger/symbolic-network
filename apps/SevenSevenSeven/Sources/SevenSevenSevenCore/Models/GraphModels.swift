@@ -68,6 +68,21 @@ public struct Edge: Codable, Hashable, Sendable {
         case relationshipType = "relationship_type"
         case inverseLabel = "inverse_label"
     }
+
+    public init(from decoder: Decoder) throws {
+        let container = try decoder.container(keyedBy: CodingKeys.self)
+        source = try container.decode(String.self, forKey: .source)
+        target = try container.decode(String.self, forKey: .target)
+        relationshipType = try container.decode(Relationship.self, forKey: .relationshipType)
+        weight = try container.decode(Double.self, forKey: .weight)
+        inverseLabel = try container.decodeIfPresent(String.self, forKey: .inverseLabel)
+        tradition = try container.decodeIfPresent(Tradition.self, forKey: .tradition)
+        notes = try container.decodeIfPresent(String.self, forKey: .notes)
+        // Zod declares this `.default(false)`, so a hand-edited file may omit it.
+        // Failing the whole decode over a missing optional flag would blank the
+        // app for a file the TypeScript side considers valid.
+        bidirectional = try container.decodeIfPresent(Bool.self, forKey: .bidirectional) ?? false
+    }
 }
 
 public struct Graph: Codable, Sendable {

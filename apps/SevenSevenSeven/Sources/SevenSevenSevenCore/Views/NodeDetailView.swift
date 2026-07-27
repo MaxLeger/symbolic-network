@@ -167,11 +167,19 @@ public struct NodeDetailView: View {
                     }
                 }
                 Spacer()
+                // The relation is always shown, using inverse_label when the edge
+                // points inward — without it every row reads the same and there is
+                // no way to tell PATH_OF from RULES, or inbound from outbound.
                 VStack(alignment: .trailing, spacing: 2) {
                     Text(String(format: "%.1f", neighbor.edge.weight))
                         .font(.system(size: 10)).foregroundStyle(Theme.muted)
-                    Text(neighbor.edge.tradition?.rawValue ?? label)
-                        .font(.system(size: 10)).foregroundStyle(Theme.muted)
+                    Text(label)
+                        .font(.system(size: 9))
+                        .foregroundStyle(neighbor.isOutbound ? Theme.muted : Theme.muted.opacity(0.75))
+                    if let tradition = neighbor.edge.tradition {
+                        Text(tradition.rawValue)
+                            .font(.system(size: 10)).foregroundStyle(Theme.muted)
+                    }
                 }
             }
             .padding(.horizontal, 11)

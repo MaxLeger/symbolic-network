@@ -43,28 +43,42 @@ public enum TreeGeometry {
 public struct TreeView: View {
     let store: GraphStore
     let selectedID: String?
+    /// True when the current node is off-Tree, so the retained selection is
+    /// shown faintly rather than as the live one.
+    let selectionIsStale: Bool
     /// Nodes on the current route, drawn lit so a computed path is visible.
     let routeIDs: Set<String>
     let onSelect: (String) -> Void
 
     @State private var hoveredID: String?
     @State private var zoom: CGFloat = 1
+    @State private var baseZoom: CGFloat = 1
     @State private var pan: CGSize = .zero
+    @State private var basePan: CGSize = .zero
 
     public init(
         store: GraphStore,
         selectedID: String?,
+        selectionIsStale: Bool = false,
         routeIDs: Set<String> = [],
         onSelect: @escaping (String) -> Void
     ) {
         self.store = store
         self.selectedID = selectedID
+        self.selectionIsStale = selectionIsStale
         self.routeIDs = routeIDs
         self.onSelect = onSelect
     }
 
     private var segments: [PathSegment] { TreeGeometry.pathSegments(in: store) }
     private var sephiroth: [Node] { store.allNodes.filter { $0.category == .sephirah } }
+
+    private func strokeColor(selected: Bool, hovered: Bool, onRoute: Bool) -> Color {
+        if hovered { return Theme.accent }
+        if selected { return selectionIsStale ? Theme.accent.opacity(0.45) : Theme.accent }
+        if onRoute { return Theme.accent.opacity(0.8) }
+        return Theme.path
+    }
 
     public var body: some View {
         GeometryReader { proxy in
@@ -75,19 +89,30 @@ public struct TreeView: View {
                 ForEach(segments) { segment in
                     let a = TreeGeometry.scale(segment.from, in: size, inset: inset)
                     let b = TreeGeometry.scale(segment.to, in: size, inset: inset)
-                    let isActive = selectedID == segment.pathID || hoveredID == segment.pathID
+                    let selected = selectedID == segment.pathID
+                    let hovered = hoveredID == segment.pathID
                     let onRoute = routeIDs.contains(segment.pathID)
-
-                    Path { path in
+                    let line = Path { path in
                         path.move(to: a)
                         path.addLine(to: b)
                     }
-                    .stroke(isActive || onRoute ? Theme.accent : Theme.path,
-                            lineWidth: isActive ? 3.5 : (onRoute ? 2.5 : 1.5))
+
+                    line.stroke(
+                        strokeColor(selected: selected, hovered: hovered, onRoute: onRoute),
+                        lineWidth: (selected && !selectionIsStale) || hovered ? 3.5 : (onRoute ? 2.5 : 1.5)
+                    )
+
+                    // A wide invisible stroke over the line so the whole path is
+                    // clickable, not just the glyph badge at its midpoint.
+                    line.stroke(Color.clear, lineWidth: 16)
+                        .contentShape(line.strokedPath(StrokeStyle(lineWidth: 16)))
+                        .onHover { hoveredID = $0 ? segment.pathID : nil }
+                        .onTapGesture { onSelect(segment.pathID) }
+                        .help(store.node(id: segment.pathID)?.label ?? "")
 
                     Text(segment.glyph)
                         .font(.system(size: 15))
-                        .foregroundStyle(isActive || onRoute ? Theme.accent : Theme.path)
+                        .foregroundStyle(strokeColor(selected: selected, hovered: hovered, onRoute: onRoute))
                         .frame(width: 24, height: 24)
                         .background(Circle().fill(Theme.ground))
                         .position(x: (a.x + b.x) / 2, y: (a.y + b.y) / 2)
@@ -99,15 +124,18 @@ public struct TreeView: View {
                 ForEach(sephiroth) { node in
                     if let normalised = TreeLayout.position(for: node.id) {
                         let point = TreeGeometry.scale(normalised, in: size, inset: inset)
-                        let isActive = selectedID == node.id || hoveredID == node.id
+                        let selected = selectedID == node.id
+                        let hovered = hoveredID == node.id
                         let onRoute = routeIDs.contains(node.id)
 
                         ZStack {
                             Circle()
                                 .fill(Theme.surface)
                                 .overlay(
-                                    Circle().stroke(isActive || onRoute ? Theme.accent : Theme.path,
-                                                    lineWidth: isActive ? 2.5 : (onRoute ? 2 : 1.5))
+                                    Circle().stroke(
+                                        strokeColor(selected: selected, hovered: hovered, onRoute: onRoute),
+                                        lineWidth: (selected && !selectionIsStale) || hovered ? 2.5 : (onRoute ? 2 : 1.5)
+                                    )
                                 )
                             Text(node.label)
                                 .font(.system(size: 11))
@@ -119,7 +147,7 @@ public struct TreeView: View {
                         .position(point)
                         .onHover { hoveredID = $0 ? node.id : nil }
                         .onTapGesture { onSelect(node.id) }
-                        .help(node.description ?? node.label)
+                        .help(node.label)
                     }
                 }
             }
@@ -128,12 +156,25 @@ public struct TreeView: View {
             .contentShape(Rectangle())
             .gesture(
                 SimultaneousGesture(
-                    MagnificationGesture().onChanged { zoom = max(0.5, min(3, $0)) },
-                    DragGesture().onChanged { pan = $0.translation }
+                    // Both gestures report values relative to their own start, so
+                    // each needs a stored base or every new gesture snaps back.
+                    MagnificationGesture()
+                        .onChanged { zoom = max(0.5, min(3, baseZoom * $0)) }
+                        .onEnded { _ in baseZoom = zoom },
+                    DragGesture()
+                        .onChanged {
+                            pan = CGSize(
+                                width: basePan.width + $0.translation.width,
+                                height: basePan.height + $0.translation.height
+                            )
+                        }
+                        .onEnded { _ in basePan = pan }
                 )
             )
             .onTapGesture(count: 2) {
-                withAnimation(.easeOut(duration: 0.2)) { zoom = 1; pan = .zero }
+                withAnimation(.easeOut(duration: 0.2)) {
+                    zoom = 1; baseZoom = 1; pan = .zero; basePan = .zero
+                }
             }
         }
         .background(Theme.ground)

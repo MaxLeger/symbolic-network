@@ -47,6 +47,23 @@ import Foundation
     #expect(pathOf.notes?.isEmpty == false)
 }
 
+@Test func treatsAMissingBidirectionalFlagAsFalse() throws {
+    // Zod declares bidirectional as .default(false), so a file the TypeScript
+    // side accepts may omit it. Decoding must not fail over that.
+    let json = """
+    {"nodes":[],"edges":[{"source":"a","target":"b","relationship_type":"RULES","weight":1.0}]}
+    """
+    let graph = try JSONDecoder().decode(Graph.self, from: Data(json.utf8))
+    #expect(graph.edges.first?.bidirectional == false)
+}
+
+@Test func stillRejectsAnEdgeMissingARequiredField() throws {
+    let json = #"{"nodes":[],"edges":[{"source":"a","target":"b","weight":1.0}]}"#
+    #expect(throws: DecodingError.self) {
+        try JSONDecoder().decode(Graph.self, from: Data(json.utf8))
+    }
+}
+
 @Test func decodesTheMetadataShapesUsedByTheGraph() throws {
     let json = """
     {"number": 15, "attribution": "Aries", "connects": ["chokmah-qabalah", "tiphareth-qabalah"]}

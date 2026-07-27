@@ -8,6 +8,10 @@ public struct RootView: View {
     @State private var monitor: GraphFileMonitor?
     @State private var searchText = ""
     @State private var pinnedID: String?
+    /// The last node that actually has a place on the Tree. Travelling to a
+    /// letter or trump must not blank the diagram — 62 of 94 nodes are off-Tree,
+    /// so losing the marker there would be the common case, not the edge case.
+    @State private var treeSelectionID: String?
 
     public init() {}
 
@@ -17,19 +21,23 @@ public struct RootView: View {
                 loaded(store)
             } else {
                 MissingGraphView(error: startupError) { url in
-                    GraphLocator.remember(url)
-                    load(from: url)
+                    load(from: url, remembering: true)
                 }
             }
         }
         .background(Theme.ground)
         .onAppear {
             if let url = GraphLocator.locate() {
-                load(from: url)
+                load(from: url, remembering: false)
             } else {
                 startupError = "Could not find data/graph.json above this app."
             }
         }
+    }
+
+    private func isOnTree(_ id: String?) -> Bool {
+        guard let id, let node = store?.node(id: id) else { return false }
+        return node.category == .sephirah || node.category == .path
     }
 
     private var routeIDs: Set<String> {
@@ -43,7 +51,8 @@ public struct RootView: View {
         NavigationSplitView {
             TreeView(
                 store: store,
-                selectedID: history.current,
+                selectedID: treeSelectionID,
+                selectionIsStale: !isOnTree(history.current),
                 routeIDs: routeIDs,
                 onSelect: { history.visit($0) }
             )
@@ -69,6 +78,10 @@ public struct RootView: View {
                 .frame(maxWidth: .infinity, maxHeight: .infinity)
                 .background(Theme.ground)
             }
+        }
+        // Catches visit, back, and forward uniformly rather than only taps.
+        .onChange(of: history.current) { _, new in
+            if isOnTree(new) { treeSelectionID = new }
         }
         .toolbar {
             ToolbarItem(placement: .navigation) {
@@ -98,13 +111,19 @@ public struct RootView: View {
         }
     }
 
-    private func load(from url: URL) {
+    /// `remembering` is applied only after the file decodes, so picking a
+    /// malformed file once does not persist a bad path ahead of the working
+    /// upward walk on every later launch.
+    private func load(from url: URL, remembering: Bool) {
         do {
             let loaded = try GraphStore(url: url)
+            monitor?.stop()
             store = loaded
             startupError = nil
-            let watcher = GraphFileMonitor(url: url) {
-                DispatchQueue.main.async { loaded.reload() }
+            if remembering { GraphLocator.remember(url) }
+
+            let watcher = GraphFileMonitor(url: url) { [weak loaded] in
+                DispatchQueue.main.async { loaded?.reload() }
             }
             watcher.start()
             monitor = watcher
