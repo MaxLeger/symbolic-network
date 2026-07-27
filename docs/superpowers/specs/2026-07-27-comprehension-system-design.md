@@ -457,7 +457,7 @@ Automation cannot judge these:
 | Ledger as the primary surface | The brief's named failure mode — "a database browser with more text." Honest, unteaching, and contradicts "attached to something visible and spatial." |
 | Essay-shaped guidebook | Killed by the density answer. My own original handoff brief assumed this and was wrong. |
 | Node entries as the content unit | Cannot teach a mechanism spanning nodes, which is the stated primary comprehension route. |
-| Flashcards, spaced repetition, streaks | Rejected by the learner model. Revisiting is contextual. |
+| Flashcards, spaced repetition, streaks, XP, daily goals, completion percentages | Extrinsic reward replaces the goal — it makes people good at the app rather than at the system. Revisiting is contextual. Intrinsic progression is adopted instead; see §18. |
 | Prediction as an engagement hook | Prediction is a late instrument. Early prediction is a coin flip and teaches nothing. |
 | Single pilot (Chesed/tin only) | Max's catch: overfits the content system to one shape of correspondence. |
 | Promoting all structural concepts to graph nodes | Puts a reading of the arrangement into a table of attributions. Revisit only on the stated evidence. |
@@ -465,7 +465,63 @@ Automation cannot judge these:
 
 ---
 
-## 18. v1 scope
+## 18. Progression model
+
+Intrinsic only. No points, no streaks, no timers, no daily goals, no completion percentages. The reward for understanding something is that you can now see something you could not see before, and the app makes that visible.
+
+### 18.1 Tiers are derived, not authored
+
+The order comes from the Key Scale and the §7 dependency map. It is not a curriculum somebody designed; it is the structure of the material made legible.
+
+| Tier | Gained | Unlocks |
+|---|---|---|
+| 0 | The 32 positions exist; the Tree's shape | everything |
+| 1 | The ten Sephiroth as **functions** — what each does | reading any Sephirah column |
+| 2 | The Lightning Flash — why that order | emanation arguments |
+| 3 | Pillars and equilibrium — why those columns | contrast pairs |
+| 4 | Paths as connections; 10 + 22 = 32 | the path system |
+| 5 | **Mother / Double / Simple** | the generative turn |
+| 6 | Elements, planets, zodiac attaching *via letter class* | Chesed/tin becomes forced |
+| 7 | Tarot placement | the Heh/Tzaddi dispute |
+| 8 | Correspondence as method — reading a column downward | generative use |
+| 9 | Contested attributions; limits of symbolic equivalence | judgement |
+
+**Tier 5 is the hinge.** 3 Mothers + 7 Doubles + 12 Simples = 22. Once that lands, whole classes of attribution become derivable rather than memorisable, and the system stops being lookup. Tin attaches at row 21 because Kaph is a *double*, doubles carry planets, and metals follow planets. Below tier 5 that link is arbitrary; at tier 5 it is forced.
+
+### 18.2 Two mastery instruments, inverse to each other
+
+**Falsification (primary).** The app presents several derivations, one of which manufactures causation from what the sources give only as parallel attribution. The reader identifies it. This tests the project's own hardest constraint, from the destructive side.
+
+**Prediction (constructive counterpart).** "Netzach is Venus; Venus's letter is a double; so where does Netzach's metal attach?" The reader reasons forward from the machinery.
+
+The two are deliberately paired: one constructs a link, the other destroys an invalid one, and both exercise the same competence. Neither is scored.
+
+**Gating.** Prediction stays locked until the prerequisite threads are complete — per the learner model, an early prediction is a coin flip and teaches nothing. Falsification unlocks at tier 5, when the reader first has enough structure to tell a derivation from a coincidence of placement.
+
+### 18.3 Where false chains come from
+
+Two sources, and the second matters for project risk:
+
+1. **Authored distractors** — hand-written, plausible, wrong.
+2. **Generated from the graph.** The corpus already types every link. A false chain is produced mechanically by taking a `shared_key_scale_placement` link and presenting it as `direct_derivation`. This needs no authoring and scales indefinitely.
+
+The second discharges the largest risk in this design — the authoring cost of Model C — for the mastery layer at least.
+
+**Framing discipline.** A false chain is always presented as a *candidate for judgement*, never asserted. On reveal, the app shows the true typing with its sources. The app must never state a false chain in its own voice outside a puzzle frame.
+
+**The canonical first puzzle** is the real error: "Chesed, Jupiter and tin all share row 4." It was written into this project's own data on 2026-07-26, shipped, described to the user as sourced, and caught only when the editions were finally opened. It is the best available demonstration that the skill is worth having.
+
+### 18.4 Progress display
+
+The persistent map is the progress display. Positions worked light up; tiers reached change what the map annotates. There is no separate progress UI, no number anywhere, and the Tree filling in is the whole of it.
+
+### 18.5 Failure
+
+A missed prediction or falsification routes to the beat explaining the mechanism that was missing. Nothing is lost, nothing is scored, nothing is retried under pressure. Failure is a routing signal.
+
+---
+
+## 19. v1 scope
 
 - `guide/` corpus: sources registry, thread and concept schemas, validation.
 - `thread.architecture` — the spine, ~25 beats, matching the learner-model sequence.
@@ -476,8 +532,9 @@ Automation cannot judge these:
 - Search extended to guide content.
 - Transfer prompts in four registers.
 - Prediction beats, gated behind prerequisites.
+- Progression model: derived tiers, Tree-as-progress-display, falsification puzzles generated from typed links, prediction as their constructive counterpart.
 
-## 19. Deferred
+## 20. Deferred
 
 - Threads beyond the spine and the three pilots.
 - Sources not yet acquired, and every claim depending on them.
