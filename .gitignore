@@ -3,3 +3,6 @@ dist/
 .env
 *.log
 .DS_Store
+
+apps/SevenSevenSeven/.build/
+apps/SevenSevenSeven/SevenSevenSeven.app/
