@@ -30,6 +30,18 @@ const rowOf = (id?: string): number | null => {
 };
 
 /**
+ * Every column an edge is attested in.
+ *
+ * An edge can carry more than one citation -- `addCitation` joins them with "; also ...".
+ * Matching only the FIRST `col. N` silently drops the rest, which made col. XVII look like it
+ * was missing row 1 when the entry was there all along, sharing an edge with col. XVI because
+ * the Queen and Emperor scales give Kether the same colour.
+ */
+const columnsOf = (notes?: string): string[] => [
+  ...new Set([...(notes ?? '').matchAll(/col\.\s*([IVXLC]+)/g)].map((m) => m[1])),
+];
+
+/**
  * The corpus as a sparse matrix: column -> row -> value labels.
  *
  * `valueCategory` says what the column is ABOUT (col. LXXXI is about Metals), because
@@ -40,8 +52,7 @@ const rowOf = (id?: string): number | null => {
 function readCorpus(column: string, valueCategory: string): Record<number, string[]> {
   const cell: Record<number, string[]> = {};
   for (const e of graph.edges) {
-    const m = /col\.\s*([IVXLC]+)/.exec(e.notes ?? '');
-    if (!m || m[1] !== column) continue;
+    if (!columnsOf(e.notes).includes(column)) continue;
     const s = byId[e.source];
     const t = byId[e.target];
 
@@ -59,10 +70,7 @@ function readCorpus(column: string, valueCategory: string): Record<number, strin
 /** Every column seeded in the corpus, regardless of whether a rule targets it. */
 function seededColumnNames(): string[] {
   const cols = new Set<string>();
-  for (const e of graph.edges) {
-    const m = /col\.\s*([IVXLC]+)/.exec(e.notes ?? '');
-    if (m) cols.add(m[1]);
-  }
+  for (const e of graph.edges) for (const c of columnsOf(e.notes)) cols.add(c);
   return [...cols];
 }
 
