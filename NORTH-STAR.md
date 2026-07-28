@@ -109,7 +109,9 @@ Rows 1–10 are seeded for the newer columns; **rows 11–32 are not.**
 
 **App** — `apps/SevenSevenSeven/`, a SwiftUI macOS reader. `./make-app.sh release && open SevenSevenSeven.app`. Tree, node detail with citations, search, travel history, BFS routing, live reload, Layer Zero, and semantic zoom (double-tap a position to open its zone).
 
-**Discipline** — `npx tsx scripts/validate-guide.ts`, `npx vitest run` (57), `swift test` (54).
+**Discipline** — `npx tsx scripts/validate-guide.ts`, `npx vitest run` (68), `swift test` (54).
+
+**Mechanisms** — `docs/MECHANISMS.md` holds the generating basis (five mechanisms that regenerate 3 of 14 seeded columns) and the unresolved gap list. Method: build the *smallest* set of mechanisms that explains the canon, and name everything else as a gap rather than reaching for an analogy. A mechanism enters the basis only by regenerating corpus it was not given.
 
 ---
 
@@ -119,7 +121,9 @@ Rows 1–10 are seeded for the newer columns; **rows 11–32 are not.**
 
 **Everything is one hop from the Tree.** 32 positions at depth 0, 130 nodes at depth 1, and exactly 7 at depth 2 — the metals, and nothing else. 777 is overwhelmingly flat.
 
-**The metals are the one exception, and they are the best teaching case.** Tin is at col. LXXXI row 21 — the Kaph path — not row 4. Chesed and tin never share a row. Jupiter appears twice, as the sphere of a Sephirah and as the planet of a Double letter, and the metal hangs off the second appearance. "They all share slot 4" is false and was in this project's own data.
+**The metals are the one exception, and they are the best teaching case.** Tin is at col. LXXXI row 21 — the Kaph path — not row 4. Chesed and tin never share a row. Jupiter appears twice, as the sphere of a Sephirah and as the planet of a Double letter, and the metal hangs off the second appearance. "They all share slot 4" is false.
+
+It was also false *in this project's own data*, for all seven metals, until 2026-07-28 — and it survived the session that first identified it, because that session recorded the lesson in the past tense and never re-stamped the graph. Corrected now, with `tests/corpus.test.ts` asserting the column against both editions so it cannot regress. **A defect written down as understood is not a defect fixed.** Check the data, not the prose about the data.
 
 **Two visual primitives, and only two.** A green **zone** contains; a gold **arrow** derives. A shared position renders as no mark at all, because there is no relationship *between* co-located symbols — only a common container. Arrows anchor to items, never to zone boundaries, and each carries its relationship in plain language. Twice in one session this grammar caught adjacency being confused with co-location.
 

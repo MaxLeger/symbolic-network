@@ -182,7 +182,7 @@
       "category": "Metal",
       "tradition": "Hermetic",
       "description": "The metal of Saturn — heaviness, age, transmutation's starting point",
-      "archetype_id": "archetype-3-binah"
+      "archetype_id": "archetype-32-tau"
     },
     {
       "id": "metal-tin",
@@ -190,7 +190,7 @@
       "category": "Metal",
       "tradition": "Hermetic",
       "description": "The metal of Jupiter — expansion, generosity",
-      "archetype_id": "archetype-4-chesed"
+      "archetype_id": "archetype-21-kaph"
     },
     {
       "id": "metal-iron",
@@ -198,7 +198,7 @@
       "category": "Metal",
       "tradition": "Hermetic",
       "description": "The metal of Mars — force, weapons, the will to destroy and create",
-      "archetype_id": "archetype-5-geburah"
+      "archetype_id": "archetype-27-peh"
     },
     {
       "id": "metal-gold",
@@ -206,7 +206,7 @@
       "category": "Metal",
       "tradition": "Hermetic",
       "description": "The metal of the Sun — perfection, incorruptibility, the goal of alchemy",
-      "archetype_id": "archetype-6-tiphareth"
+      "archetype_id": "archetype-30-resh"
     },
     {
       "id": "metal-copper",
@@ -214,7 +214,7 @@
       "category": "Metal",
       "tradition": "Hermetic",
       "description": "The metal of Venus — beauty, love, the arts",
-      "archetype_id": "archetype-7-netzach"
+      "archetype_id": "archetype-14-daleth"
     },
     {
       "id": "metal-quicksilver",
@@ -222,7 +222,7 @@
       "category": "Metal",
       "tradition": "Hermetic",
       "description": "The metal of Mercury — volatility, fluidity, the mercurial principle",
-      "archetype_id": "archetype-8-hod"
+      "archetype_id": "archetype-12-beth"
     },
     {
       "id": "metal-silver",
@@ -230,7 +230,7 @@
       "category": "Metal",
       "tradition": "Hermetic",
       "description": "The metal of the Moon — reflection, the astral, intuition",
-      "archetype_id": "archetype-9-yesod"
+      "archetype_id": "archetype-13-gimel"
     },
     {
       "id": "element-fire",
@@ -2233,7 +2233,7 @@
       "inverse_label": "IS_RULED_BY",
       "bidirectional": false,
       "tradition": "Hermetic",
-      "notes": "Crowley, 777, col. LXXXI (Metals), Table III"
+      "notes": "Crowley, 777, col. LXXXI (Metals), row 32 — keyed to Saturn's path (the Double letter Tau), not to its sphere (Binah, row 3)"
     },
     {
       "source": "planet-jupiter",
@@ -2243,7 +2243,7 @@
       "inverse_label": "IS_RULED_BY",
       "bidirectional": false,
       "tradition": "Hermetic",
-      "notes": "Crowley, 777, col. LXXXI (Metals), Table III"
+      "notes": "Crowley, 777, col. LXXXI (Metals), row 21 — keyed to Jupiter's path (the Double letter Kaph), not to its sphere (Chesed, row 4)"
     },
     {
       "source": "planet-mars",
@@ -2253,7 +2253,7 @@
       "inverse_label": "IS_RULED_BY",
       "bidirectional": false,
       "tradition": "Hermetic",
-      "notes": "Crowley, 777, col. LXXXI (Metals), Table III"
+      "notes": "Crowley, 777, col. LXXXI (Metals), row 27 — keyed to Mars's path (the Double letter Peh), not to its sphere (Geburah, row 5)"
     },
     {
       "source": "planet-sun",
@@ -2263,7 +2263,7 @@
       "inverse_label": "IS_RULED_BY",
       "bidirectional": false,
       "tradition": "Hermetic",
-      "notes": "Crowley, 777, col. LXXXI (Metals), Table III"
+      "notes": "Crowley, 777, col. LXXXI (Metals), row 30 — keyed to the Sun's path (the Double letter Resh), not to its sphere (Tiphareth, row 6)"
     },
     {
       "source": "planet-venus",
@@ -2273,7 +2273,7 @@
       "inverse_label": "IS_RULED_BY",
       "bidirectional": false,
       "tradition": "Hermetic",
-      "notes": "Crowley, 777, col. LXXXI (Metals), Table III"
+      "notes": "Crowley, 777, col. LXXXI (Metals), row 14 — keyed to Venus's path (the Double letter Daleth), not to its sphere (Netzach, row 7)"
     },
     {
       "source": "planet-mercury",
@@ -2283,7 +2283,7 @@
       "inverse_label": "IS_RULED_BY",
       "bidirectional": false,
       "tradition": "Hermetic",
-      "notes": "Crowley, 777, col. LXXXI (Metals), Table III"
+      "notes": "Crowley, 777, col. LXXXI (Metals), row 12 — keyed to Mercury's path (the Double letter Beth), not to its sphere (Hod, row 8)"
     },
     {
       "source": "planet-moon",
@@ -2293,7 +2293,7 @@
       "inverse_label": "IS_RULED_BY",
       "bidirectional": false,
       "tradition": "Hermetic",
-      "notes": "Crowley, 777, col. LXXXI (Metals), Table III"
+      "notes": "Crowley, 777, col. LXXXI (Metals), row 13 — keyed to the Moon's path (the Double letter Gimel), not to its sphere (Yesod, row 9)"
     },
     {
       "source": "malkuth-qabalah",
