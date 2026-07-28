@@ -2159,6 +2159,710 @@
       "metadata": {
         "row": 10
       }
+    },
+    {
+      "id": "hexagram-000000",
+      "label": "000000",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 000000. 0 yang, 6 yin; unchanged by inversion (palindromic).",
+      "metadata": {
+        "yang": 0,
+        "self_inverse": true
+      }
+    },
+    {
+      "id": "hexagram-000001",
+      "label": "000001",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 000001. 1 yang, 5 yin.",
+      "metadata": {
+        "yang": 1,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-000010",
+      "label": "000010",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 000010. 1 yang, 5 yin.",
+      "metadata": {
+        "yang": 1,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-000011",
+      "label": "000011",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 000011. 2 yang, 4 yin.",
+      "metadata": {
+        "yang": 2,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-000100",
+      "label": "000100",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 000100. 1 yang, 5 yin.",
+      "metadata": {
+        "yang": 1,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-000101",
+      "label": "000101",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 000101. 2 yang, 4 yin.",
+      "metadata": {
+        "yang": 2,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-000110",
+      "label": "000110",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 000110. 2 yang, 4 yin.",
+      "metadata": {
+        "yang": 2,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-000111",
+      "label": "000111",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 000111. 3 yang, 3 yin.",
+      "metadata": {
+        "yang": 3,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-001000",
+      "label": "001000",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 001000. 1 yang, 5 yin.",
+      "metadata": {
+        "yang": 1,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-001001",
+      "label": "001001",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 001001. 2 yang, 4 yin.",
+      "metadata": {
+        "yang": 2,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-001010",
+      "label": "001010",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 001010. 2 yang, 4 yin.",
+      "metadata": {
+        "yang": 2,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-001011",
+      "label": "001011",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 001011. 3 yang, 3 yin.",
+      "metadata": {
+        "yang": 3,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-001100",
+      "label": "001100",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 001100. 2 yang, 4 yin; unchanged by inversion (palindromic).",
+      "metadata": {
+        "yang": 2,
+        "self_inverse": true
+      }
+    },
+    {
+      "id": "hexagram-001101",
+      "label": "001101",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 001101. 3 yang, 3 yin.",
+      "metadata": {
+        "yang": 3,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-001110",
+      "label": "001110",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 001110. 3 yang, 3 yin.",
+      "metadata": {
+        "yang": 3,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-001111",
+      "label": "001111",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 001111. 4 yang, 2 yin.",
+      "metadata": {
+        "yang": 4,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-010000",
+      "label": "010000",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 010000. 1 yang, 5 yin.",
+      "metadata": {
+        "yang": 1,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-010001",
+      "label": "010001",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 010001. 2 yang, 4 yin.",
+      "metadata": {
+        "yang": 2,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-010010",
+      "label": "010010",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 010010. 2 yang, 4 yin; unchanged by inversion (palindromic).",
+      "metadata": {
+        "yang": 2,
+        "self_inverse": true
+      }
+    },
+    {
+      "id": "hexagram-010011",
+      "label": "010011",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 010011. 3 yang, 3 yin.",
+      "metadata": {
+        "yang": 3,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-010100",
+      "label": "010100",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 010100. 2 yang, 4 yin.",
+      "metadata": {
+        "yang": 2,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-010101",
+      "label": "010101",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 010101. 3 yang, 3 yin.",
+      "metadata": {
+        "yang": 3,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-010110",
+      "label": "010110",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 010110. 3 yang, 3 yin.",
+      "metadata": {
+        "yang": 3,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-010111",
+      "label": "010111",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 010111. 4 yang, 2 yin.",
+      "metadata": {
+        "yang": 4,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-011000",
+      "label": "011000",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 011000. 2 yang, 4 yin.",
+      "metadata": {
+        "yang": 2,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-011001",
+      "label": "011001",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 011001. 3 yang, 3 yin.",
+      "metadata": {
+        "yang": 3,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-011010",
+      "label": "011010",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 011010. 3 yang, 3 yin.",
+      "metadata": {
+        "yang": 3,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-011011",
+      "label": "011011",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 011011. 4 yang, 2 yin.",
+      "metadata": {
+        "yang": 4,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-011100",
+      "label": "011100",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 011100. 3 yang, 3 yin.",
+      "metadata": {
+        "yang": 3,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-011101",
+      "label": "011101",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 011101. 4 yang, 2 yin.",
+      "metadata": {
+        "yang": 4,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-011110",
+      "label": "011110",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 011110. 4 yang, 2 yin; unchanged by inversion (palindromic).",
+      "metadata": {
+        "yang": 4,
+        "self_inverse": true
+      }
+    },
+    {
+      "id": "hexagram-011111",
+      "label": "011111",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 011111. 5 yang, 1 yin.",
+      "metadata": {
+        "yang": 5,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-100000",
+      "label": "100000",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 100000. 1 yang, 5 yin.",
+      "metadata": {
+        "yang": 1,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-100001",
+      "label": "100001",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 100001. 2 yang, 4 yin; unchanged by inversion (palindromic).",
+      "metadata": {
+        "yang": 2,
+        "self_inverse": true
+      }
+    },
+    {
+      "id": "hexagram-100010",
+      "label": "100010",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 100010. 2 yang, 4 yin.",
+      "metadata": {
+        "yang": 2,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-100011",
+      "label": "100011",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 100011. 3 yang, 3 yin.",
+      "metadata": {
+        "yang": 3,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-100100",
+      "label": "100100",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 100100. 2 yang, 4 yin.",
+      "metadata": {
+        "yang": 2,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-100101",
+      "label": "100101",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 100101. 3 yang, 3 yin.",
+      "metadata": {
+        "yang": 3,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-100110",
+      "label": "100110",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 100110. 3 yang, 3 yin.",
+      "metadata": {
+        "yang": 3,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-100111",
+      "label": "100111",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 100111. 4 yang, 2 yin.",
+      "metadata": {
+        "yang": 4,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-101000",
+      "label": "101000",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 101000. 2 yang, 4 yin.",
+      "metadata": {
+        "yang": 2,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-101001",
+      "label": "101001",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 101001. 3 yang, 3 yin.",
+      "metadata": {
+        "yang": 3,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-101010",
+      "label": "101010",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 101010. 3 yang, 3 yin.",
+      "metadata": {
+        "yang": 3,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-101011",
+      "label": "101011",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 101011. 4 yang, 2 yin.",
+      "metadata": {
+        "yang": 4,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-101100",
+      "label": "101100",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 101100. 3 yang, 3 yin.",
+      "metadata": {
+        "yang": 3,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-101101",
+      "label": "101101",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 101101. 4 yang, 2 yin; unchanged by inversion (palindromic).",
+      "metadata": {
+        "yang": 4,
+        "self_inverse": true
+      }
+    },
+    {
+      "id": "hexagram-101110",
+      "label": "101110",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 101110. 4 yang, 2 yin.",
+      "metadata": {
+        "yang": 4,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-101111",
+      "label": "101111",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 101111. 5 yang, 1 yin.",
+      "metadata": {
+        "yang": 5,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-110000",
+      "label": "110000",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 110000. 2 yang, 4 yin.",
+      "metadata": {
+        "yang": 2,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-110001",
+      "label": "110001",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 110001. 3 yang, 3 yin.",
+      "metadata": {
+        "yang": 3,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-110010",
+      "label": "110010",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 110010. 3 yang, 3 yin.",
+      "metadata": {
+        "yang": 3,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-110011",
+      "label": "110011",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 110011. 4 yang, 2 yin; unchanged by inversion (palindromic).",
+      "metadata": {
+        "yang": 4,
+        "self_inverse": true
+      }
+    },
+    {
+      "id": "hexagram-110100",
+      "label": "110100",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 110100. 3 yang, 3 yin.",
+      "metadata": {
+        "yang": 3,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-110101",
+      "label": "110101",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 110101. 4 yang, 2 yin.",
+      "metadata": {
+        "yang": 4,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-110110",
+      "label": "110110",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 110110. 4 yang, 2 yin.",
+      "metadata": {
+        "yang": 4,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-110111",
+      "label": "110111",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 110111. 5 yang, 1 yin.",
+      "metadata": {
+        "yang": 5,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-111000",
+      "label": "111000",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 111000. 3 yang, 3 yin.",
+      "metadata": {
+        "yang": 3,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-111001",
+      "label": "111001",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 111001. 4 yang, 2 yin.",
+      "metadata": {
+        "yang": 4,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-111010",
+      "label": "111010",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 111010. 4 yang, 2 yin.",
+      "metadata": {
+        "yang": 4,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-111011",
+      "label": "111011",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 111011. 5 yang, 1 yin.",
+      "metadata": {
+        "yang": 5,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-111100",
+      "label": "111100",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 111100. 4 yang, 2 yin.",
+      "metadata": {
+        "yang": 4,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-111101",
+      "label": "111101",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 111101. 5 yang, 1 yin.",
+      "metadata": {
+        "yang": 5,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-111110",
+      "label": "111110",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 111110. 5 yang, 1 yin.",
+      "metadata": {
+        "yang": 5,
+        "self_inverse": false
+      }
+    },
+    {
+      "id": "hexagram-111111",
+      "label": "111111",
+      "category": "Hexagram",
+      "tradition": "I Ching",
+      "description": "Six lines, bottom first: 111111. 6 yang, 0 yin; unchanged by inversion (palindromic).",
+      "metadata": {
+        "yang": 6,
+        "self_inverse": true
+      }
     }
   ],
   "edges": [
@@ -3940,6 +4644,546 @@
       "bidirectional": true,
       "tradition": "Hermetic",
       "notes": "Crowley, 777, col. XLII (Perfumes), row 10. Crowley notes this column rests largely on tradition, legend and clairvoyant observation, with a less apparent rational basis than the Gods or Magical Weapons."
+    },
+    {
+      "source": "hexagram-000000",
+      "target": "hexagram-111111",
+      "relationship_type": "COMPLEMENT_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-000001",
+      "target": "hexagram-111110",
+      "relationship_type": "COMPLEMENT_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-000010",
+      "target": "hexagram-111101",
+      "relationship_type": "COMPLEMENT_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-000011",
+      "target": "hexagram-111100",
+      "relationship_type": "COMPLEMENT_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-000100",
+      "target": "hexagram-111011",
+      "relationship_type": "COMPLEMENT_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-000101",
+      "target": "hexagram-111010",
+      "relationship_type": "COMPLEMENT_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-000110",
+      "target": "hexagram-111001",
+      "relationship_type": "COMPLEMENT_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-000111",
+      "target": "hexagram-111000",
+      "relationship_type": "COMPLEMENT_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-001000",
+      "target": "hexagram-110111",
+      "relationship_type": "COMPLEMENT_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-001001",
+      "target": "hexagram-110110",
+      "relationship_type": "COMPLEMENT_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-001010",
+      "target": "hexagram-110101",
+      "relationship_type": "COMPLEMENT_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-001011",
+      "target": "hexagram-110100",
+      "relationship_type": "COMPLEMENT_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-001100",
+      "target": "hexagram-110011",
+      "relationship_type": "COMPLEMENT_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-001101",
+      "target": "hexagram-110010",
+      "relationship_type": "COMPLEMENT_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-001110",
+      "target": "hexagram-110001",
+      "relationship_type": "COMPLEMENT_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-001111",
+      "target": "hexagram-110000",
+      "relationship_type": "COMPLEMENT_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-010000",
+      "target": "hexagram-101111",
+      "relationship_type": "COMPLEMENT_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-010001",
+      "target": "hexagram-101110",
+      "relationship_type": "COMPLEMENT_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-010010",
+      "target": "hexagram-101101",
+      "relationship_type": "COMPLEMENT_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-010011",
+      "target": "hexagram-101100",
+      "relationship_type": "COMPLEMENT_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-010100",
+      "target": "hexagram-101011",
+      "relationship_type": "COMPLEMENT_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-010101",
+      "target": "hexagram-101010",
+      "relationship_type": "COMPLEMENT_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-010110",
+      "target": "hexagram-101001",
+      "relationship_type": "COMPLEMENT_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-010111",
+      "target": "hexagram-101000",
+      "relationship_type": "COMPLEMENT_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-011000",
+      "target": "hexagram-100111",
+      "relationship_type": "COMPLEMENT_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-011001",
+      "target": "hexagram-100110",
+      "relationship_type": "COMPLEMENT_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-011010",
+      "target": "hexagram-100101",
+      "relationship_type": "COMPLEMENT_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-011011",
+      "target": "hexagram-100100",
+      "relationship_type": "COMPLEMENT_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-011100",
+      "target": "hexagram-100011",
+      "relationship_type": "COMPLEMENT_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-011101",
+      "target": "hexagram-100010",
+      "relationship_type": "COMPLEMENT_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-011110",
+      "target": "hexagram-100001",
+      "relationship_type": "COMPLEMENT_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-011111",
+      "target": "hexagram-100000",
+      "relationship_type": "COMPLEMENT_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-000001",
+      "target": "hexagram-100000",
+      "relationship_type": "INVERSE_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-000010",
+      "target": "hexagram-010000",
+      "relationship_type": "INVERSE_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-000011",
+      "target": "hexagram-110000",
+      "relationship_type": "INVERSE_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-000100",
+      "target": "hexagram-001000",
+      "relationship_type": "INVERSE_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-000101",
+      "target": "hexagram-101000",
+      "relationship_type": "INVERSE_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-000110",
+      "target": "hexagram-011000",
+      "relationship_type": "INVERSE_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-000111",
+      "target": "hexagram-111000",
+      "relationship_type": "INVERSE_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-001001",
+      "target": "hexagram-100100",
+      "relationship_type": "INVERSE_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-001010",
+      "target": "hexagram-010100",
+      "relationship_type": "INVERSE_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-001011",
+      "target": "hexagram-110100",
+      "relationship_type": "INVERSE_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-001101",
+      "target": "hexagram-101100",
+      "relationship_type": "INVERSE_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-001110",
+      "target": "hexagram-011100",
+      "relationship_type": "INVERSE_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-001111",
+      "target": "hexagram-111100",
+      "relationship_type": "INVERSE_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-010001",
+      "target": "hexagram-100010",
+      "relationship_type": "INVERSE_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-010011",
+      "target": "hexagram-110010",
+      "relationship_type": "INVERSE_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-010101",
+      "target": "hexagram-101010",
+      "relationship_type": "INVERSE_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-010110",
+      "target": "hexagram-011010",
+      "relationship_type": "INVERSE_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-010111",
+      "target": "hexagram-111010",
+      "relationship_type": "INVERSE_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-011001",
+      "target": "hexagram-100110",
+      "relationship_type": "INVERSE_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-011011",
+      "target": "hexagram-110110",
+      "relationship_type": "INVERSE_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-011101",
+      "target": "hexagram-101110",
+      "relationship_type": "INVERSE_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-011111",
+      "target": "hexagram-111110",
+      "relationship_type": "INVERSE_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-100011",
+      "target": "hexagram-110001",
+      "relationship_type": "INVERSE_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-100101",
+      "target": "hexagram-101001",
+      "relationship_type": "INVERSE_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-100111",
+      "target": "hexagram-111001",
+      "relationship_type": "INVERSE_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-101011",
+      "target": "hexagram-110101",
+      "relationship_type": "INVERSE_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-101111",
+      "target": "hexagram-111101",
+      "relationship_type": "INVERSE_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
+    },
+    {
+      "source": "hexagram-110111",
+      "target": "hexagram-111011",
+      "relationship_type": "INVERSE_OF",
+      "weight": 1,
+      "bidirectional": true,
+      "tradition": "I Ching",
+      "notes": "Structural, not attributional: a hexagram is six binary lines, so the 64 hexagrams are the 64 six-bit strings. Regenerable from the definition alone; no edition is cited because none is needed. Lines are written bottom-first."
     }
   ]
 }

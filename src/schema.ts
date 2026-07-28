@@ -13,6 +13,7 @@ export const CategoryEnum = z.enum([
   'Incense',
   'HebrewLetter',
   'Number',
+  'Hexagram',
 ]);
 
 export const TraditionEnum = z.enum([
@@ -24,6 +25,7 @@ export const TraditionEnum = z.enum([
   'Greek',
   'Egyptian',
   'Universal',
+  'I Ching',
 ]);
 
 export const RelationshipEnum = z.enum([
@@ -37,6 +39,9 @@ export const RelationshipEnum = z.enum([
   'OPPOSES',
   'EMANATES_FROM',
   'SHARES_ARCHETYPE_WITH',
+  // I Ching line operations. Both are involutions, hence bidirectional.
+  'COMPLEMENT_OF', // 錯 — flip every line
+  'INVERSE_OF', // 綜 — reverse the order of the lines
 ]);
 
 export type Category = z.infer<typeof CategoryEnum>;

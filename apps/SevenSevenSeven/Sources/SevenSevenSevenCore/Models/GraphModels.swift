@@ -12,6 +12,7 @@ public enum Category: String, Codable, Hashable, CaseIterable, Sendable {
     case incense = "Incense"
     case hebrewLetter = "HebrewLetter"
     case number = "Number"
+    case hexagram = "Hexagram"
 }
 
 public enum Tradition: String, Codable, Hashable, CaseIterable, Sendable {
@@ -23,6 +24,7 @@ public enum Tradition: String, Codable, Hashable, CaseIterable, Sendable {
     case greek = "Greek"
     case egyptian = "Egyptian"
     case universal = "Universal"
+    case iChing = "I Ching"
 }
 
 public enum Relationship: String, Codable, Hashable, CaseIterable, Sendable {
@@ -36,6 +38,10 @@ public enum Relationship: String, Codable, Hashable, CaseIterable, Sendable {
     case opposes = "OPPOSES"
     case emanatesFrom = "EMANATES_FROM"
     case sharesArchetypeWith = "SHARES_ARCHETYPE_WITH"
+    /// 錯 — flip every line. An involution, hence bidirectional.
+    case complementOf = "COMPLEMENT_OF"
+    /// 綜 — reverse the order of the lines. An involution, hence bidirectional.
+    case inverseOf = "INVERSE_OF"
 }
 
 public struct Node: Codable, Identifiable, Hashable, Sendable {

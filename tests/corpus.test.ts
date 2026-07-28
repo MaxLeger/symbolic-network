@@ -72,6 +72,44 @@ describe('col. LXXXI — the metals are keyed to the Double-letter paths', () =>
   });
 });
 
+describe('I Ching — structure only, and structurally exact', () => {
+  const hexagrams = graph.nodes.filter((n) => n.category === 'Hexagram');
+  const edgesOfType = (t: string) => graph.edges.filter((e) => e.relationship_type === t);
+
+  it('seeds all 64 six-bit hexagrams, no more and no fewer', () => {
+    expect(hexagrams).toHaveLength(64);
+    const labels = new Set(hexagrams.map((h) => h.label));
+    for (let i = 0; i < 64; i++) expect(labels.has(i.toString(2).padStart(6, '0'))).toBe(true);
+  });
+
+  it('has 32 complement pairs — no hexagram is its own complement', () => {
+    expect(edgesOfType('COMPLEMENT_OF')).toHaveLength(32);
+  });
+
+  it('has 28 inversion pairs — the 8 palindromes are fixed points', () => {
+    expect(edgesOfType('INVERSE_OF')).toHaveLength(28);
+    const palindromes = hexagrams.filter((h) => [...h.label].reverse().join('') === h.label);
+    expect(palindromes).toHaveLength(8);
+    expect(28 * 2 + 8).toBe(64); // the orbits account for every hexagram
+  });
+
+  it('both operations are involutions, so every edge is bidirectional', () => {
+    for (const e of [...edgesOfType('COMPLEMENT_OF'), ...edgesOfType('INVERSE_OF')]) {
+      expect(e.bidirectional).toBe(true);
+    }
+  });
+
+  // The whole point of seeding this tradition is that it is INDEPENDENT. The moment a hexagram
+  // acquires a citation, it has stopped being derivable-from-definition and needs a source.
+  it('carries no attributional claim — structure needs no edition', () => {
+    const ids = new Set(hexagrams.map((h) => h.id));
+    const cited = graph.edges.filter(
+      (e) => (ids.has(e.source) || ids.has(e.target)) && /Crowley|777|col\./.test(e.notes ?? '')
+    );
+    expect(cited, 'a hexagram edge cites 777 — that needs its own source, see gap G-2').toEqual([]);
+  });
+});
+
 describe('col. X — the Mystic Numbers are the triangular numbers', () => {
   // n(n+1)/2 regenerates the whole column. Guards the one fully-derived column
   // against a hand-edit that would break the rule.

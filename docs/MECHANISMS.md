@@ -152,9 +152,15 @@ fails if any metal returns to a Sephirah row.
 — "*was* in this project's own data." The lesson was recorded; the fix never landed, and the
 prose is why nobody looked again. **Status: CLOSED 2026-07-28**, and rewritten to say so.
 
-**D-3 — The Emperor Scale is missing row 1.** Columns XV, XVI and XVIII cover rows 1–10; column
-XVII covers 2–10. Kether has no Emperor-scale colour in the corpus. Unknown whether 777 leaves it
-blank or the seeding dropped it. **Status: open, needs a source check.**
+**D-3 — The Emperor Scale is missing row 1.** **Status: CLOSED 2026-07-28 — NOT A DEFECT.** The
+entry was there. Queen and Emperor give Kether the same colour ("White brilliance",
+`777-1909-liber777.txt:640`), so the two attestations share one edge, joined by `addCitation` as
+"…; also col. XVII…". The analysis script matched only the *first* `col. N` in a note and silently
+dropped the rest, which invented the gap. The extractor now reads every citation on an edge.
+
+The lesson generalises past this one cell: **a defect reported by a tool is a claim about the
+tool as much as about the data.** D-1 was real and D-3 was not, and both looked identical coming
+out of the same script.
 
 ### G — Gaps in the sources as held on disk
 
@@ -378,8 +384,21 @@ elsewhere until a second edition exists on disk."
 
 **G-2 — No I Ching source on disk.** `sources/` holds *777* (both editions), *Liber AL* and *The
 Book of Thoth*. A Zhouyi or Wilhelm/Baynes edition, checksummed in `guide/sources.yaml` like the
-others, is what unblocks any attribution-level cross-tradition test. Until then the I Ching can
-contribute structure but not content.
+others, is what unblocks any attribution-level cross-tradition test.
+
+**Partially addressed 2026-07-28.** The I Ching's *structure* is seeded — 64 hexagrams, 32
+complement pairs, 28 inversion pairs — by `scripts/seed-iching-structure.ts`, which derives all of
+it from the definition of a hexagram as six binary lines and cites nothing, because nothing needs
+citing. `tests/corpus.test.ts` asserts the counts and **fails if any hexagram edge ever acquires a
+777 citation**, since that would mean an attributional claim had crept in without a source.
+
+Still blocked on the source: names, King Wen numbers, judgements, trigram meanings, and every
+correspondence.
+
+**What this did fix.** The corpus was a star — 7 of 192 edges did not touch Qabalah, and only one
+tradition had internal structure, so cross-tradition claims were circular by construction. Now
+**67 of 252 edges avoid Qabalah**, and two traditions carry real internal structure (Qabalah 76
+internal edges, I Ching 60). The comparison has two sides for the first time.
 
 **Q-7 — Is equivariance rare in general, or rare only here?** The 1-in-525 figure is for one
 partition shape against one involution. Whether independently-sourced attributions typically
