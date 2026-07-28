@@ -22,8 +22,8 @@ is the whole point — the discipline does not depend on trusting the person who
 
 ## P-1 — *interpretatio romana* generates col. XXXV from col. XXXIV
 
-**Status: PENDING**
-**Registered:** 2026-07-28, before reading col. XXXV.
+**Status: FALSIFIED — 3/7 blind, threshold was 5/7.**
+**Registered:** 2026-07-28 at `53b5474`, before reading col. XXXV. **Scored:** same day, after.
 
 **Hypothesis.** The Roman gods column is not independent data. It is the Greek column pushed
 through the standard Greek→Roman deity equivalence — an equivalence that comes from classical
@@ -68,6 +68,64 @@ corpus rather than describe it.
 religion are historically continuous; Romans *deliberately* identified their gods with Greek ones.
 A pass would show Crowley applied a known dictionary, which is a fact about Crowley's method, not
 about reality. Recorded here in advance so the result cannot be inflated later.
+
+### Result
+
+| row | predicted | actual | |
+|---|---|---|---|
+| 2 | Minerva | **Janus** | miss |
+| 3 | Magna Mater | **Juno** | miss |
+| 5 | Mars | Mars | hit |
+| 6 | Bacchus | **Apollo** | miss |
+| 7 | Venus | Venus | hit |
+| 8 | Mercury | Mercury | hit |
+| 10 | Proserpina | **Ceres** | miss |
+
+**3 / 7. P-1 is false.** Col. XXXV is not col. XXXIV plus a dictionary. It carries independent
+content and must be paid for in full.
+
+The three hits are Mars, Venus and Mercury — and those are exactly the rows whose *planet* shares
+the god's name. The equivalence didn't produce them; the coincidence of naming did. P-1 scored
+points for the wrong reason, which is why the threshold was set above chance rather than at it.
+
+---
+
+## P-2 — col. XXXV tracks the row's own attribution, not the Greek column
+
+**Status: PENDING — untestable until rows 11–32 are seeded.**
+**Registered:** 2026-07-28, immediately after P-1 was scored.
+
+**Contamination: total, for rows 1–10.** This hypothesis was generated *by inspecting P-1's
+misses*. It cannot be tested on any row now in the corpus, and no score over rows 1–10 counts.
+It is registered now precisely so that it cannot later be presented as a prediction when it is an
+observation.
+
+**The observation that generated it.** Across rows 1–10, col. XXXV appears to follow the row's
+planetary or elemental attribution rather than the Greek god:
+
+| row | attribution | Roman god | |
+|---|---|---|---|
+| 4 | Jupiter | Jupiter | planet, exact |
+| 5 | Mars | Mars | planet, exact |
+| 6 | Sun | Apollo | the Roman solar deity |
+| 7 | Venus | Venus | planet, exact |
+| 8 | Mercury | Mercury | planet, exact |
+| 9 | Moon | Diana | the Roman lunar deity |
+| 10 | Earth (element) | Ceres | the Roman earth deity |
+| 3 | Saturn | **Juno** | **breaks** — Saturn expected |
+
+7 of 10 fit; row 3 breaks outright; rows 1 and 2 have no planetary attribution to track.
+
+**The prediction.** When col. XXXIV and col. XXXV are seeded for rows 11–32 — the paths, where
+the attribution is a letter's element, planet or zodiac sign — the Roman god will track **that
+attribution** more often than it tracks the Greek equivalent of the same row.
+
+**Falsification.** If, over the 22 path rows, the Greek-equivalence rule matches at least as often
+as the attribution rule, P-2 is false.
+
+**Why this is a clean test.** Those rows do not exist in the corpus yet. Nobody, including me,
+knows the answer. The data will be read from the source when the rows are seeded, and the two
+rules will be scored against each other in the same run.
 
 ---
 
