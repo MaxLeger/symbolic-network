@@ -1,0 +1,67 @@
+{
+  "title": "EXAMPLE SPINE — placeholder content",
+  "note": "The layer values here are deliberately generic. A real spine is authored by the film's author; inventing one would be the same error as writing a citation from memory. What is real here is the STRUCTURE: 7 positions, a declared mirror, layers that cascade, and a cut list to walk.",
+
+  "positions": [
+    { "id": 1, "name": "Sealed" },
+    { "id": 2, "name": "Fracture" },
+    { "id": 3, "name": "Descent" },
+    { "id": 4, "name": "Pivot" },
+    { "id": 5, "name": "Ascent" },
+    { "id": 6, "name": "Rupture" },
+    { "id": 7, "name": "Open" }
+  ],
+
+  "mirror": {
+    "note": "sigma — the declared structural involution. Position 4 is the fixed point.",
+    "pairs": [[1, 7], [2, 6], [3, 5]],
+    "fixed": [4]
+  },
+
+  "layers": {
+    "palette": {
+      "authored_from": "spine",
+      "cells": {
+        "1": "cold white", "2": "grey", "3": "deep blue", "4": "black",
+        "5": "deep amber", "6": "rust", "7": "warm white"
+      }
+    },
+    "lens": {
+      "authored_from": "spine",
+      "cells": {
+        "1": "wide static", "2": "wide handheld", "3": "long lens", "4": "macro",
+        "5": "long lens", "6": "wide handheld", "7": "wide static"
+      }
+    },
+    "sound": {
+      "authored_from": "independent",
+      "note": "Authored WITHOUT reference to the mirror. This is the layer that tests it.",
+      "cells": {
+        "1": "room tone", "2": "low strings", "3": "sub drone", "4": "silence",
+        "5": "sub drone", "6": "low strings", "7": "room tone"
+      }
+    },
+    "language": {
+      "authored_from": "independent",
+      "note": "Bilingual axis, authored on story grounds. Also tests the mirror.",
+      "cells": {
+        "1": "FR", "2": "FR", "3": "mixed", "4": "silence",
+        "5": "mixed", "6": "EN", "7": "EN"
+      }
+    }
+  },
+
+  "scene_axes": ["interior", "night", "alone", "static", "cool", "close"],
+
+  "cuts": [
+    { "scene": "1a", "position": 1, "state": "110110" },
+    { "scene": "1b", "position": 1, "state": "110100" },
+    { "scene": "2a", "position": 2, "state": "110100" },
+    { "scene": "2b", "position": 2, "state": "010100" },
+    { "scene": "3a", "position": 3, "state": "111111" },
+    { "scene": "4a", "position": 4, "state": "111111" },
+    { "scene": "5a", "position": 5, "state": "001000" },
+    { "scene": "6a", "position": 6, "state": "001010" },
+    { "scene": "7a", "position": 7, "state": "000010" }
+  ]
+}
