@@ -300,7 +300,8 @@ Ranked by how much collapses if violated.
 and would either generalise the result or isolate it.
 
 **Q-5 — Is there a composition law on paths?** If two paths meeting at a position compose to a
-third, the Tree is a groupoid and "transformation" enters the operation list. Untested.
+third, the Tree is a groupoid and "transformation" enters the operation list. Untested for 777 —
+but **answered for the I Ching, and the answer is an asymmetry.** See Part 6.
 
 **Q-6 — Does σ survive the unseeded rows?** σ was tested on Tree geometry, which is complete.
 Its interaction with columns is testable only where those columns are seeded — rows 1–10 for most.
@@ -404,6 +405,65 @@ internal edges, I Ching 60). The comparison has two sides for the first time.
 partition shape against one involution. Whether independently-sourced attributions typically
 respect a structure's symmetries is the real question, and it needs more than one tradition to
 even pose.
+
+---
+
+## Part 6 — the two objects are not alike *(2026-07-28)*
+
+With the I Ching's structure seeded, the comparison can be made instead of asserted.
+
+### The operation 777 does not have
+
+A single moving line takes one hexagram to another. That relation is the **6-dimensional
+hypercube Q6**: 64 vertices, every vertex of degree 6, 192 edges. It is seeded as `LINE_CHANGE`
+and asserted in `tests/corpus.test.ts`.
+
+This is the operation that makes the I Ching an oracle rather than a table — it can express
+*this becomes that*. **777 has no equivalent.** Part 4 established the Tree is a DAG under
+emanation with no directed cycle and no composition law: it can say what accompanies what, never
+what turns into what.
+
+So `transformation`, which sat on the operation list as *untested*, resolves as **present in one
+tradition and absent in the other.** That is not a shared grammar. It is a difference in kind.
+
+### The symmetry comparison
+
+|  | Tree of Life | I Ching (Q6) |
+|---|---|---|
+| vertices | 10 | 64 |
+| edges | 22 | 192 |
+| degree | irregular, 3–8 | regular, all 6 |
+| **\|Aut\|** | **2** | **46,080** |
+| cycle rank | 13 | 129 |
+| vertex-transitive | no | yes |
+
+`|Aut(Q6)| = 2⁶ · 6! = 46080`, verified by exhaustive search at Q2, Q3 and Q4 before applying the
+formula at n = 6.
+
+**The Tree is almost rigid; the hypercube is almost fluid.** An automorphism group of order 2
+against one of order 46,080 is not a difference of degree. Two objects whose symmetry groups
+differ by a factor of twenty-three thousand are not projections of one generative structure in
+any sense that does work.
+
+This also retro-justifies striking O1. The Tree's single involution is one of 2; the I Ching's two
+involutions are 4 elements out of 46,080, and both are *forced* by the binary representation.
+Finding an involution in each was never evidence of anything.
+
+### Standing verdict on the cross-tradition programme
+
+Two traditions now carry real internal structure, so the question is finally askable. On the
+evidence so far the answer is **no shared generative grammar**:
+
+- their symmetry groups differ by four orders of magnitude
+- one supports transformation, the other cannot express it at all
+- the only operation both exhibit (involution) is free in both, for different reasons
+
+The deflationary hypothesis from Part 5 — that recurrence across traditions reflects small-number
+combinatorics and human memory limits rather than a common object — remains the cheaper
+explanation and has not been dented.
+
+**What would overturn this:** a non-trivial structure-preserving map between the two that nobody
+drew by hand. None has been found, and the invariants above say none exists.
 
 ---
 

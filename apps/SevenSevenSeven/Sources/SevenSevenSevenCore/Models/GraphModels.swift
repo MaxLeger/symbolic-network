@@ -42,6 +42,8 @@ public enum Relationship: String, Codable, Hashable, CaseIterable, Sendable {
     case complementOf = "COMPLEMENT_OF"
     /// 綜 — reverse the order of the lines. An involution, hence bidirectional.
     case inverseOf = "INVERSE_OF"
+    /// One moving line. The transformation 777 has no equivalent of.
+    case lineChange = "LINE_CHANGE"
 }
 
 public struct Node: Codable, Identifiable, Hashable, Sendable {

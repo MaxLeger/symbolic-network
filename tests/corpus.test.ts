@@ -75,6 +75,7 @@ describe('col. LXXXI — the metals are keyed to the Double-letter paths', () =>
 describe('I Ching — structure only, and structurally exact', () => {
   const hexagrams = graph.nodes.filter((n) => n.category === 'Hexagram');
   const edgesOfType = (t: string) => graph.edges.filter((e) => e.relationship_type === t);
+  const byLabel = (id: string) => graph.nodes.find((n) => n.id === id)!.label as string;
 
   it('seeds all 64 six-bit hexagrams, no more and no fewer', () => {
     expect(hexagrams).toHaveLength(64);
@@ -93,9 +94,34 @@ describe('I Ching — structure only, and structurally exact', () => {
     expect(28 * 2 + 8).toBe(64); // the orbits account for every hexagram
   });
 
-  it('both operations are involutions, so every edge is bidirectional', () => {
+  it('both involutions are bidirectional', () => {
     for (const e of [...edgesOfType('COMPLEMENT_OF'), ...edgesOfType('INVERSE_OF')]) {
       expect(e.bidirectional).toBe(true);
+    }
+  });
+
+  // Single moving line. This is the operation 777 has no equivalent of, and the reason the
+  // I Ching can express "this becomes that" while the Tree cannot.
+  it('line-change is exactly the 6-cube: 192 edges, every hexagram with 6 neighbours', () => {
+    const lc = edgesOfType('LINE_CHANGE');
+    expect(lc).toHaveLength(192);
+    expect((192 * 2) / 64).toBe(6);
+
+    const degree: Record<string, number> = {};
+    for (const e of lc) {
+      degree[e.source] = (degree[e.source] ?? 0) + 1;
+      degree[e.target] = (degree[e.target] ?? 0) + 1;
+    }
+    expect(Object.keys(degree)).toHaveLength(64);
+    expect(Object.values(degree).every((d) => d === 6)).toBe(true);
+  });
+
+  it('every line-change edge joins hexagrams differing in exactly one line', () => {
+    for (const e of edgesOfType('LINE_CHANGE')) {
+      const a = byLabel(e.source);
+      const b = byLabel(e.target);
+      const differing = [...a].filter((c, i) => c !== b[i]).length;
+      expect(differing, `${a} -> ${b} differs in ${differing} lines`).toBe(1);
     }
   });
 

@@ -39,9 +39,10 @@ export const RelationshipEnum = z.enum([
   'OPPOSES',
   'EMANATES_FROM',
   'SHARES_ARCHETYPE_WITH',
-  // I Ching line operations. Both are involutions, hence bidirectional.
+  // I Ching line operations. All three are symmetric, hence bidirectional.
   'COMPLEMENT_OF', // 錯 — flip every line
   'INVERSE_OF', // 綜 — reverse the order of the lines
+  'LINE_CHANGE', // one moving line: the transformation that makes it an oracle
 ]);
 
 export type Category = z.infer<typeof CategoryEnum>;

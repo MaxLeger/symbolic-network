@@ -44,6 +44,20 @@ const yang = (h: string) => [...h].filter((c) => c === '1').length;
 const gm = new GraphManager(GRAPH_PATH);
 gm.load();
 
+/**
+ * Re-running this script must be a no-op, not an error. These edges are bidirectional, so an
+ * existing edge may be stored in either direction.
+ */
+const edgeExists = (source: string, target: string, type: string): boolean =>
+  gm
+    .getGraph()
+    .edges.some(
+      (e: any) =>
+        e.relationship_type === type &&
+        ((e.source === source && e.target === target) ||
+          (e.source === target && e.target === source))
+    );
+
 let nodesAdded = 0;
 for (const h of hexagrams) {
   if (gm.getNode(id(h))) continue;
@@ -73,6 +87,7 @@ for (const h of hexagrams) {
   const key = [h, c].sort().join('|');
   if (c === h || seen.has(key)) continue; // no hexagram is its own complement
   seen.add(key);
+  if (edgeExists(id(h), id(c), 'COMPLEMENT_OF')) continue;
   gm.addEdge(
     EdgeSchema.parse({
       source: id(h),
@@ -93,6 +108,7 @@ for (const h of hexagrams) {
   const key = [h, r].sort().join('|');
   if (r === h || seen.has(key)) continue; // the 8 palindromes are fixed
   seen.add(key);
+  if (edgeExists(id(h), id(r), 'INVERSE_OF')) continue;
   gm.addEdge(
     EdgeSchema.parse({
       source: id(h),
@@ -107,22 +123,64 @@ for (const h of hexagrams) {
   inverseEdges++;
 }
 
+// Single moving line. This is the operation that makes the I Ching an oracle rather than a
+// table, and it is the one thing in this corpus that 777 has no equivalent of -- the Tree is a
+// DAG with no composition law, so it cannot express "this becomes that".
+//
+// The relation is the 6-dimensional hypercube Q6: 64 vertices, every vertex degree 6, 192 edges.
+let lineChangeEdges = 0;
+seen.clear();
+for (const h of hexagrams) {
+  for (let line = 0; line < 6; line++) {
+    const flipped = [...h];
+    flipped[line] = flipped[line] === '1' ? '0' : '1';
+    const other = flipped.join('');
+    const key = [h, other].sort().join('|');
+    if (seen.has(key)) continue;
+    seen.add(key);
+    if (edgeExists(id(h), id(other), 'LINE_CHANGE')) continue;
+    gm.addEdge(
+      EdgeSchema.parse({
+        source: id(h),
+        target: id(other),
+        relationship_type: 'LINE_CHANGE',
+        weight: 1,
+        bidirectional: true,
+        tradition: 'I Ching',
+        notes: STRUCTURAL_NOTE,
+        metadata: { line: line + 1 }, // 1 = bottom line
+      })
+    );
+    lineChangeEdges++;
+  }
+}
+
 // --- self-check before writing -------------------------------------------
 const palindromes = hexagrams.filter((h) => inverse(h) === h).length;
 const selfComplement = hexagrams.filter((h) => complement(h) === h).length;
 
+// Assert the FINAL state of the graph, not what this run happened to add -- re-running must be
+// a no-op that still verifies, otherwise the checks only pass on a clean slate.
+const inGraph = (type: string) =>
+  gm.getGraph().edges.filter((e: any) => e.relationship_type === type).length;
+const hexNodes = gm.getGraph().nodes.filter((n: any) => n.category === 'Hexagram').length;
+
 const checks: [string, boolean, string][] = [
-  ['64 hexagrams', hexagrams.length === 64, `${hexagrams.length}`],
+  ['64 hexagram nodes', hexNodes === 64, `${hexNodes}`],
   ['0 self-complementary', selfComplement === 0, `${selfComplement}`],
   ['8 palindromes (inversion fixed points)', palindromes === 8, `${palindromes}`],
-  ['32 complement pairs', complementEdges === 32, `${complementEdges}`],
-  ['28 inverse pairs', inverseEdges === 28, `${inverseEdges}`],
-  ['orbits account for all 64 under inversion', palindromes + inverseEdges * 2 === 64, ''],
+  ['32 complement pairs', inGraph('COMPLEMENT_OF') === 32, `${inGraph('COMPLEMENT_OF')}`],
+  ['28 inverse pairs', inGraph('INVERSE_OF') === 28, `${inGraph('INVERSE_OF')}`],
+  ['orbits account for all 64 under inversion', palindromes + inGraph('INVERSE_OF') * 2 === 64, ''],
+  ['192 line-change edges (Q6)', inGraph('LINE_CHANGE') === 192, `${inGraph('LINE_CHANGE')}`],
+  ['every hexagram has 6 line-change neighbours', (inGraph('LINE_CHANGE') * 2) / 64 === 6, ''],
 ];
 
 console.log(`${WRITE ? 'WRITING' : 'DRY RUN'} — I Ching structure\n`);
-console.log(`nodes: +${nodesAdded}   edges: +${complementEdges + inverseEdges}`);
-console.log(`  COMPLEMENT_OF ${complementEdges}   INVERSE_OF ${inverseEdges}\n`);
+console.log(`nodes: +${nodesAdded}   edges: +${complementEdges + inverseEdges + lineChangeEdges}`);
+console.log(
+  `  COMPLEMENT_OF ${complementEdges}   INVERSE_OF ${inverseEdges}   LINE_CHANGE ${lineChangeEdges}\n`
+);
 
 let ok = true;
 for (const [name, pass, got] of checks) {
