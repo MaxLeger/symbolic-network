@@ -44,7 +44,4 @@ The macOS app builds with `apps/SevenSevenSeven/make-app.sh`.
 
 ## Status
 
-Personal research tooling, built for one user. `NORTH-STAR.md` is the only
-document that describes what is true now rather than what was true when a given
-file was written; the comprehension spec under `docs/superpowers/specs/` is
-partly obsolete and should not be built from uncritically.
+Personal research tooling, built for one user. 
